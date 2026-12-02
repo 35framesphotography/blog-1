@@ -67,9 +67,11 @@ Every replaced file has a backup on the server (blocked from public view).
 - Pre-wedding page live in the new design with prices ₹26,700 (outdoor) · ₹65,000 (cinematic) ·
   premium on request; FAQ answer and its schema updated to match. Backup `.20261202i.bak`.
 
-## Phase 3 — hidden previews (10 pages)
-- `/p3-preview-<page>.html` for Haldi, Baby shower, Naming, Housewarming, Birthday, Maternity,
-  Couple, Kids, Family, Corporate (noindex). Same titles/descriptions/H1/FAQs/packages.
+## Phase 3a/3b — LIVE (10 pages)
+- Haldi, Baby shower, Naming, Housewarming, Birthday, Maternity, Couple, Kids, Family, Corporate in the
+  new design. Same address/title/description/H1/FAQs/packages; forms connected. Backups `.20261202k.bak`.
+  Previews deleted. Open: Birthday/Naming/Baby shower start at ₹10,000 here vs ₹7,999/₹8,999/₹9,999
+  on Google profile and 35frames.in.
 
 ## Phase 2 redesign — LIVE (About, Contact)
 - New design; same address and title; new specific Google descriptions. Contact form: name,

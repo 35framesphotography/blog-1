@@ -39,6 +39,8 @@ Every replaced file has a backup on the server (blocked from public view).
   pre-wedding and the wedding gallery; 12-photo portfolio (wrong labels removed); new intro text
 - "See more of our work" gallery button on 23 service and area pages
 - Backups of all 26 pages: `<file>.20261202c.bak`
+- 7 area pages: own set of 8 photos each (no repeats, honest labels), real Google rating
+  (4.6 from 63 reviews) and 3 real Google reviews (first name + initial), gallery link
 
 ## 35frames.in
 - Phone Call/WhatsApp bar, shorter intro bands, viewfinder corners hidden on phones

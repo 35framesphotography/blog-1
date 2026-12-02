@@ -28,6 +28,7 @@ Every replaced file has a backup on the server (blocked from public view).
   `/gallery/maternity/`, `/gallery/kids-family/`, `/gallery/corporate/` — photos written into
   the page for Google, refreshed from the admin gallery on load
 - `gallery.html`: "Choose a gallery" tiles added above the existing filtered grid
+- Homepage "View Gallery" links now go to the matching `/gallery/...` page (backup `index.html.20261202b.bak`)
 - `sitemap.xml`: 5 gallery URLs added (backup `sitemap.xml.20261202.bak`)
 
 ## 35frames.in

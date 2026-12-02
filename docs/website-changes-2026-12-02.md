@@ -64,8 +64,12 @@ Every replaced file has a backup on the server (blocked from public view).
   Booking forms connected (Admin → Enquiries + email). Backups `<page>.20261202i.bak`.
 - ₹85,000 package aligned on Tamil/Telugu/Kannada pages to match the main wedding page
   (includes traditional videography + 50-page album). Previews of these 5 deleted.
-- Pre-wedding page NOT switched yet: waiting on starting price (₹65,000 table vs ₹26,700 FAQ);
-  preview still at `/p1-preview-pre-engagement-photoshoot-in-bangalore.html`.
+- Pre-wedding page live in the new design with prices ₹26,700 (outdoor) · ₹65,000 (cinematic) ·
+  premium on request; FAQ answer and its schema updated to match. Backup `.20261202i.bak`.
+
+## Phase 3 — hidden previews (10 pages)
+- `/p3-preview-<page>.html` for Haldi, Baby shower, Naming, Housewarming, Birthday, Maternity,
+  Couple, Kids, Family, Corporate (noindex). Same titles/descriptions/H1/FAQs/packages.
 
 ## Phase 2 redesign — LIVE (About, Contact)
 - New design; same address and title; new specific Google descriptions. Contact form: name,

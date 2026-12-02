@@ -59,6 +59,13 @@ Every replaced file has a backup on the server (blocked from public view).
   gold buttons/badges for readability; stylesheet version `?v=20261202g`.
   Backups: `assets/css/*.css.20261202g.bak`, pages `*.20261202g.bak`
 
+## Phase 1 redesign — hidden previews (not live)
+- `/p1-preview-wedding-photography-bangalore.html` and the Tamil, Telugu, Kannada, candid and
+  pre-wedding equivalents (`/p1-preview-<page>.html`), noindex. Same headings, FAQs and packages
+  as the live pages; new homepage design. Screenshots in `docs/phase1-preview/`.
+- Price decision: website prices stay (Basic ₹85,000 · Premium ₹1,65,000 · Luxury on request);
+  Google profile to be updated to match.
+
 ## 35frames.in
 - Phone Call/WhatsApp bar, shorter intro bands, viewfinder corners hidden on phones
   (`includes/header.php`, `assets/css/theme.css`; backups `*.20261202.bak`)

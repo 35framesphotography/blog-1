@@ -48,6 +48,15 @@ Every replaced file has a backup on the server (blocked from public view).
 - Booking form saves to Admin → Enquiries and emails the studio (same system as before)
 - Previous homepage backup: `index.html.20261202d.bak`
 
+## 35framesphotography.com — brand positioning (Problem 4)
+- Menu on 39 pages: Weddings ▾ (+ Haldi, "Candid Wedding Photography"), Ceremonies ▾ (Seemantham,
+  Naming, Housewarming), "Portraits" → "More ▾" (Maternity, Couple, Kids, Family, Birthday, Corporate),
+  button "WhatsApp / Book" → "Check your date" (pre-filled WhatsApp message). Backups `*.20261202e.bak`
+- Kids, family and birthday pages: line linking to 35frames.in as the kids & family specialist
+- Gold brand colours site-wide (orange → gold in 5 stylesheets and inline styles); dark text on solid
+  gold buttons/badges for readability; stylesheet version `?v=20261202g`.
+  Backups: `assets/css/*.css.20261202g.bak`, pages `*.20261202g.bak`
+
 ## 35frames.in
 - Phone Call/WhatsApp bar, shorter intro bands, viewfinder corners hidden on phones
   (`includes/header.php`, `assets/css/theme.css`; backups `*.20261202.bak`)

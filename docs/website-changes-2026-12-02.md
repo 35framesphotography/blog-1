@@ -21,6 +21,15 @@ Every replaced file has a backup on the server (blocked from public view).
 - Homepage preview (not public, noindex): `/home-preview-20261202.html`
   — screenshots in `docs/homepage-preview/`
 
+## 35framesphotography.com — galleries
+- Gallery: invented captions ("Baraat Arrival" etc.) removed; homepage `?category=` links open
+  the right category. Backup `gallery.html.20261202b.bak`
+- Five separate gallery pages (new): `/gallery/weddings/`, `/gallery/engagement/`,
+  `/gallery/maternity/`, `/gallery/kids-family/`, `/gallery/corporate/` — photos written into
+  the page for Google, refreshed from the admin gallery on load
+- `gallery.html`: "Choose a gallery" tiles added above the existing filtered grid
+- `sitemap.xml`: 5 gallery URLs added (backup `sitemap.xml.20261202.bak`)
+
 ## 35frames.in
 - Phone Call/WhatsApp bar, shorter intro bands, viewfinder corners hidden on phones
   (`includes/header.php`, `assets/css/theme.css`; backups `*.20261202.bak`)

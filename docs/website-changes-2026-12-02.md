@@ -103,3 +103,4 @@ Every replaced file has a backup on the server (blocked from public view).
 - 9 pages redesigned: the 7 Bangalore area pages, /bangalore/ (all areas) and /services/ (all services). URL, title, description, canonical, H1, FAQ and schema are unchanged.
 - Previews (noindex) are at /p3c-preview-*.html. They load on phone and desktop with no errors, broken images or sideways scroll.
 - Live fix: styles.css now shows venue/location lists in 2 columns on phones instead of 4 squeezed ones (backup styles.css.20261202l.bak). This affects the wedding, pre-wedding, maternity, couple, kids, family and corporate pages.
+- **Phase 3c LIVE (2026-12-02):** the 9 pages are published. Backups of the old pages are saved as `<page>.20261202m.bak` (blocked from public access). Previews deleted and cache cleared. Each live page matches its built file, has no noindex and keeps its canonical, with no errors on phone or desktop.

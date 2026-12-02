@@ -67,6 +67,11 @@ Every replaced file has a backup on the server (blocked from public view).
 - Pre-wedding page NOT switched yet: waiting on starting price (₹65,000 table vs ₹26,700 FAQ);
   preview still at `/p1-preview-pre-engagement-photoshoot-in-bangalore.html`.
 
+## Phase 2 redesign — LIVE (About, Contact)
+- New design; same address and title; new specific Google descriptions. Contact form: name,
+  WhatsApp, date, 13 enquiry types, optional note (budget dropdown removed). Forms connected.
+- Backups `about.html.20261202j.bak`, `contact.html.20261202j.bak`. Previews deleted.
+
 ## Phase 1 redesign — hidden previews (history)
 - `/p1-preview-wedding-photography-bangalore.html` and the Tamil, Telugu, Kannada, candid and
   pre-wedding equivalents (`/p1-preview-<page>.html`), noindex. Same headings, FAQs and packages

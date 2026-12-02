@@ -47,6 +47,8 @@ Every replaced file has a backup on the server (blocked from public view).
   "Every ritual" section, themed photo sets, Somu section, FAQ, booking section (from ₹85,000)
 - Booking form saves to Admin → Enquiries and emails the studio (same system as before)
 - Previous homepage backup: `index.html.20261202d.bak`
+- Homepage title "South Indian Wedding Photographer in Bangalore | 35 Frames" and new description
+  mentioning candid photos and wedding films (backup `index.html.20261202h.bak`)
 
 ## 35framesphotography.com — brand positioning (Problem 4)
 - Menu on 39 pages: Weddings ▾ (+ Haldi, "Candid Wedding Photography"), Ceremonies ▾ (Seemantham,

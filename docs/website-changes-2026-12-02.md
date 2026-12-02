@@ -42,6 +42,12 @@ Every replaced file has a backup on the server (blocked from public view).
 - 7 area pages: own set of 8 photos each (no repeats, honest labels), real Google rating
   (4.6 from 63 reviews) and 3 real Google reviews (first name + initial), gallery link
 
+## 35framesphotography.com — new homepage (live)
+- Homepage replaced with the approved preview design: trust strip (4.6★/63 reviews, 3 real reviews),
+  "Every ritual" section, themed photo sets, Somu section, FAQ, booking section (from ₹85,000)
+- Booking form saves to Admin → Enquiries and emails the studio (same system as before)
+- Previous homepage backup: `index.html.20261202d.bak`
+
 ## 35frames.in
 - Phone Call/WhatsApp bar, shorter intro bands, viewfinder corners hidden on phones
   (`includes/header.php`, `assets/css/theme.css`; backups `*.20261202.bak`)
@@ -54,4 +60,4 @@ Every replaced file has a backup on the server (blocked from public view).
 - Google Business Profile: check address / phone / website / email
 - Search Console: Change of address .in → .com
 - Read the 10 older messages in the info@ mailbox
-- Send content for the homepage preview (reviews, featured weddings, Somu's text, price)
+- Confirm the ritual photos on the homepage; send real couple stories when available

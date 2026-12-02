@@ -98,3 +98,8 @@ Every replaced file has a backup on the server (blocked from public view).
 - Search Console: Change of address .in → .com
 - Read the 10 older messages in the info@ mailbox
 - Confirm the ritual photos on the homepage; send real couple stories when available
+
+## Phase 3c: previews (not live yet)
+- 9 pages redesigned: the 7 Bangalore area pages, /bangalore/ (all areas) and /services/ (all services). URL, title, description, canonical, H1, FAQ and schema are unchanged.
+- Previews (noindex) are at /p3c-preview-*.html. They load on phone and desktop with no errors, broken images or sideways scroll.
+- Live fix: styles.css now shows venue/location lists in 2 columns on phones instead of 4 squeezed ones (backup styles.css.20261202l.bak). This affects the wedding, pre-wedding, maternity, couple, kids, family and corporate pages.

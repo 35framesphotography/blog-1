@@ -31,6 +31,15 @@ Every replaced file has a backup on the server (blocked from public view).
 - Homepage "View Gallery" links now go to the matching `/gallery/...` page (backup `index.html.20261202b.bak`)
 - `sitemap.xml`: 5 gallery URLs added (backup `sitemap.xml.20261202.bak`)
 
+## 35framesphotography.com — SEO (Problem 3)
+- New Google descriptions (≤155 chars, no "Best…") on 26 pages; matching schema descriptions
+- Titles: "Wedding Photographer in Bangalore", "Tamil/Telugu/Kannada Wedding Photographer in Bangalore",
+  "Candid Wedding Photography Bangalore" (candid page heading updated too)
+- Main wedding page: new "Choose your wedding" section linking Tamil, Telugu, Kannada, candid,
+  pre-wedding and the wedding gallery; 12-photo portfolio (wrong labels removed); new intro text
+- "See more of our work" gallery button on 23 service and area pages
+- Backups of all 26 pages: `<file>.20261202c.bak`
+
 ## 35frames.in
 - Phone Call/WhatsApp bar, shorter intro bands, viewfinder corners hidden on phones
   (`includes/header.php`, `assets/css/theme.css`; backups `*.20261202.bak`)

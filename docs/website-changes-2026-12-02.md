@@ -111,3 +111,7 @@ Every replaced file has a backup on the server (blocked from public view).
 - Previews: /p3d-preview-blog.html and /p3d-preview-blog-post.php?slug=<slug>. Tested with 3 real posts and one missing slug (404) on phone and desktop: no errors, broken images or overflow. Note: opening a post in the preview adds 1 to its view count.
 - Removed a stray `blog-post.php.new` from the server (it showed the template's PHP source publicly; there were no passwords in it). A local copy is kept.
 - **Phase 3d LIVE (2026-12-02):** blog.html and blog-post.php are published. Backups are saved as `<file>.20261202n.bak` (blocked publicly, 403). Previews deleted and cache cleared. Checked the list and 3 live posts plus a 404, on phone and desktop: canonicals are correct, no noindex, no errors. With the request intercepted, the booking form on a post sends "Maternity (blog-post page form)".
+
+## Phase 4: new logo (preview)
+- The owner supplied the new logo (circle "35" mark with FRAMES / PHOTOGRAPHY, 4000×4000 JPG). It was cut out to a transparent 800×800 PNG; the site's CSS turns it white. Also made: a gold 1200px version, a favicon (16/32/48 .ico), an apple-touch icon (from the circle mark, on white) and a 1200×1200 share image on white.
+- Uploaded alongside the current files, so nothing live changed: assets/images/35-frames-logo-2026.png and assets/images/fav2026/*. The homepage preview with the new logo is /p4-preview-logo.html (noindex).

@@ -18,7 +18,7 @@ Every replaced file has a backup on the server (blocked from public view).
 - Phone layout: gallery shows photos on first screen; Call/WhatsApp bottom bar;
   blog titles below the menu. Block appended to `assets/css/styles.css`
   (backup `styles.css.20261202.bak`); stylesheet version bumped to `?v=20261202`
-- Homepage preview (not public, noindex): `/home-preview-20261202.html`
+- Homepage preview (not public, noindex): `/home-preview-20261202.html` — filled with real Google rating (4.6/63), 3 real reviews, ₹85,000 starting price, Somu text from About page
   — screenshots in `docs/homepage-preview/`
 
 ## 35framesphotography.com — galleries

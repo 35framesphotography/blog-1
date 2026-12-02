@@ -59,7 +59,15 @@ Every replaced file has a backup on the server (blocked from public view).
   gold buttons/badges for readability; stylesheet version `?v=20261202g`.
   Backups: `assets/css/*.css.20261202g.bak`, pages `*.20261202g.bak`
 
-## Phase 1 redesign — hidden previews (not live)
+## Phase 1 redesign — LIVE (wedding, Tamil, Telugu, Kannada, candid)
+- New design live on 5 pages; same address, title, description, H1, FAQs and schema as before.
+  Booking forms connected (Admin → Enquiries + email). Backups `<page>.20261202i.bak`.
+- ₹85,000 package aligned on Tamil/Telugu/Kannada pages to match the main wedding page
+  (includes traditional videography + 50-page album). Previews of these 5 deleted.
+- Pre-wedding page NOT switched yet: waiting on starting price (₹65,000 table vs ₹26,700 FAQ);
+  preview still at `/p1-preview-pre-engagement-photoshoot-in-bangalore.html`.
+
+## Phase 1 redesign — hidden previews (history)
 - `/p1-preview-wedding-photography-bangalore.html` and the Tamil, Telugu, Kannada, candid and
   pre-wedding equivalents (`/p1-preview-<page>.html`), noindex. Same headings, FAQs and packages
   as the live pages; new homepage design. Screenshots in `docs/phase1-preview/`.

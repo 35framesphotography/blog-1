@@ -105,3 +105,6 @@ Preview: https://35framesphotography.com/preview-home-20261203.html (noindex). B
   - The wedding card is now twice the size of the others.
   - Cards are sized by photo shape (4:5) instead of a fixed 600px height.
 - Checked on phone and desktop: no sideways scroll, no broken images, no errors.
+- Update (user: "Can keep older colour"): the preview now keeps the site's original colours:
+  - the warm orange-tinted hero overlay and darker photo filter
+  - the original orange gradient (#FF6B35 → #FFB84D) on the italic accent words, instead of the lighter peach.

@@ -326,9 +326,14 @@ h1, h2, h3, .hero-title, .section-title, .pv-section h2, .pv-story-text h3 {
 @media (max-width: 768px) {
     .pv-section, .faqs { padding: 72px 0; }
     .pv-trust { padding: 64px 0; }
-    .pv-stats { gap: 0; }
-    .pv-stats > div { padding: 0 14px; }
-    .pv-stats strong { font-size: 30px; }
+    .pv-stats { gap: 0; flex-wrap: nowrap; }
+    .pv-stats > div { flex: 1; padding: 0 8px; }
+    .pv-stats strong { font-size: 28px; }
+    .pv-stats span { font-size: 9px; letter-spacing: 1.5px; display: block; line-height: 1.4; }
+    .pv-eyebrow, .section-subtitle { letter-spacing: 3px; gap: 10px; }
+    .pv-eyebrow::before, .pv-eyebrow::after, .section-subtitle::before, .section-subtitle::after { width: 16px; }
+    .pv-ritual span { font-size: 0; padding: 48px 14px 14px; }
+    .pv-ritual b { font-size: 20px; margin: 0; }
     .pv-story { margin-bottom: 56px; }
     .pv-story-text h3 { font-size: 30px; }
     .pv-review { padding: 28px 22px; }

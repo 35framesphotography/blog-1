@@ -56,3 +56,13 @@ were made on top of it. Backups of the 27 changed pages: `<file>.20261203c.bak` 
   `/p3e-preview-gallery-<weddings|engagement|maternity|kids-family|corporate>.html`; going live at `/gallery/<name>/`.
 - Previews checked on phone and desktop: no errors, no broken images, no sideways scroll.
 - Colours: owner asked to keep the site black and orange. The reviews band (13 live pages) and the gallery previews now use the site orange (#FF6B35 to #FFB84D gradient) instead of gold.
+
+## 3 December: Tamil, Kannada and gallery pages LIVE (owner approved)
+- Live: /tamil-wedding-photography-bangalore.html, /kannada-wedding-photography-bangalore.html (index, follow)
+  and /gallery/weddings/, /gallery/engagement/, /gallery/maternity/, /gallery/kids-family/, /gallery/corporate/.
+- Menu and footer on every page now list Tamil and Kannada next to Telugu. Main wedding page has a
+  "Choose your wedding" row (Tamil, Telugu, Kannada, candid, pre-wedding, wedding gallery); gallery.html has
+  "Choose a gallery" buttons above the grid. sitemap.xml: 7 URLs added (54 total).
+- 35 files changed; backups `<file>.20261203e.bak` (403 publicly). Previews deleted, cache cleared.
+- Checked on phone and desktop: all 35 live files match the built ones, correct canonicals, no errors,
+  no broken photos, no sideways scroll. (The empty-src lightbox image on / and gallery.html is old and invisible.)

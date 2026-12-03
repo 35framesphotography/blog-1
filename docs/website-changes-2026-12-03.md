@@ -343,3 +343,29 @@ Only hidden or technical fixes were applied. Visible changes wait for the owner'
   - The description line was rewritten.
   - Backup: `index.html.20261203s.bak`.
   - Options B, C and D were not applied.
+
+## "Fix any issues": owner's go-ahead (backups: `*.20261203t.bak`)
+No design changes were made.
+
+- **Blog cover photos.** 6 posts lost their cover (and in two cases inline) images in the restore. They now use gallery photos, and the alt text was updated for the two inline images. The original rows are saved locally. A one-time token-protected script made the update; it was deleted and now returns 404.
+
+  | Post | New photo |
+  |---|---|
+  | pre-wedding-photoshoot-one-location-or-two | Engagement-28 |
+  | maternity-photoshoot-props-personal-details | Maternity-8 |
+  | maternity-photoshoot-outfits-clothing-change-plan | Maternity-9 |
+  | baby-shower-reels-highlight-planning | Maternity-2 |
+  | maternity-photoshoot-location-readiness-guide | Maternity-1 |
+  | maternity-photography-references-visual-brief | Maternity-11 |
+
+- **Product photography removed again:**
+  - the page was deleted (backup kept)
+  - `/product-photography-in-bangalore.html` now redirects (301) to `/services/`
+  - removed: the menu links on every page, the /services/ card, the empty gallery filter and the sitemap entry
+- **/bangalore/:** "5-Star Rated … hundreds" was changed to "Rated 4.6 on Google".
+- **Displayed email.** `35framesphotography@gmail.com` became `info@35framesphotography.com` on every page, in the schema and in the `blog-post.php` template. Enquiry form notifications still go to Gmail (`api/enquiries.php` is unchanged), and info@ forwards to Gmail.
+- **Home page.** The `<title>`, meta description and og tags now describe South Indian wedding photography, replacing "Luxury Photography Services".
+- **Checks:**
+  - all 62 sitemap pages return 200, with no broken links or images
+  - no page still links to product photography or shows the Gmail address
+  - no page errors and no sideways scrolling on a phone

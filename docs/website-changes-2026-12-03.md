@@ -215,3 +215,10 @@ Backups are saved as `<file>.20261203k.bak` (39 pages).
 - **Footer email.** The "Email us" link on all 39 pages now points to info@35framesphotography.com instead of the Gmail address, so the site consistently shows info@. Mail to info@ forwards to Gmail.
 - **/services/ "WhatsApp Us" button.** It was WhatsApp green and is now an orange outline. It sits next to the solid orange "Get a Free Quote" button.
 - **Checks.** No sideways scrolling on phone width and no page errors.
+
+## /bangalore/ rating claim corrected (LIVE)
+- **Checked against Google.** The Google Business Profile (via Windsor.ai) showed 4.6 stars from 63 reviews on 2026-12-03.
+- **Old wording.** "5-Star Rated · Consistently rated 5 stars on Google by hundreds of Bangalore families" was not accurate.
+- **New wording.** "Highly Rated on Google · Rated 4.6 out of 5 by 60+ Bangalore families who have reviewed us on Google."
+- **Backup.** `bangalore/index.html.20261203l.bak`
+- **Only instance.** No other page claims a star rating, and the site's search data contains no rating figures.

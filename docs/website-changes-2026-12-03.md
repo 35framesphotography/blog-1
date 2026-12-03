@@ -71,3 +71,4 @@ Owner asked for the original dark design (as on 30 November) and approved the pr
 - Verified: every page served byte-identical to the upload, 46 sitemap URLs return 200, redirects work, cache cleared.
 - Left as in the original: homepage shows info@35framesphotography.com in the contact block, and the footer credit "Design & Develop By Digital Marketing Company in Jaipur".
 - Copy of what is live: `docs/site-snapshot-2026-12-03-old-design/`.
+- Email shown on the homepage and 10 page footers changed from the info@ address to the studio Gmail address (owner request).

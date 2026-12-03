@@ -337,3 +337,9 @@ Only hidden or technical fixes were applied. Visible changes wait for the owner'
 - **Visible changes previewed, awaiting approval:**
   - home page hero text, title and description
   - the /bangalore/ "5-Star Rated … hundreds" claim, to become "Rated 4.6 on Google"
+- **Option A applied, with the owner's approval.** The home page hero text was changed as in the preview. The design, colours and photo are unchanged.
+  - The subtitle is now "Since 2004 · HSR Layout, Bengaluru".
+  - The H1 is now "South Indian Wedding Photography in Bangalore".
+  - The description line was rewritten.
+  - Backup: `index.html.20261203s.bak`.
+  - Options B, C and D were not applied.

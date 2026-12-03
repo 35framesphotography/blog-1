@@ -144,3 +144,13 @@ Still wrong on this version (fixed in the 2 Dec work, needs the backup or a redo
 - Titles over 65 characters on 22 pages and descriptions over 160 characters on 25 pages.
 - Large photos again (for example `35F00173 (1).JPG` is 22 MB, an engagement photo is 10.5 MB).
 - Old homepage, old logo, no gallery pages, no Tamil/Kannada/pre-wedding pages, no llms.txt.
+
+## 2026-12-03: no backup available, rebuilding on the current site
+The owner has no backup from after the 2 December work, so the lost changes are being redone on the current site. Backups of each replaced file are on the server (403 publicly).
+- **New logo** on 35framesphotography.com again, from docs/logo-2026/: 35-Frames-Photography.png, favicon.ico, apple-touch-icon.png, plus favicon-16/32/48 PNGs made from the circle mark. Old files: `.20261203c.bak`. CDN cache cleared. The menu and main footer already turn the logo white. 14 pages (area pages, Haldi, Baby shower, Naming, Housewarming, Birthday, Candid, Telugu) use `bl-footer-logo`, which had no filter, so the black logo was invisible on the dark footer. An inline `style="filter:brightness(0) invert(1)"` was added to that image on those 14 pages (backups `.20261203c.bak`). Checked on desktop and phone.
+- **Titles and descriptions** on 25 pages (homepage, wedding, Telugu, candid, pre-wedding, haldi, ceremonies, kids, family, couple, maternity, corporate, product, /bangalore/, /services/ and the 7 area pages): titles ≤60 characters and descriptions ≤155, no "Best…", phone number kept. Same text in og/twitter tags. Homepage title: "South Indian Wedding Photographer in Bangalore | 35 Frames". Backups `.20261203d.bak`. Checked live: all match, JSON-LD valid, canonicals kept, no noindex.
+- **llms.txt** added (studio address, phone, Gmail address, map, Instagram, Facebook, 35frames.in, links to every service and area page). All links return 200. YouTube is not listed because its address is not on this version of the site.
+- **Photos not recompressed:** the Hostinger CDN already resizes them (1600 px) and serves WebP (the 22 MB photo reaches browsers as about 300 KB). The CDN does not give out the full originals, so they could not be backed up before replacing; left as they are.
+- **Snapshot:** a copy of the public pages, CSS, JS, sitemap, robots.txt, llms.txt and .htaccess is in `docs/site-snapshot-2026-12-03/`, to restore from if the server is rolled back again.
+
+Still not redone (only screenshots of them exist): new homepage design, Phase 1–3 page redesigns, gallery pages, Tamil/Kannada pages, menu changes, gold colours, phone Call/WhatsApp bar.

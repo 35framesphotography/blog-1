@@ -122,3 +122,11 @@ Every replaced file has a backup on the server (blocked from public view).
 - On the server, .htaccess already had a block "GSC old addresses still in Google (added 2026-12-02)", saved at 17:18 UTC on 2026-12-02. It was not added from this conversation, and it covered 11 of the 13 broken addresses.
 - Added the 2 missing redirects: /blog/wedding-photography-cost-bangalore.html → /blog/how-much-does-wedding-photography-cost/, and /blog/product-photography-for-small-businesses/ → /corporate-photography-in-bangalore.html. Backup: .htaccess.20261203a.bak.
 - Checked all 92 addresses in the export: 91 now end on a working page. /layouts/footer-simple/ returns 410 Gone on purpose (an old theme file, not a page).
+
+## 2026-12-03 ~02:55 UTC: 35framesphotography.com found rolled back
+- A check of the live site and the server files showed that the 2 December work on 35framesphotography.com is gone. The server holds an older copy of the site (sitemap.xml last changed 2026-10-13).
+- Missing on the server: every `.bak` backup, `/gallery/*` pages, `llms.txt`, the new homepage (title is back to "35 Frames Photography | Luxury Photography Services"), the new logo, and the "GSC old addresses" redirect block in `.htaccess`. Old Search Console addresses (/contact/, /about-us/, /portfolio-category/*, the cost-blog .html) return 404 again.
+- `sitemap.xml` lists /blog/product-photography-for-small-businesses/, which returns 404.
+- No Git deployment is linked to the site, so a Git deploy did not cause this. Likely a backup restore or file upload from hPanel.
+- 35framesphotography.in still redirects (301) to the .com site.
+- Nothing was changed on the server during this check.

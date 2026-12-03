@@ -303,3 +303,37 @@ Backups are saved as `<file>.20261203k.bak` (39 pages).
   - They used to read "View Our Work" (`#portfolio`) and "Book a Session" (`#contact`).
   - Backup: `index.html.20261203q.bak`.
 - **Checks.** Checked on a phone (390 px) and on desktop: no page errors, no sideways scrolling, and "Check Your Date" scrolls to the contact form.
+
+## Second analysis, on the restored site (backups: `*.20261203r.bak`)
+Only hidden or technical fixes were applied. Visible changes wait for the owner's approval of the preview pictures.
+
+### Fixed
+- **Call and WhatsApp click tracking** was broken on 8 service pages: a typo (`a[href^<TAB>el:]`) stopped the script. Fixed.
+- **/gallery.html:** 2 damaged expand icons repaired, and a canonical tag added.
+- **/blog.html:** the canonical tag now points to `/blog.html`, not `/blog`, which redirects.
+- **Shorter titles and descriptions** on 23 pages, with og and twitter tags updated to match. The visible page text is unchanged.
+- **Sitemap:**
+  - removed `/blog/product-photography-for-small-businesses/`, which returned 404
+  - added 16 blog posts that were missing
+  - it now has 63 URLs
+- **Redirects added to `.htaccess`** for addresses the restore removed but blog posts still link to:
+  - `/gallery/{weddings,engagement,maternity,kids-family,corporate}/` → `/gallery.html`
+  - tamil and kannada wedding pages → `/wedding-photography-bangalore.html`
+  - the old product blog URL → `/services/`
+
+### Checks
+- All 63 sitemap pages return 200, and there are no broken links.
+- No page errors except /services/, which still requests the missing product image (see below).
+
+### Still open
+- **Missing cover images:** the restore removed 6 cover images from `assets/uploads`. These posts show broken images:
+  - pre-wedding-photoshoot-one-location-or-two
+  - maternity-photoshoot-props-personal-details
+  - maternity-photoshoot-outfits-clothing-change-plan
+  - baby-shower-reels-highlight-planning
+  - maternity-photoshoot-location-readiness-guide
+  - maternity-photography-references-visual-brief
+- **Product photography:** the page and its links came back with the restore, and the /services/ card image returns 404.
+- **Visible changes previewed, awaiting approval:**
+  - home page hero text, title and description
+  - the /bangalore/ "5-Star Rated … hundreds" claim, to become "Rated 4.6 on Google"

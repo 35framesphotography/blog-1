@@ -200,3 +200,9 @@ A colour scan of all 53 pages found the last pages that weren't black and orange
 
 Noted, not changed: /bangalore/ "5-Star Rated: consistently rated 5 stars on Google by hundreds of Bangalore families".
 This should match the real Google rating and review count.
+
+## Email and lead routing (checked, no change needed)
+- The site keeps showing **info@35framesphotography.com** (owner's choice).
+- The info@ mailbox forwards to 35framesphotography@gmail.com and keeps a copy. The forwarder is active and confirmed.
+- Website form leads email 35framesphotography@gmail.com directly (`api/enquiries.php`, NOTIFY_EMAIL).
+- Live test on 2026-12-03: the test enquiry ("TEST - website lead check") reached the Gmail inbox within about a minute, not spam. The test row stays in the admin enquiries list and can be deleted there.

@@ -61,3 +61,13 @@ Before/after baseline for review in ~4 weeks: Search Console Dec 2025–Nov 2026
   - sitemap.xml: added Tamil and Kannada pages (48 URLs, all 200).
 - Not recoverable from any copy: the 4 gallery category pages, the founder photo, and the other session's 03:30 rebuilt homepage/wedding page/phone-menu fix (it never saved them; the premium versions from 02:00 are live instead).
 - Full copy of what is now live: `docs/site-snapshot-2026-12-03-rebuild/` (.htaccess saved as htaccess.txt).
+
+## Old dark design back live (2026-12-03, ~07:00 UTC)
+
+Owner asked for the original dark design (as on 30 November) and approved the preview.
+- 14 files changed: homepage = original 13 Oct homepage ("Timeless Elegance. Unforgettable Stories.") with the newer title/description and corrected map coordinates; wedding, Telugu, pre-wedding, candid, haldi, couple, housewarming, naming, baby shower, HSR, Koramangala pages = old design from the other session's snapshot (with its fixes) plus the 7 approved Google titles; sitemap (46 URLs, Tamil/Kannada removed); .htaccess (Tamil/Kannada pages 301 → wedding page).
+- Kept: About page with Somu, contact map fix, enquiry email alerts, redirects, llms.txt, styles.css menu-logo fix.
+- premium.css stays on the server but no page loads it. The premium version is saved in `docs/site-snapshot-2026-12-03-rebuild/`.
+- Verified: every page served byte-identical to the upload, 46 sitemap URLs return 200, redirects work, cache cleared.
+- Left as in the original: homepage shows info@35framesphotography.com in the contact block, and the footer credit "Design & Develop By Digital Marketing Company in Jaipur".
+- Copy of what is live: `docs/site-snapshot-2026-12-03-old-design/`.

@@ -25,3 +25,19 @@
   and the `.20261203b.bak` copies on .com are gone. The 35frames.in change (20+) is unaffected.
 - Still missing on .com: Tamil and Kannada wedding pages, `/gallery/...` pages, `llms.txt`, Search Console redirects.
 - Next: restore a backup from late 2 December or 3 December if one exists; otherwise rebuild on the current files.
+
+## 3 December, after the restore (about 08:10 UTC)
+The owner's restore was from the 2 December backup, which was taken before that day's work. These changes
+were made on top of it. Backups of the 27 changed pages: `<file>.20261203c.bak` (403 publicly).
+- **Experience wording (again):** "over 20 years" / "20+" on 26 pages, the same edits as earlier today.
+  All 47 sitemap pages checked; no "two decades", "22+" or "over 22 years" left.
+- **Google reviews link:** a "Read all reviews on Google" band (links to the studio's Google Maps listing,
+  no rating number shown so it can't go out of date) added to the 13 pages that had no reviews link:
+  homepage (above the FAQ), About, Contact, /services/, /bangalore/, and the wedding, maternity, family,
+  couple, kids, pre-wedding, corporate and product pages. The 14 newer-design pages already had one.
+- **Phone-friendly forms (23 forms):** email and message are now optional (the server already treated them
+  as optional), labelled "(optional)"; name and email autofill; on phones, fields use 16px text so iPhones
+  don't zoom in, 48px tall fields and a full-width send button. Checked on an iPhone-sized screen: the
+  homepage, Contact and Haldi forms send with only name, phone and event (request intercepted, nothing saved).
+- Still missing after the restore: Tamil and Kannada wedding pages, `/gallery/...` pages, `llms.txt`,
+  the redirects for old Search Console addresses, and the 2 December homepage design.

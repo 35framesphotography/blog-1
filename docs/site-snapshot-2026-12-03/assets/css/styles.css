@@ -3963,3 +3963,8 @@ ul {
     .mnav-acc-panel { transition: none !important; }
     .mnav-cta::after { animation: none; }
 }
+
+
+/* 2026-12-03: keep the menu logo visible and fit the long menu on 993-1300px screens */
+.nav-logo{flex-shrink:0}.nav-logo img{object-fit:contain;flex-shrink:0;width:auto}
+@media (min-width:993px) and (max-width:1300px){.nav-container{padding-left:20px;padding-right:20px}.nav-menu{gap:12px;padding-left:16px;padding-right:16px}.nav-link{font-size:12px;letter-spacing:.6px}.nav-logo img{height:56px}}

@@ -257,3 +257,20 @@ Backups are saved as `<file>.20261203k.bak` (39 pages).
 - **How they were published.** They went in through a one-time token-protected script, which was deleted straight after running; its URL now returns 404.
 - **Sitemap.** The 3 new posts were added, bringing it to 70 URLs; backup: `sitemap.xml.20261203n.bak`.
 - **Checks.** All 3 return 200, with correct titles and canonicals, no broken images, no sideways scrolling on a phone and no page errors. They also appear on /blog.html.
+
+## Fixes from the site analysis (backups: `*.20261203o.bak`)
+- **/gallery.html:** repaired 2 damaged "expand" icon paths, so all 87 icons now use the same correct shape. The browser errors are gone.
+- **/services/ product card:** the image linked to a missing file and fell back to a corporate conference photo. It is now an orange box icon with "Product & e-commerce", until real product photos are available.
+- **Shorter Google descriptions:**
+  - home: 187 → 155 characters (the unverifiable "1,500+ weddings" claim was dropped)
+  - /bangalore/: 183 → 146
+  - /services/: 216 → 149
+- **Shorter titles:**
+  - home: 70 → 55, now "South Indian Wedding Photographer Bangalore | 35 Frames"
+  - /bangalore/: 69 → 56
+  - /gallery/engagement/: 67 → 55
+  - og:title tags were updated to match.
+- **/blog.html:** added a "Planning guides" intro section below the post grid, with about 150 words and 6 links to key guides (all return 200).
+- **Checks:**
+  - checked on a phone (390 px) and on desktop: no page errors, no failed requests, no sideways scrolling
+  - the cache was cleared

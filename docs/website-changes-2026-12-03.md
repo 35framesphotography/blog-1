@@ -55,3 +55,4 @@ were made on top of it. Backups of the 27 changed pages: `<file>.20261203c.bak` 
   Kids & Family (71, includes birthdays), Corporate (22), taken from Admin → Gallery and refreshed from it on load.
   `/p3e-preview-gallery-<weddings|engagement|maternity|kids-family|corporate>.html`; going live at `/gallery/<name>/`.
 - Previews checked on phone and desktop: no errors, no broken images, no sideways scroll.
+- Colours: owner asked to keep the site black and orange. The reviews band (13 live pages) and the gallery previews now use the site orange (#FF6B35 to #FFB84D gradient) instead of gold.

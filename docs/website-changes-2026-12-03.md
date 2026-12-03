@@ -29,3 +29,21 @@
 - On approval: back up the live premium.css and the 3 pages as `.20261203r.bak`, copy v5 over premium.css, add the 2 lines (`premium.css?v=5`) to the 3 pages, then delete the previews and the preview CSS and clear the cache.
 - **LIVE (2026-12-03):** approved by the owner. The pre-wedding, candid and haldi pages each got the 2 lines (`premium.css?v=5`). premium.css was updated to v5 (old copy: `premium.css.20261203r.bak`). Page backups: `<page>.20261203r.bak` (403 publicly). Each live page matches its built file byte for byte. Previews and premium-v5-preview.css deleted (404). Cache cleared.
 - Checked all 8 premium pages (home, 4 wedding, pre-wedding, candid, haldi) on desktop and iPhone 13: 200 status, ivory sections, Cormorant headings, no sideways scroll, robots index, GA present, form present, no script errors.
+
+## Google titles and descriptions for near-page-1 pages (live)
+
+Changed `<title>`, meta description, og:title/description and twitter:title/description only (6 lines per page). Backups: `<page>.20261203s.bak` (403 publicly). Served pages verified byte-identical to the uploaded files; cache cleared.
+
+| Page | New title | New description |
+|---|---|---|
+| couple-photoshoot-in-bangalore.html | Couple Photoshoot in Bangalore from ₹9,999 \| 35 Frames | Couple photoshoots in Bangalore from ₹9,999 for anniversaries, pre- and post-wedding sessions. Relaxed, candid portraits. See packages and book. |
+| housewarming-photography-bangalore.html | Housewarming & Griha Pravesh Photographer, Bangalore | Housewarming, Griha Pravesh and Gruhapravesham photography in Bangalore from ₹8,999: homam, rituals, family and your new home. See packages. |
+| naming-ceremony-photography-bangalore.html | Naming Ceremony Photography Bangalore \| from ₹10,000 | Naming ceremony (Namakaranam) photography in Bangalore from ₹10,000: the rituals, the cradle and the whole family, candid and traditional. |
+| baby-shower-photography-bangalore.html | Baby Shower & Godh Bharai Photography Bangalore | Baby shower, Seemantham, Godh Bharai and Valaikaappu photography in Bangalore from ₹10,000: rituals, family and candid moments. |
+| haldi-photography-bangalore.html | Haldi Ceremony Photographers Bangalore \| from ₹9,999 | Haldi and Nalangu photography in Bangalore from ₹9,999: colour, laughter and family, photographed candidly. See packages and book. |
+| bangalore/wedding-photographer-hsr-layout.html | Photo Studio & Wedding Photographer in HSR Layout | Our photo studio is in HSR Layout 5th Sector, Bangalore. Weddings, couple, baby and family shoots, candid and traditional. Call or WhatsApp. |
+| bangalore/wedding-photographer-koramangala.html | Wedding Photographer & Photo Studio near Koramangala | Wedding and event photographer for Koramangala, Bangalore, close to our HSR Layout studio. Candid and traditional South Indian weddings. |
+
+Blog post `/blog/best-photography-spots-in-bangalore/` is rendered by blog-post.php from the database (`seo_title`, `seo_description`), so it is changed in Admin → Posts → editor (SEO Title / SEO Description), not by file upload. Proposed: "9 Best Photography Spots in Bangalore (2026 Guide)".
+
+Before/after baseline for review in ~4 weeks: Search Console Dec 2025–Nov 2026 in `docs/search-console-2026-11/`.

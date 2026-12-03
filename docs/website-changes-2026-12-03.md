@@ -72,3 +72,12 @@ Owner asked for the original dark design (as on 30 November) and approved the pr
 - Left as in the original: homepage shows info@35framesphotography.com in the contact block, and the footer credit "Design & Develop By Digital Marketing Company in Jaipur".
 - Copy of what is live: `docs/site-snapshot-2026-12-03-old-design/`.
 - Email shown on the homepage and 10 page footers changed from the info@ address to the studio Gmail address (owner request).
+
+## Photo resizing preview (not live)
+
+- WebP copies of 289 homepage and gallery photos were uploaded to `assets/webp/<original path>.webp` (long edge up to 1600 px, quality 80). No live page uses them yet.
+- Preview pages (noindex): `/preview-photos-home.html` and `/preview-photos-gallery.html`.
+- Incident: the first batch was placed next to the originals. `api/gallery.php` lists every file in each category folder, so the live gallery briefly showed 12 duplicate photos. They were deleted within about 30 minutes and the cache was cleared. Copies now live only under `assets/webp/`, which the gallery doesn't scan.
+- Full-scroll photo download (desktop): home 11.0 MB → 3.5 MB; gallery 16.3 MB → 6.0 MB.
+- Mobile Lighthouse, 2 runs each: home 93/97 → 96/99 (LCP 2.9/2.3 s → 2.5/1.8 s); gallery about the same (89/90 → 90/88, LCP 3.5 s).
+- Quality comparison: `docs/photo-quality-compare.jpg`.

@@ -1,0 +1,176 @@
+<title>35 Frames Site Health</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout: one reading column on ivory, numbers in quiet tables, the site's own charcoal + champagne gold */
+:root{
+  --bg:#F8F4EC; --paper:#FFFDF8; --ink:#1E1C1A; --soft:#5C564E; --line:#E2D8C6;
+  --gold:#7E602E; --gold-bg:#EFE3C8;
+  --good:#2F6B3A; --good-bg:#E0EEDC; --warn:#8A5A00; --warn-bg:#F6E6C4; --bad:#9B2C1F; --bad-bg:#F5DCD6;
+  --display:"Cormorant Garamond",Georgia,"Times New Roman",serif;
+  --body:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#1E1C1A; --paper:#27241F; --ink:#F1EBDF; --soft:#B5AC9E; --line:#3D3830;
+  --gold:#D9C29A; --gold-bg:#3A3122;
+  --good:#9ED3A3; --good-bg:#22352400; --warn:#E9C27A; --warn-bg:#3A2F1A; --bad:#F0A496; --bad-bg:#3D2420; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#1E1C1A; --paper:#27241F; --ink:#F1EBDF; --soft:#B5AC9E; --line:#3D3830;
+  --gold:#D9C29A; --gold-bg:#3A3122;
+  --good:#9ED3A3; --good-bg:#22352400; --warn:#E9C27A; --warn-bg:#3A2F1A; --bad:#F0A496; --bad-bg:#3D2420; color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font:15px/1.6 var(--body)}
+.wrap{max-width:860px;margin:0 auto;padding-block:40px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:grid;gap:44px}
+h1,h2{font-family:var(--display);font-weight:600;text-wrap:balance;margin:0;line-height:1.15}
+h1{font-size:clamp(2rem,6vw,2.9rem)}
+h2{font-size:1.75rem;margin-bottom:12px}
+h3{font-size:1rem;margin:22px 0 6px}
+p{margin:0 0 10px;max-width:68ch}
+.eyebrow{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:600;margin-bottom:8px}
+.lede{color:var(--soft);font-size:1.02rem;margin-top:12px}
+.summary{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.summary div{background:var(--paper);border:1px solid var(--line);padding:16px 18px}
+.summary b{display:block;font-family:var(--display);font-size:1.25rem;margin-bottom:4px}
+.summary span{color:var(--soft);font-size:.9rem}
+.tbl{overflow-x:auto;border:1px solid var(--line);background:var(--paper)}
+table{border-collapse:collapse;width:100%;font-size:.9rem;font-variant-numeric:tabular-nums}
+th,td{padding:9px 12px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
+th{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--soft);font-weight:600}
+tr:last-child td{border-bottom:0}
+td.n,th.n{text-align:right}
+.pill{display:inline-block;padding:1px 8px;font-size:.8rem;font-weight:600;border-radius:2px}
+.g{color:var(--good);background:var(--good-bg)} .w{color:var(--warn);background:var(--warn-bg)} .r{color:var(--bad);background:var(--bad-bg)}
+ul{margin:0;padding-left:20px;display:grid;gap:6px;max-width:72ch}
+.note{font-size:.85rem;color:var(--soft);margin-top:10px}
+.plan{display:grid;gap:10px;counter-reset:step;padding:0;list-style:none}
+.plan li{background:var(--paper);border:1px solid var(--line);padding:14px 18px 14px 56px;position:relative}
+.plan li::before{counter-increment:step;content:counter(step);position:absolute;left:18px;top:12px;font-family:var(--display);font-size:1.6rem;color:var(--gold);line-height:1}
+.plan b{display:block}
+.plan span{color:var(--soft);font-size:.9rem}
+.ask{background:var(--gold-bg);padding:18px 20px}
+code{font-size:.85em;background:var(--gold-bg);padding:0 4px}
+</style>
+
+<div class="wrap">
+
+<header>
+  <div class="eyebrow">35framesphotography.com · 3 December 2026</div>
+  <h1>Speed and Search Console report</h1>
+  <p class="lede">The site is technically healthy and loads fast. What holds it back is Google ranking: almost all visitors arrive by searching the studio's name, and the money searches like "wedding photography bangalore" sit on page 5–6.</p>
+</header>
+
+<section class="summary" aria-label="Summary">
+  <div><b>Speed: good</b><span>Mobile scores 86–100. Images are the main thing left to fix.</span></div>
+  <div><b>Technical SEO: clean</b><span>63 sitemap pages all load, no duplicate titles, old links redirect.</span></div>
+  <div><b>Rankings: the gap</b><span>Only 38 of 491 non-brand query clicks in 12 months. Wedding searches average position 47.</span></div>
+</section>
+
+<section>
+  <h2>1. Speed (Google Lighthouse, mobile)</h2>
+  <p>Score out of 100. LCP is the time until the main photo appears; Google wants it under 2.5 s.</p>
+  <div class="tbl"><table>
+    <thead><tr><th>Page</th><th class="n">Speed</th><th class="n">LCP</th><th class="n">Access.</th><th class="n">SEO</th></tr></thead>
+    <tbody>
+      <tr><td>Contact</td><td class="n"><span class="pill g">100</span></td><td class="n">1.6 s</td><td class="n">–</td><td class="n">–</td></tr>
+      <tr><td>Home</td><td class="n"><span class="pill g">97</span></td><td class="n">2.2 s</td><td class="n">92</td><td class="n">100</td></tr>
+      <tr><td>Blog</td><td class="n"><span class="pill g">97</span></td><td class="n">2.2 s</td><td class="n">–</td><td class="n">–</td></tr>
+      <tr><td>About</td><td class="n"><span class="pill g">90</span></td><td class="n">3.5 s</td><td class="n">–</td><td class="n">–</td></tr>
+      <tr><td>Bangalore area page</td><td class="n"><span class="pill g">90</span></td><td class="n">3.5 s</td><td class="n">–</td><td class="n">–</td></tr>
+      <tr><td>Wedding</td><td class="n"><span class="pill w">89</span></td><td class="n">3.6 s</td><td class="n">92</td><td class="n">100</td></tr>
+      <tr><td>Gallery</td><td class="n"><span class="pill w">87</span></td><td class="n">3.4 s</td><td class="n">95</td><td class="n">92</td></tr>
+      <tr><td>Tamil wedding</td><td class="n"><span class="pill w">86</span></td><td class="n">3.9 s</td><td class="n">92</td><td class="n">100</td></tr>
+      <tr><td>Pre-wedding</td><td class="n"><span class="pill w">86</span></td><td class="n">4.0 s</td><td class="n">–</td><td class="n">–</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">No layout jumping (CLS ≈ 0) and no blocking scripts on any page. Server response time and blocked Google Analytics calls in the test came from the test environment, so they are left out.</p>
+
+  <h3>What slows the slower pages</h3>
+  <ul>
+    <li><b>Full-size photos used as small tiles.</b> About 1.1–1.25 MB per page could be saved by serving resized copies. The wedding hero photo is 2.1 MB at the source.</li>
+    <li><b>Fonts and CSS load before anything shows.</b> Costs about 0.6–0.9 s on first paint.</li>
+    <li><b>Images have no width and height.</b> Fine today, but adding them protects against layout jumps.</li>
+    <li><b>CSS and JavaScript are cached only briefly.</b> Photos are cached for a year; the style and script files should be too.</li>
+    <li><b>Gallery page is heavy:</b> 4.6 MB and 2,097 page elements.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>2. Accessibility and small bugs</h2>
+  <ul>
+    <li>White text on the WhatsApp green button is hard to read (contrast 1.98, needs 4.5).</li>
+    <li>Crossed-out items in the package lists are too faint (2.33).</li>
+    <li>Gold phone and footer links look the same as the surrounding text.</li>
+    <li>Footer headings skip levels (screen readers).</li>
+    <li>Gallery page: one broken icon (a damaged SVG path) and a "LEARN MORE" link that does not say where it goes.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>3. Technical SEO check</h2>
+  <ul>
+    <li><span class="pill g">OK</span> All 63 sitemap pages return 200, none blocked from Google, no duplicate titles, robots.txt correct.</li>
+    <li><span class="pill g">OK</span> The old URLs that showed as 404 in Search Console now redirect (301) to the right pages.</li>
+    <li><span class="pill w">Fix</span> Blog page says its main address is <code>/blog</code>, but <code>/blog</code> redirects back to <code>/blog.html</code>. Google sees a loop of signals.</li>
+    <li><span class="pill w">Fix</span> Two gallery titles are too long for Google (Weddings 73 and Corporate 72 characters; aim for ~60).</li>
+    <li><span class="pill w">Fix</span> Five gallery category pages each have one photo with an empty description.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>4. Search Console, Dec 2025 – Nov 2026</h2>
+  <p><b>831 clicks from 20,756 appearances in Google.</b> Clicks peaked at 122 in May and dropped to 54 in November while appearances kept growing. Phone users see the site at an average position of 13; desktop at 31.</p>
+  <p>Searches for the studio name brought 451 of the clicks. Everything else brought very few:</p>
+  <div class="tbl"><table>
+    <thead><tr><th>Search topic (without brand name)</th><th class="n">Appearances</th><th class="n">Clicks</th><th class="n">Avg. position</th></tr></thead>
+    <tbody>
+      <tr><td>Wedding / candid / bridal</td><td class="n">5,405</td><td class="n">4</td><td class="n"><span class="pill r">47</span></td></tr>
+      <tr><td>Maternity / baby / newborn</td><td class="n">1,070</td><td class="n">7</td><td class="n"><span class="pill r">41</span></td></tr>
+      <tr><td>Photo studio</td><td class="n">784</td><td class="n">1</td><td class="n"><span class="pill w">21</span></td></tr>
+      <tr><td>Pre-wedding / couple</td><td class="n">686</td><td class="n">8</td><td class="n"><span class="pill w">25</span></td></tr>
+      <tr><td>"… near me"</td><td class="n">590</td><td class="n">3</td><td class="n"><span class="pill w">13</span></td></tr>
+      <tr><td>Kids / family / birthday</td><td class="n">274</td><td class="n">2</td><td class="n"><span class="pill r">38</span></td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>The biggest single gap</h3>
+  <p>"wedding photography bangalore" and its close variants appear about 2,500 times a year, at positions 50–60. The wedding page showed 3,422 times and got 4 clicks. Reaching page 1 here is worth more than everything else combined, but it takes months: stronger page content, real wedding stories linked from it, and more Google reviews.</p>
+
+  <h3>Quick wins: already close to page 1</h3>
+  <div class="tbl"><table>
+    <thead><tr><th>Search or page</th><th class="n">Position</th></tr></thead>
+    <tbody>
+      <tr><td>/bangalore/ area page</td><td class="n">3.8</td></tr>
+      <tr><td>Koramangala photographer</td><td class="n">5.2</td></tr>
+      <tr><td>"photo studio near me" (253 appearances, 0 clicks)</td><td class="n">6.6</td></tr>
+      <tr><td>HSR Layout photographer</td><td class="n">9.1</td></tr>
+      <tr><td>Naming ceremony</td><td class="n">10.4</td></tr>
+      <tr><td>Haldi</td><td class="n">12.7</td></tr>
+      <tr><td>Baby shower</td><td class="n">13.3</td></tr>
+      <tr><td>Housewarming</td><td class="n">15.4</td></tr>
+      <tr><td>Best photography spots blog (1,307 appearances)</td><td class="n">15.9</td></tr>
+      <tr><td>Couple photoshoot</td><td class="n">17.5</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">Pages at positions 4–10 that get few clicks usually need a better title and description in Google, not a new page.</p>
+</section>
+
+<section>
+  <h2>5. Recommended order</h2>
+  <ol class="plan">
+    <li><b>Quick technical fixes</b><span>Blog address, two long titles, five photo descriptions, gallery icon, WhatsApp contrast, cache times. Small, invisible to visitors, low risk.</span></li>
+    <li><b>Resize photos</b><span>Smaller copies for tiles and hero images on wedding, pre-wedding and gallery pages. Same photos, same look, about 1 MB lighter per page.</span></li>
+    <li><b>Better Google titles and descriptions for the quick-win pages</b><span>Area pages, naming ceremony, haldi, baby shower, housewarming, couple shoot, the spots blog.</span></li>
+    <li><b>Homepage sections, then the wedding page content</b><span>Services overview, "Why 35 Frames", latest stories, as planned. Then strengthen the wedding page for the main search.</span></li>
+  </ol>
+  <p class="note">Every live change goes through a preview first, as before.</p>
+</section>
+
+<section class="ask">
+  <h2>Two things I need from you</h2>
+  <ul>
+    <li>Shall I start with steps 1 and 2 (technical fixes and photo resizing)?</li>
+    <li>Are "since 2004", "1,500+ weddings" and "4.6★ from 63 Google reviews" still correct? They appear across the site.</li>
+  </ul>
+</section>
+
+</div>

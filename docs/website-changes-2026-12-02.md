@@ -130,3 +130,17 @@ Every replaced file has a backup on the server (blocked from public view).
 - No Git deployment is linked to the site, so a Git deploy did not cause this. Likely a backup restore or file upload from hPanel.
 - 35framesphotography.in still redirects (301) to the .com site.
 - Nothing was changed on the server during this check.
+
+## 2026-12-03: fixes on the rolled-back .com site
+The backup restore had not happened yet, so these fixes were made on the current (older) site. Backups of every changed file: `<file>.20261203b.bak` (403 publicly). If a backup is restored later, it replaces these files, so check them again afterwards.
+- `.htaccess`: redirects for the old addresses still listed in Search Console. /contact/ and /contacts → /contact.html; /about-us/ → /about.html; /services/wedding/ and /portfolio-tag/wedding/ → wedding page; /portfolio-category/* and /type/gallery/ → /gallery.html; the old top-10 blog → /blog/how-to-choose-best-photographer-in-bangalore/; the old pregnancy blog → maternity page; /blog/wedding-photography-cost-bangalore.html → /blog/how-much-does-wedding-photography-cost/; /blog/product-photography-for-small-businesses/ → /product-photography-in-bangalore.html (that page exists on this version); /layouts/footer-simple/ → 410 Gone.
+- `sitemap.xml`: removed /blog/product-photography-for-small-businesses/ (it was a 404). 46 URLs, all return 200.
+- contact.html: the map and the "Get directions" button pointed to Delhi (28.69, 77.29). Both now point to the HSR Layout studio (12.9169, 77.6339), the same as the other pages.
+- Broken photos fixed: family page (4 photos → `family/family-1..4.JPG`), candid page (Couple-6.JPG does not exist → Couple-12.JPG), /services/ (product-1.jpg → corporate-3.JPG).
+- Product page: its 4 photos linked to files with no extension. They now show `corporate/corporate-1, 2, 5, 9.JPG`, with the alt text "Commercial photography by 35 Frames, Bangalore". There are no product photos on the server, so the old labels (cosmetic, jewellery…) are no longer used.
+- Checked afterwards: all 46 sitemap URLs return 200, all images on the changed pages load, and 91 of the 92 Search Console addresses end on a working page (/layouts/footer-simple/ is 410 on purpose).
+
+Still wrong on this version (fixed in the 2 Dec work, needs the backup or a redo):
+- Titles over 65 characters on 22 pages and descriptions over 160 characters on 25 pages.
+- Large photos again (for example `35F00173 (1).JPG` is 22 MB, an engagement photo is 10.5 MB).
+- Old homepage, old logo, no gallery pages, no Tamil/Kannada/pre-wedding pages, no llms.txt.

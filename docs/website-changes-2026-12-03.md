@@ -242,3 +242,18 @@ Backups are saved as `<file>.20261203k.bak` (39 pages).
   - Both scripts and their data files were deleted straight after running; the URLs now return 404.
 - **Sitemap.** 14 published blog posts were missing from the sitemap, including the 3 new ones, and all were added. Every one returns 200. The sitemap now has 67 URLs; backup: `sitemap.xml.20261203m.bak`.
 - **Checks.** All 3 posts render on a phone with no broken images, no duplicate photos, no sideways scrolling and no page errors. They also appear on /blog.html.
+
+## Three more blog posts (LIVE)
+| Post | URL | Words |
+|---|---|---|
+| Wedding Morning Timeline: Plan Around Your Muhurtham | /blog/wedding-morning-muhurtham-timeline/ | about 1,650 |
+| Wedding Day Couple Portraits: Find Time for Just the Two of You | /blog/wedding-day-couple-portraits-guide/ | about 1,300 |
+| Temple Wedding Photography in Bangalore: What to Expect | /blog/temple-wedding-photography-bangalore/ | about 1,300 |
+
+- **Style and photos.**
+  - The posts follow the same style and rules as the first batch.
+  - No photo repeats within a post or across these three posts.
+  - The temple post tells readers to check rules and fees with the temple office, and its captions don't claim the photos were taken at temple weddings.
+- **How they were published.** They went in through a one-time token-protected script, which was deleted straight after running; its URL now returns 404.
+- **Sitemap.** The 3 new posts were added, bringing it to 70 URLs; backup: `sitemap.xml.20261203n.bak`.
+- **Checks.** All 3 return 200, with correct titles and canonicals, no broken images, no sideways scrolling on a phone and no page errors. They also appear on /blog.html.

@@ -294,3 +294,12 @@ Backups are saved as `<file>.20261203k.bak` (39 pages).
   - All 3 old addresses redirect with a 301 to /services/.
   - No page errors.
 - **Left as is.** The corporate photography page still has a "Product & Branding Photography" block, which covers product launches and brand imagery for companies. That is part of the corporate service.
+
+## Site restored by the owner, then home page buttons changed
+- **The restore.** Later on 2026-12-03 the owner restored a Hostinger backup. All page files now date from 2026-11-17, so the changes above (including the product page removal) and their `.bak` files are no longer on the server. Blog posts in the database still work.
+- **Hero buttons.** On the restored home page they now read:
+  - "Explore Wedding Stories", linking to `gallery.html`
+  - "Check Your Date", linking to `#contact`
+  - They used to read "View Our Work" (`#portfolio`) and "Book a Session" (`#contact`).
+  - Backup: `index.html.20261203q.bak`.
+- **Checks.** Checked on a phone (390 px) and on desktop: no page errors, no sideways scrolling, and "Check Your Date" scrolls to the contact form.

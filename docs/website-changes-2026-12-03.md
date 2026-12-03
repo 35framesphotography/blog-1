@@ -27,3 +27,5 @@
 - Hidden previews (noindex, no GA/Clarity): `preview-pre-engagement-photoshoot-in-bangalore.html`, `preview-candid-photography-bangalore.html`, `preview-haldi-photography-bangalore.html`.
 - Checked desktop and iPhone 13: no errors, no sideways scroll, all images load. Screenshots: `docs/premium-refinement/{prewedding,candid,haldi}-*.jpg`.
 - On approval: back up the live premium.css and the 3 pages as `.20261203r.bak`, copy v5 over premium.css, add the 2 lines (`premium.css?v=5`) to the 3 pages, then delete the previews and the preview CSS and clear the cache.
+- **LIVE (2026-12-03):** approved by the owner. The pre-wedding, candid and haldi pages each got the 2 lines (`premium.css?v=5`). premium.css was updated to v5 (old copy: `premium.css.20261203r.bak`). Page backups: `<page>.20261203r.bak` (403 publicly). Each live page matches its built file byte for byte. Previews and premium-v5-preview.css deleted (404). Cache cleared.
+- Checked all 8 premium pages (home, 4 wedding, pre-wedding, candid, haldi) on desktop and iPhone 13: 200 status, ivory sections, Cormorant headings, no sideways scroll, robots index, GA present, form present, no script errors.

@@ -262,7 +262,7 @@ Backups are saved as `<file>.20261203k.bak` (39 pages).
 - **/gallery.html:** repaired 2 damaged "expand" icon paths, so all 87 icons now use the same correct shape. The browser errors are gone.
 - **/services/ product card:** the image linked to a missing file and fell back to a corporate conference photo. It is now an orange box icon with "Product & e-commerce", until real product photos are available.
 - **Shorter Google descriptions:**
-  - home: 187 → 155 characters (the unverifiable "1,500+ weddings" claim was dropped)
+  - home: 187 → 155 characters (Seemantham, Namakaranam and "1,500+ weddings" were dropped to make room)
   - /bangalore/: 183 → 146
   - /services/: 216 → 149
 - **Shorter titles:**

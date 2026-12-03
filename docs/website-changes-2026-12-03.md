@@ -274,3 +274,23 @@ Backups are saved as `<file>.20261203k.bak` (39 pages).
 - **Checks:**
   - checked on a phone (390 px) and on desktop: no page errors, no failed requests, no sideways scrolling
   - the cache was cleared
+
+## Product photography removed (backups: `*.20261203p.bak`)
+- **Why.** The owner confirmed that product photography is not offered, and the site had no product photos.
+- **The page.** `product-photography-in-bangalore.html` was deleted. A backup is kept as `product-photography-in-bangalore.html.20261203p.bak`.
+- **Redirects.** These were added to `.htaccess` (backup `.htaccess.20261203p.bak`):
+  - `/product-photography-in-bangalore.html` → `/services/` (301)
+  - `/product-photography-bangalore.html` → `/services/` (301)
+  - the old `/blog/product-photography-for-small-businesses/` rule now points to `/services/` too
+- **Links removed from 38 pages:**
+  - the "Product Photography" link in the services menu
+  - the "Product" link in the footer
+  - the product card on /services/ (the /services/ meta description no longer mentions product shoots)
+  - the empty "Product (0)" filter button on /gallery.html
+  - the product link in the /gallery/corporate/ intro
+- **Sitemap.** The page was removed; the sitemap now has 69 URLs.
+- **Checks:**
+  - All 69 sitemap pages return 200, and none still link to product photography.
+  - All 3 old addresses redirect with a 301 to /services/.
+  - No page errors.
+- **Left as is.** The corporate photography page still has a "Product & Branding Photography" block, which covers product launches and brand imagery for companies. That is part of the corporate service.

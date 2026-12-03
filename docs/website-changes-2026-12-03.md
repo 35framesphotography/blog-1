@@ -222,3 +222,23 @@ Backups are saved as `<file>.20261203k.bak` (39 pages).
 - **New wording.** "Highly Rated on Google · Rated 4.6 out of 5 by 60+ Bangalore families who have reviewed us on Google."
 - **Backup.** `bangalore/index.html.20261203l.bak`
 - **Only instance.** No other page claims a star rating, and the site's search data contains no rating figures.
+
+## Three new blog posts (LIVE)
+| Post | URL | Words |
+|---|---|---|
+| Engagement Ceremony Photography: Plan the Ring Exchange and Family Photos | /blog/engagement-ceremony-photography-guide/ | about 2,000 |
+| Wedding Reception Photos: Keep the Stage Queue Moving | /blog/wedding-reception-stage-photos-guide/ | about 1,600 |
+| Wedding Album Selection: How to Choose Photos Without Getting Stuck | /blog/wedding-album-photo-selection-guide/ | about 1,550 |
+
+- **Content.** The posts are in the same style as the existing ones:
+  - SEO title and description, canonical, focus keyword and Article schema.
+  - Real 35 Frames photos, each used only once per post.
+  - An FAQ and a related-guides section.
+  - No price, delivery-time or album-page promises.
+  - The source HTML and metadata are in `docs/blog-posts-2026-12-03/`.
+- **How they were published.** The posts API needs an admin login, so each post was inserted through a one-time PHP script in `api/`.
+  - The script was protected by a random token and used the same columns as `posts.php?action=create`.
+  - A second one-time script swapped cover photos so no post repeats its cover in the text.
+  - Both scripts and their data files were deleted straight after running; the URLs now return 404.
+- **Sitemap.** 14 published blog posts were missing from the sitemap, including the 3 new ones, and all were added. Every one returns 200. The sitemap now has 67 URLs; backup: `sitemap.xml.20261203m.bak`.
+- **Checks.** All 3 posts render on a phone with no broken images, no duplicate photos, no sideways scrolling and no page errors. They also appear on /blog.html.

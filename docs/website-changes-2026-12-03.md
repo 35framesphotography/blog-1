@@ -15,3 +15,13 @@
 - /tamil-wedding-photography-bangalore.html and /kannada-wedding-photography-bangalore.html return 404:
   the files are not on the server, are not in the sitemap, and the main wedding page no longer links them,
   although the 2 Dec log records them as live.
+
+## Later on 3 December: site restored from older backups (owner)
+- Before about 02:15 UTC, 35framesphotography.com had already gone back to mid-November files. None of the
+  2 December work (new homepage, gallery pages, redirects, `.bak` copies) was on the server.
+- The owner restored the 30 November backup (no change), then another older backup (live about 07:43 UTC).
+  That one has a newer homepage title and description but the old layout.
+- That restore **undid the "over 20 years" change above**. The site says "over two decades" / "22+" again,
+  and the `.20261203b.bak` copies on .com are gone. The 35frames.in change (20+) is unaffected.
+- Still missing on .com: Tamil and Kannada wedding pages, `/gallery/...` pages, `llms.txt`, Search Console redirects.
+- Next: restore a backup from late 2 December or 3 December if one exists; otherwise rebuild on the current files.

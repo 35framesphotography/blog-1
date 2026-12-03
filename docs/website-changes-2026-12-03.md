@@ -108,3 +108,9 @@ Preview: https://35framesphotography.com/preview-home-20261203.html (noindex). B
 - Update (user: "Can keep older colour"): the preview now keeps the site's original colours:
   - the warm orange-tinted hero overlay and darker photo filter
   - the original orange gradient (#FF6B35 → #FFB84D) on the italic accent words, instead of the lighter peach.
+- **LIVE (approved 3 December):**
+  - index.html replaced with the preview version, without the noindex tag.
+  - Backup: `index.html.20261203g.bak`. The preview page was deleted and the cache cleared.
+  - The admin "Home Images" hero picker (api/home_images.php) only rewrites the `<img>` src values, so it still works.
+  - Checked live on phone and desktop: canonical is correct, no noindex, 5 wedding-story photos, no broken images,
+    no errors, no sideways scroll, and the enquiry form is present.

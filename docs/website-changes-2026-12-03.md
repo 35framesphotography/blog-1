@@ -47,3 +47,17 @@ Changed `<title>`, meta description, og:title/description and twitter:title/desc
 Blog post `/blog/best-photography-spots-in-bangalore/` is rendered by blog-post.php from the database (`seo_title`, `seo_description`), so it is changed in Admin → Posts → editor (SEO Title / SEO Description), not by file upload. Proposed: "9 Best Photography Spots in Bangalore (2026 Guide)".
 
 Before/after baseline for review in ~4 weeks: Search Console Dec 2025–Nov 2026 in `docs/search-console-2026-11/`.
+
+## Site rollback and rebuild (2026-12-03, 06:00–06:45 UTC)
+
+- Between 02:00 and 06:11 UTC the whole of public_html on 35framesphotography.com was found replaced by a 13 Oct 2026 copy (premium.css, gallery category pages, Tamil/Kannada pages, server backups all gone). No Git deploy was involved. Another session (branch `ccr-de2ffa43-sf98jw`) had already found the rollback at 02:55 and rebuilt fixes on the server by 05:11.
+- At this session's request the owner then ran two hPanel file-backup restores. Both restored the same 13 Oct copy, which also wiped that session's rebuild. Lesson: only one session should change the live server at a time, and restores need checking first.
+- Before rebuilding, all 65 text files on the server were downloaded (scratchpad only).
+- Rebuild uploaded (48 files, all verified byte-identical as served, cache cleared):
+  - Base: the other session's `docs/site-snapshot-2026-12-03/` (About page with Somu, contact map fix, broken-photo fixes, titles, llms.txt, robots, .htaccess redirects, styles.css menu-logo fix, api/enquiries.php with email alerts).
+  - On top: this session's copies of the pages live at 02:00 UTC with premium.css v5: homepage; wedding, Tamil, Telugu, Kannada; pre-wedding, candid, haldi; plus the 7 Google-title pages (couple, housewarming, naming, baby shower, haldi, HSR, Koramangala).
+  - Links to the lost /gallery/<category>/ pages now point to /gallery.html; .htaccess 301s those addresses to /gallery.html.
+  - The founder photo (assets/images/team/somu-founder-lead-photographer.jpg) was lost; the homepage About block shows wedding-13.JPG until a portrait is sent.
+  - sitemap.xml: added Tamil and Kannada pages (48 URLs, all 200).
+- Not recoverable from any copy: the 4 gallery category pages, the founder photo, and the other session's 03:30 rebuilt homepage/wedding page/phone-menu fix (it never saved them; the premium versions from 02:00 are live instead).
+- Full copy of what is now live: `docs/site-snapshot-2026-12-03-rebuild/` (.htaccess saved as htaccess.txt).

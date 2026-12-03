@@ -138,3 +138,43 @@ Preview: https://35framesphotography.com/preview-home-20261203.html (noindex). B
 - Only the `<head>` of each page changed.
 - Backups `<file>.20261203h.bak` and `sitemap.xml.20261203h.bak`. Cache cleared.
 - Every live page matches the built file.
+
+## 3 December: technical SEO fixes (LIVE)
+
+Crawl of all 53 sitemap pages. Fixed on 40 files (backups `<file>.20261203i.bak`, cache cleared):
+- **Opening hours.** The user confirmed "every day, 9 AM – 9 PM".
+  - Updated on the contact page (2 places), in the "Mon–Sat: 10 AM – 7 PM" contact boxes on 8 service pages,
+    and in the homepage structured data (it said Mon–Sat 10:00–19:00).
+- **Business structured data (LocalBusiness), 26 pages.** It is now identical everywhere:
+  - name "35 Frames Photography"
+  - `@id` https://35framesphotography.com/#business
+  - full HSR Layout address, phone +919900491382, map location 12.9116, 77.6412
+  - hours, Instagram and Facebook links
+  - Before:
+    - each page had its own name ("35 Frames Photography - Kids Photoshoot Bangalore", …)
+    - 9 pages had no street address
+    - the phone was written 3 ways
+    - there were 3 different map pins
+    - the Whitefield page had a Whitefield postcode and pin together with the HSR street address
+  - Other fields (description, areaServed, …) are unchanged.
+- **Homepage links.** 92 links pointed at index.html, which 301s to "/". They now point at "/" directly
+  (pages, gallery pages, blog template blog-post.php).
+- **Canonicals.**
+  - gallery.html had none; added.
+  - blog.html pointed at /blog, which 301s to /blog.html; now points at /blog.html (og:url too).
+- **Share image (og:image)** added to about, contact, gallery.html and the 5 gallery pages, which had none.
+- Checked live:
+  - every sitemap page's canonical matches its URL
+  - every page has og:image
+  - 0 links to /index.html
+  - 1 identical business record on 26 pages
+  - no old hours anywhere
+  - blog posts render
+  - phone and desktop OK
+- Homepage on a phone: LCP about 0.8 s, about 2.4 MB in total.
+
+Not changed / open:
+- The homepage structured data lists email info@35framesphotography.com; the footer uses the Gmail address.
+- www., test., test2. and landing. subdomains could not be loaded from this environment. DNS: www is a CNAME to the CDN;
+  test, test2 and landing point to 145.223.17.78.
+- Gallery pages are thin (about 190 words each).

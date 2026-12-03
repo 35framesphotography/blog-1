@@ -114,3 +114,27 @@ Preview: https://35framesphotography.com/preview-home-20261203.html (noindex). B
   - The admin "Home Images" hero picker (api/home_images.php) only rewrites the `<img>` src values, so it still works.
   - Checked live on phone and desktop: canonical is correct, no noindex, 5 wedding-story photos, no broken images,
     no errors, no sideways scroll, and the enquiry form is present.
+
+## 3 December: SEO titles and descriptions (LIVE)
+
+- 22 pages: 15 service pages and 7 area pages.
+  - The unprovable "Best …" claims are removed from titles, Google descriptions and social-share (og/twitter) tags.
+  - The search keyword stays at the start of every title.
+  - All titles are now 45–64 characters. Before, they were 59–83 and several were cut off in Google.
+  - All descriptions are now 127–158 characters. Before, some were up to 224 and several opened with "Best".
+  - The phone number is written the same way everywhere: +91 99004 91382.
+  - Examples:
+    - "Wedding Photography in Bangalore | Best Wedding Photographers | 35 Frames" →
+      "Wedding Photography in Bangalore | 35 Frames Photography"
+    - "Wedding Photographer HSR Layout | Best Wedding Photography | 35 Frames" →
+      "Wedding Photographer in HSR Layout, Bangalore | 35 Frames"
+- Not changed:
+  - The `keywords` meta tags, which Google ignores.
+  - Blog titles such as "How to Choose the Best Photographer in Bangalore" and "Best Time for an Outdoor Photoshoot".
+    These match what people search for and don't claim 35 Frames is the best.
+- sitemap.xml:
+  - Removed /blog/product-photography-for-small-businesses/, which 301s to the product page (53 URLs now).
+  - lastmod updated for the 22 pages.
+- Only the `<head>` of each page changed.
+- Backups `<file>.20261203h.bak` and `sitemap.xml.20261203h.bak`. Cache cleared.
+- Every live page matches the built file.

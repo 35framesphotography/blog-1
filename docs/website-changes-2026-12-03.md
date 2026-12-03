@@ -66,3 +66,18 @@ were made on top of it. Backups of the 27 changed pages: `<file>.20261203c.bak` 
 - 35 files changed; backups `<file>.20261203e.bak` (403 publicly). Previews deleted, cache cleared.
 - Checked on phone and desktop: all 35 live files match the built ones, correct canonicals, no errors,
   no broken photos, no sideways scroll. (The empty-src lightbox image on / and gallery.html is old and invisible.)
+
+## 3 December: footer reorganised (LIVE)
+
+- The footer on 39 pages (home, service pages, areas, about, contact, gallery and the gallery sub-pages) now has four
+  clear columns. Before, links were scattered across "Quick links", "Services" and "Contact".
+  - **Weddings:** Wedding, Tamil, Telugu, Kannada, Candid, Pre-Wedding & Engagement, Haldi.
+  - **Family & Ceremonies:** Maternity, Baby Shower (Seemantham), Naming, Kids, Family, Birthday, Housewarming.
+  - **More:** Couple, Corporate, Product, All Services, Areas We Serve, Gallery, Blog, About.
+  - **Visit or Call:** phone (tap to call), WhatsApp, email, address with directions, "Open every day, 9 AM – 9 PM".
+- All footer links are root-absolute (`/...`), so they also work from the gallery sub-folders.
+- Layout: 4 columns on desktop, 2 on tablet and phone, with the contact column full width on phones.
+  Black and orange, matching the rest of the site.
+- Backups `<file>.20261203f.bak` (403 publicly). Cache cleared.
+- Checked live: all 39 pages serve the new footer; phone and desktop show no sideways scroll and no errors.
+- Not changed: blog posts use their own short footer (separate template).

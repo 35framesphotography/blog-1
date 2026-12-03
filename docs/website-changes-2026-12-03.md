@@ -178,3 +178,25 @@ Not changed / open:
 - www., test., test2. and landing. subdomains could not be loaded from this environment. DNS: www is a CNAME to the CDN;
   test, test2 and landing point to 145.223.17.78.
 - Gallery pages are thin (about 190 words each).
+
+## 3 December: black and orange theme finished (LIVE)
+
+A colour scan of all 53 pages found the last pages that weren't black and orange:
+- **/services/:** white sections and white cards → black sections (#0d0d0d / #121212) and dark cards (#161616) with an orange border on hover.
+- **/bangalore/:**
+  - The white areas section and the white "Ready to Book" section → black. The "WhatsApp Us" button, which was white on white, is now visible.
+  - The 7 area cards repeated 3 photos; they now use 7 different wedding photos.
+- **Privacy Policy and Terms:**
+  - The grey page and white text panel → black page and dark panel with light text.
+  - Dark-tinted info boxes.
+  - The contact box text was dark grey on black and is now readable.
+- **Green ✓ ticks** in the price lists on 16 service and area pages (shared assets/css/bangalore-location.css) → orange #FF6B35.
+  - The CSS link on those pages was bumped to ?v=20261203 so browsers fetch the new colour.
+- Each page gets its own `<style id="theme-dark-20261203">` block; the original page CSS is untouched.
+- Backups `<file>.20261203j.bak` and `assets/css/bangalore-location.css.20261203j.bak`. Cache cleared.
+- The colour scan now finds no white sections and no off-theme colours.
+  - The one exception is the WhatsApp-green "WhatsApp Us" button on /services/, left as WhatsApp's brand colour, like the floating WhatsApp button.
+- All card photos load.
+
+Noted, not changed: /bangalore/ "5-Star Rated: consistently rated 5 stars on Google by hundreds of Bangalore families".
+This should match the real Google rating and review count.

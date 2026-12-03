@@ -206,3 +206,12 @@ This should match the real Google rating and review count.
 - The info@ mailbox forwards to 35framesphotography@gmail.com and keeps a copy. The forwarder is active and confirmed.
 - Website form leads email 35framesphotography@gmail.com directly (`api/enquiries.php`, NOTIFY_EMAIL).
 - Live test on 2026-12-03: the test enquiry ("TEST - website lead check") reached the Gmail inbox within about a minute, not spam. The test row stays in the admin enquiries list and can be deleted there.
+
+## Gallery intros, footer email, services button (LIVE)
+Backups are saved as `<file>.20261203k.bak` (39 pages).
+- **Gallery introductions.** Each of the 5 gallery pages (weddings, engagement, maternity, kids-family, corporate) now has an introduction of about 110–135 words below the photos, under its own heading, with links to the matching service pages.
+  - Every claim was checked against the existing service pages. For example, the 28–34 week maternity timing and on-site corporate shoots both come from those pages.
+  - All 17 links return 200.
+- **Footer email.** The "Email us" link on all 39 pages now points to info@35framesphotography.com instead of the Gmail address, so the site consistently shows info@. Mail to info@ forwards to Gmail.
+- **/services/ "WhatsApp Us" button.** It was WhatsApp green and is now an orange outline. It sits next to the solid orange "Get a Free Quote" button.
+- **Checks.** No sideways scrolling on phone width and no page errors.

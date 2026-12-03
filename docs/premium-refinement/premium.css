@@ -428,4 +428,30 @@ h1, h2, h3, .hero-title, .section-title, .pv-section h2, .pv-story-text h3 {
     .w2-lead { font-size: 20px !important; }
     .w2-faq summary { font-size: 19px; }
     .w2-pkc { padding: 30px 22px; }
+    .w2-list { gap: 10px; }
+    .w2-list div { padding: 20px 14px; }
+    .w2-list ul { padding-left: 14px; }
+    .w2-list h3 { font-size: 20px; }
+}
+
+/* ---------- About / Contact blocks (w2b-*) ---------- */
+.w2-team { gap: 28px; }
+.w2-team img { border-radius: 0; }
+.w2-team b { font: 500 26px var(--font-display); color: var(--pr-ink); }
+.w2-team span { color: var(--pr-gold-ink); font-weight: 500; letter-spacing: 3px; font-size: 11px; }
+.w2-team p { color: var(--pr-ink-soft); }
+.w2-story { gap: 72px; }
+.w2-story img { border-radius: 0; box-shadow: 18px 18px 0 0 var(--pr-ivory-2), 18px 18px 0 1px var(--pr-gold); }
+.w2-ways { gap: 16px; }
+.w2-way { background: var(--pr-paper); border: 1px solid var(--pr-line); border-radius: 0; padding: 26px 24px; transition: border-color .3s ease; }
+.w2-way:hover { border-color: var(--pr-gold); }
+.w2-way b { font: 500 22px var(--font-display); color: var(--pr-ink); }
+.w2-way span { color: var(--pr-ink-soft); }
+.w2-way.main { background: #25D366; border-color: #25D366; }
+.w2-way.main b, .w2-way.main span { color: #0b2b16; }
+.w2-map iframe { border-radius: 0; }
+.w2-head-dark { background: var(--pr-charcoal); }
+.w2-head-dark h1 { font-weight: 400; font-size: clamp(40px, 5.6vw, 76px); line-height: 1.05; }
+@media (max-width: 900px) {
+    .w2-story img { box-shadow: 10px 10px 0 0 var(--pr-ivory-2), 10px 10px 0 1px var(--pr-gold); }
 }

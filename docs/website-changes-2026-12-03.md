@@ -19,3 +19,11 @@
 - **LIVE (2026-12-03):** approved by the owner. `assets/css/premium.css` now contains the w2 rules (old copy: `premium.css.20261203q.bak`). The homepage still links `?v=3`, which serves the same file with no visual change. wedding-, tamil-wedding-, telugu-wedding- and kannada-wedding-photography-bangalore.html each got the same 2 lines (`premium.css?v=4`). Backups: `<page>.20261203q.bak` (403 publicly). Each live page matches its built file byte for byte.
 - Previews and premium-v4-preview.css deleted (404). Cache cleared.
 - Checked homepage and the 4 pages on desktop and iPhone 13: 200 status, robots index, canonicals unchanged, GA present, booking form present, ivory sections, Cormorant headings, package outline buttons dark (visible), no sideways scroll, no script errors.
+
+## Premium refinement — pre-wedding, candid, haldi (PREVIEW, not live)
+- The owner chose to keep the new design and continue the rollout.
+- premium.css gained styles for the About/Contact blocks (`w2-team`, `w2-story`, `w2-ways`, `w2-map`, `w2-head-dark`). These pages don't use them yet, but About and Contact will. Also added a phone fix: tighter padding on the 2-column venue/location cards.
+- Uploaded as `assets/css/premium-v5-preview.css`, so the live premium.css is untouched.
+- Hidden previews (noindex, no GA/Clarity): `preview-pre-engagement-photoshoot-in-bangalore.html`, `preview-candid-photography-bangalore.html`, `preview-haldi-photography-bangalore.html`.
+- Checked desktop and iPhone 13: no errors, no sideways scroll, all images load. Screenshots: `docs/premium-refinement/{prewedding,candid,haldi}-*.jpg`.
+- On approval: back up the live premium.css and the 3 pages as `.20261203r.bak`, copy v5 over premium.css, add the 2 lines (`premium.css?v=5`) to the 3 pages, then delete the previews and the preview CSS and clear the cache.

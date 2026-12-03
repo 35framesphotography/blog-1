@@ -81,3 +81,27 @@ were made on top of it. Backups of the 27 changed pages: `<file>.20261203c.bak` 
 - Backups `<file>.20261203f.bak` (403 publicly). Cache cleared.
 - Checked live: all 39 pages serve the new footer; phone and desktop show no sideways scroll and no errors.
 - Not changed: blog posts use their own short footer (separate template).
+
+## 3 December: homepage preview (NOT live, awaiting approval)
+
+Preview: https://35framesphotography.com/preview-home-20261203.html (noindex). Built from the live index.html by
+`gen/preview.py` (scratchpad), so approving it means applying the same changes to index.html.
+
+- **Hero:**
+  - The text is now left-aligned and sits low, with a dark gradient on the left, so the photo's subject stays clear.
+  - The eyebrow line is shorter: "Since 2004 · HSR Layout, Bengaluru".
+  - Headline: "South Indian weddings, *told as timeless stories.*"; the second line is italic orange.
+  - Shorter description, which says "over 20 years".
+  - The buttons now read "See Wedding Stories" (links to /gallery/weddings/) and "Check Your Date".
+  - The "Scroll to Explore" hint is removed; it was overlapping the buttons. The arrows are smaller.
+- **Typography:**
+  - Playfair Display headings now use weight 500 instead of 800/900, with tighter spacing, italic orange accent
+    words and fluid sizes (clamp).
+  - The orange underline bar is removed. Eyebrows are smaller. Body copy is lighter.
+- **New "Wedding Stories" section** after the hero:
+  - A 5-photo editorial mosaic with a large feature image (garland exchange).
+  - Links to the Tamil, Telugu and Kannada pages and the full wedding gallery.
+- **Portfolio grid:**
+  - The wedding card is now twice the size of the others.
+  - Cards are sized by photo shape (4:5) instead of a fixed 600px height.
+- Checked on phone and desktop: no sideways scroll, no broken images, no errors.

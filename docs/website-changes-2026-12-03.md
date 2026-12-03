@@ -41,3 +41,17 @@ were made on top of it. Backups of the 27 changed pages: `<file>.20261203c.bak` 
   homepage, Contact and Haldi forms send with only name, phone and event (request intercepted, nothing saved).
 - Still missing after the restore: Tamil and Kannada wedding pages, `/gallery/...` pages, `llms.txt`,
   the redirects for old Search Console addresses, and the 2 December homepage design.
+
+## 3 December: rebuilding what the restore lost
+- **Redirects (live):** `.htaccess` again sends the 12 old addresses Google still lists to the closest page
+  (two old blog posts to the current guides, the wedding-cost post, the old product post to the product page,
+  /contact/, /contacts/, /about-us/, /services/wedding/, /portfolio-category/*, /portfolio-tag/*, /type/gallery/);
+  /layouts/ returns 410 Gone. All 92 addresses in the Search Console export now end on a working page.
+  Also blocked the server-side backup folders `_backup*`/`_bk*` (`/_bk3/` was publicly visible). Backup `.htaccess.20261203d.bak`.
+- **Tamil and Kannada wedding pages (hidden previews, noindex):** rebuilt from the Telugu page's design and
+  packages (₹85,000 / ₹1,65,000 / on request), with each community's own rituals and FAQs.
+  `/p3e-preview-tamil-wedding-photography-bangalore.html`, `/p3e-preview-kannada-wedding-photography-bangalore.html`.
+- **Gallery pages (hidden previews, noindex):** Wedding (30 photos), Engagement & Couple (67), Maternity (11),
+  Kids & Family (71, includes birthdays), Corporate (22), taken from Admin → Gallery and refreshed from it on load.
+  `/p3e-preview-gallery-<weddings|engagement|maternity|kids-family|corporate>.html`; going live at `/gallery/<name>/`.
+- Previews checked on phone and desktop: no errors, no broken images, no sideways scroll.

@@ -49,3 +49,12 @@ The 3 December change ("over 20 years" / "20+") had been undone on 35framesphoto
 - Backups on the server: `<page>.20261204q.bak` (403 publicly). The homepage keeps `index.html.20261204p.bak` (before the positioning change).
 - Re-crawled all 45 sitemap pages: no "22+", "two decades" or "over 22" left.
 - Not changed: 35frames.in heading "22 years behind the camera, in Bengaluru" (its pages are built from PHP includes, so it needs editing from the source files). Still true, but not in the "over 20 years" wording.
+
+# Live www / subdomain check — 4 December 2026
+Access to the www and test hostnames was added to the audit environment, then checked live over HTTPS:
+- https://www.35framesphotography.com/ and /about.html → **301** to https://35framesphotography.com/ (same path). ✔
+- https://www.35frames.in/ → **301** to https://35frames.in/. ✔
+- https://www.35framesphotography.in/ → **301** to https://35framesphotography.com/. ✔
+- test., test2. and landing. (35framesphotography.com): the HTTPS connection fails (TLS handshake error), so they serve no page and cannot create duplicate copies of the site. The DNS records can be left or deleted; no action needed.
+- Plain `http://www…` could not be tested from the audit session (its proxy allows HTTPS only). The `.htaccess` rule sends it straight to https non-www in one hop, same as the non-www http check that passed.
+- Still open (owner): Search Console — verify properties, resubmit sitemaps, Change of address for 35framesphotography.in, and review Indexing → Pages for duplicates.

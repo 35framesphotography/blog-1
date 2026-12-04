@@ -66,3 +66,12 @@ Compared the suggested primary keywords with the live titles: all already match 
 
 # Baby shower title — 4 December 2026
 Title and og:title changed from "Baby Shower & Seemantham Photography Bangalore" to "Baby Shower Photographer Bangalore & Seemantham | 35 Frames" so the primary keyword "Baby Shower Photographer Bangalore" appears as written. URL, canonical, H1, description and schema unchanged. Backup: `baby-shower-photography-bangalore.html.20261204s.bak`.
+
+# Tamil wedding page added — 4 December 2026
+New page: https://35framesphotography.com/tamil-wedding-photography-bangalore.html (title "Tamil Wedding Photographer in Bangalore | 35 Frames", self-canonical, FAQ + service schema, booking form connected like the Telugu page).
+- Built from the Telugu page design. Text is Tamil-specific: Nalangu, Oonjal, Kashi Yatra, Maalai Maatral, Muhurtham, Saptapadi; Tamil Brahmin (Iyer/Iyengar), Mudaliar, Chettiar, Pillai, Nadar, Gounder families; nadaswaram and Tamil music for films. Prices as on the Telugu page (from ₹85,000; multi-day ₹1,65,000). No invented reviews or numbers.
+- Photos are shared with the Telugu page and labelled generically ("Wedding Ritual", "South Indian Wedding Photography") because it can't be confirmed they show Tamil rituals. Swap in real Tamil wedding photos in Admin → page images (page key `svc-tamil-wedding`).
+- `.htaccess`: removed the Tamil → main-wedding-page redirect (backup `.htaccess.20261204t.bak`). The Kannada redirect is unchanged.
+- `sitemap.xml`: Tamil page added (backup `sitemap.xml.20261204u.bak`). All 46 sitemap URLs return 200.
+- Menu and footer on 27 pages now link "Tamil Wedding" next to "Telugu Wedding" (backups `<page>.20261204u.bak`).
+- "Tamil pages" (plural): only the main Tamil wedding page was added. A Tamil Brahmin / Iyer page or a Tamil blog guide would be next steps if wanted. The existing blog guide "Tamil Wedding Rituals: A Photography Guide to Every Key Moment" is not yet linked from the new page.

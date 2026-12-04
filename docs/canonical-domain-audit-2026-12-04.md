@@ -75,3 +75,4 @@ New page: https://35framesphotography.com/tamil-wedding-photography-bangalore.ht
 - `sitemap.xml`: Tamil page added (backup `sitemap.xml.20261204u.bak`). All 46 sitemap URLs return 200.
 - Menu and footer on 27 pages now link "Tamil Wedding" next to "Telugu Wedding" (backups `<page>.20261204u.bak`).
 - "Tamil pages" (plural): only the main Tamil wedding page was added. A Tamil Brahmin / Iyer page or a Tamil blog guide would be next steps if wanted. The existing blog guide "Tamil Wedding Rituals: A Photography Guide to Every Key Moment" is not yet linked from the new page.
+- After going live, the CDN still served the old Tamil → wedding-page 301 on the plain address for a few minutes; the site cache and CDN were cleared and the page now returns 200 on every request. A browser that visited the old redirect today may keep it until its own cache is cleared.

@@ -12,3 +12,6 @@
 ## Changed (live)
 - Homepage `index.html`: title shortened to "South Indian Wedding Photographer in Bangalore | 35 Frames" (58 chars), og:title to match,
   description cut from 199 to 159 characters. Nothing else touched. Backup `index.html.20261204a.bak` (403 publicly).
+
+## Owner decision
+- Keep the original orange (#FF6B35) colours. Do not re-apply the gold theme or the gold homepage from 2 Dec.

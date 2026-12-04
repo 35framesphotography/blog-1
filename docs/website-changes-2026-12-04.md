@@ -1,0 +1,14 @@
+# Website changes — 4 December 2026
+
+## Audit of 35framesphotography.com
+- All 46 sitemap pages return 200; each has one H1, a canonical, no noindex, and alt text on all images.
+- Most meta descriptions are 165–224 characters (Google cuts at about 155–160), so they get truncated. Not changed yet:
+  about, baby-shower, birthday, candid, corporate, couple, family, haldi, housewarming, kids, maternity, naming,
+  pre-engagement, product, services, telugu, wedding, /bangalore/ and its 7 area pages.
+- /tamil-wedding-photography-bangalore.html and /kannada-wedding-photography-bangalore.html still return 404 (not linked anywhere).
+- The live homepage does NOT match the 2 Dec log: it still has the old title ("35 Frames Photography | ..."), theme colour
+  #FF6B35 and `styles.css?v=20261117`. The new homepage may have been reverted or overwritten. Needs the owner's decision.
+
+## Changed (live)
+- Homepage `index.html`: title shortened to "South Indian Wedding Photographer in Bangalore | 35 Frames" (58 chars), og:title to match,
+  description cut from 199 to 159 characters. Nothing else touched. Backup `index.html.20261204a.bak` (403 publicly).

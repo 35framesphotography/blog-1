@@ -41,3 +41,11 @@ Positioning line: **Premium Wedding & Family Photography Studio in Bangalore**, 
 
 ## Noticed, not changed
 - The homepage still says "over two decades" and "22+ Years Since 2004", although the 3 December log says it was changed to "over 20 years" / "20+". Other edits were made on the server today (`*.20261204a/b/c.bak` files exist), so that wording may have been restored by accident. Worth checking.
+
+# Experience wording restored — 4 December 2026
+The 3 December change ("over 20 years" / "20+") had been undone on 35framesphotography.com (cause unknown; other pages were edited on the server earlier today). Restored on 25 pages: homepage, About, the main wedding page, Telugu, candid, pre-wedding, couple, maternity, baby shower, haldi, housewarming, naming, birthday, kids, family, corporate, /bangalore/, /services/ and the 7 area pages.
+- Tiles "22+" → "20+"; badges → "Over 20 Years of Experience"; "22+ years of hands-on…" → "Over 20 years of hands-on…"; "over two decades" and "over 22 years" → "over 20 years".
+- Text only; no URLs, titles, descriptions, canonicals or schema touched. Each page was re-fetched and size-checked against the server before upload, and checked byte-for-byte afterwards.
+- Backups on the server: `<page>.20261204q.bak` (403 publicly). The homepage keeps `index.html.20261204p.bak` (before the positioning change).
+- Re-crawled all 45 sitemap pages: no "22+", "two decades" or "over 22" left.
+- Not changed: 35frames.in heading "22 years behind the camera, in Bengaluru" (its pages are built from PHP includes, so it needs editing from the source files). Still true, but not in the "over 20 years" wording.

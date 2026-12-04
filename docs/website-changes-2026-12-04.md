@@ -24,3 +24,9 @@
 - .htaccess: the two missing pages /tamil-wedding-photography-bangalore.html and /kannada-wedding-photography-bangalore.html now
   301-redirect to /wedding-photography-bangalore.html. Backup `.htaccess.20261204c.bak`. Checked: both redirect, home, blog, about and a blog post still return 200.
 - Not changed: the blog post "why-hire-a-professional-photographer" (title 66 chars, description cut off in the database, not a file).
+
+## Blog post description fixed (live, database)
+- /blog/why-hire-a-professional-photographer/: `seo_description` was cut off mid-word ("...from lighting skills to s"). Now:
+  "Is a professional photographer worth it? 9 honest reasons: lighting, equipment, editing, staying calm under pressure and enjoying your own moments." (147 chars).
+  The title was fine (61 real characters). Done with a one-off, token-guarded PHP script that updated that one field on that one row and deleted itself
+  (confirmed gone: returns 404). Old value, for rollback: "Wondering why hire a professional photographer when your phone camera works fine? Here are 9 honest reasons why it's worth the money — from lighting skills to s"

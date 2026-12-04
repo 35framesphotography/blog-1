@@ -58,3 +58,8 @@ Access to the www and test hostnames was added to the audit environment, then ch
 - test., test2. and landing. (35framesphotography.com): the HTTPS connection fails (TLS handshake error), so they serve no page and cannot create duplicate copies of the site. The DNS records can be left or deleted; no action needed.
 - Plain `http://www…` could not be tested from the audit session (its proxy allows HTTPS only). The `.htaccess` rule sends it straight to https non-www in one hop, same as the non-www http check that passed.
 - Still open (owner): Search Console — verify properties, resubmit sitemaps, Change of address for 35framesphotography.in, and review Indexing → Pages for duplicates.
+
+# SEO keyword check — 4 December 2026
+Compared the suggested primary keywords with the live titles: all already match except pre-wedding. Changed only the pre-wedding page title (and og:title) to "Pre-Wedding & Engagement Photographer in Bangalore | 35 Frames" so one page covers both "pre-wedding" and "engagement" searches (no separate engagement page, to avoid two pages competing). URL, canonical, H1, description and schema unchanged. Backup: `pre-engagement-photoshoot-in-bangalore.html.20261204r.bak`.
+- No Tamil wedding page exists (removed earlier today; the address 301s to the main wedding page). A rebuilt Tamil page needs real Tamil-wedding details from the owner.
+- Noticed: that page's description says outdoor from ₹16,000 / cinematic from ₹54,500, while the 2 Dec log recorded ₹26,700 / ₹65,000. Prices were changed on the server after that; worth confirming they are the intended ones.

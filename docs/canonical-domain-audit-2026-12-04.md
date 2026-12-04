@@ -27,3 +27,17 @@ Result: the canonical setup was already correct. No server or site change was ne
 2. Resubmit https://35framesphotography.com/sitemap.xml and https://35frames.in/sitemap.xml.
 3. Run "Change of address" 35framesphotography.in → 35framesphotography.com (still open from 2 Dec).
 4. Check Indexing → Pages for "Duplicate without user-selected canonical" or "Page with redirect" entries, and `site:www.35framesphotography.com` in Google.
+
+# Brand positioning (Issue 3) — 4 December 2026
+Positioning line: **Premium Wedding & Family Photography Studio in Bangalore**, added without weakening the wedding focus.
+
+## Changed on 35framesphotography.com homepage (`index.html`)
+- Kept as is: H1 "South Indian Weddings. Timeless Stories.", the title tag, the meta description and the hero text (the wedding pages still rank low, so the wedding keywords stay front and centre).
+- About section: first sentence now says 35 Frames is a premium wedding and family photography studio in Bangalore, with South Indian weddings as the specialisation.
+- New "Also from the studio" link line under the About text: candid, wedding films, engagement & pre-wedding, maternity, baby shower, kids, birthday, naming ceremony, corporate (all 9 links return 200). Gold underlined links.
+- LocalBusiness schema: description widened to the studio positioning, plus `"slogan"`. JSON-LD still valid.
+- Backup on server: `index.html.20261204p.bak` (403 publicly). Checked live on desktop and phone: no errors, no sideways scroll.
+- Not changed: 35frames.in stays the kids & family specialist; no new kids/family push on the .com homepage hero.
+
+## Noticed, not changed
+- The homepage still says "over two decades" and "22+ Years Since 2004", although the 3 December log says it was changed to "over 20 years" / "20+". Other edits were made on the server today (`*.20261204a/b/c.bak` files exist), so that wording may have been restored by accident. Worth checking.

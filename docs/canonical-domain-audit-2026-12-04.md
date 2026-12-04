@@ -63,3 +63,6 @@ Access to the www and test hostnames was added to the audit environment, then ch
 Compared the suggested primary keywords with the live titles: all already match except pre-wedding. Changed only the pre-wedding page title (and og:title) to "Pre-Wedding & Engagement Photographer in Bangalore | 35 Frames" so one page covers both "pre-wedding" and "engagement" searches (no separate engagement page, to avoid two pages competing). URL, canonical, H1, description and schema unchanged. Backup: `pre-engagement-photoshoot-in-bangalore.html.20261204r.bak`.
 - No Tamil wedding page exists (removed earlier today; the address 301s to the main wedding page). A rebuilt Tamil page needs real Tamil-wedding details from the owner.
 - Noticed: that page's description says outdoor from ₹16,000 / cinematic from ₹54,500, while the 2 Dec log recorded ₹26,700 / ₹65,000. Prices were changed on the server after that; worth confirming they are the intended ones.
+
+# Baby shower title — 4 December 2026
+Title and og:title changed from "Baby Shower & Seemantham Photography Bangalore" to "Baby Shower Photographer Bangalore & Seemantham | 35 Frames" so the primary keyword "Baby Shower Photographer Bangalore" appears as written. URL, canonical, H1, description and schema unchanged. Backup: `baby-shower-photography-bangalore.html.20261204s.bak`.

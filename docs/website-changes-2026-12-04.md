@@ -15,3 +15,12 @@
 
 ## Owner decision
 - Keep the original orange (#FF6B35) colours. Do not re-apply the gold theme or the gold homepage from 2 Dec.
+
+## Changed (live), second round
+- Meta descriptions shortened to 148 characters or fewer on 25 pages: about, baby shower, birthday, candid, corporate, couple,
+  family, haldi, housewarming, kids, maternity, naming, pre-wedding, product, services, Telugu, main wedding page, /bangalore/
+  and the 7 area pages. Wording keeps "Bangalore", the service and the starting price or phone number. Only the one description
+  line changed on each page; no colours or layout. Backups `<file>.20261204b.bak` (403 publicly).
+- .htaccess: the two missing pages /tamil-wedding-photography-bangalore.html and /kannada-wedding-photography-bangalore.html now
+  301-redirect to /wedding-photography-bangalore.html. Backup `.htaccess.20261204c.bak`. Checked: both redirect, home, blog, about and a blog post still return 200.
+- Not changed: the blog post "why-hire-a-professional-photographer" (title 66 chars, description cut off in the database, not a file).

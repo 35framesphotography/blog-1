@@ -1,6 +1,88 @@
-# Website changes — 3 December 2026
+# Website changes — 2026-12-03
 
-## Experience wording made consistent ("since 2004" / "over 20 years")
+## Premium design refinement — homepage LIVE
+- Approved by the owner. index.html now loads Cormorant Garamond and `assets/css/premium.css?v=3` just before `</head>`. The 2-line diff adds nothing else, so title, description, canonical, robots (index), schema, GA and Clarity are unchanged.
+- Backup: `index.html.20261203p.bak`, a byte-exact copy of the page that was live (403 publicly). To revert, remove the 2 lines or restore the backup.
+- The admin hero-image picker (api/home_images.php → syncHeroToIndex) only rewrites the hero `<img>` and preload addresses, so the new link survives image changes.
+- Cache cleared. `preview-premium.html` deleted (now 404).
+- Checked live on desktop and iPhone 13: ivory sections, serif headings, readable "Check your date" button, no sideways scroll, no script errors, all images load, booking form present.
+- Next: carry the same look to the other page templates (wedding/ceremony pages, gallery, About, Contact, blog, area pages), each previewed first.
+
+## Premium refinement — wedding pages (approved and LIVE, see below; preview notes kept)
+- Added styles for the service-page components (`w2-*`: hero, breadcrumb, intro, ritual list, choice cards, venue cards, photo grid, steps, packages, FAQ, related links) to premium.css. They don't affect the homepage, which has no `w2-*` elements.
+- Uploaded as a separate file, `assets/css/premium-v4-preview.css`, so the live homepage's `premium.css` is untouched until approval.
+- Hidden previews (noindex, no GA/Clarity): `preview-wedding-photography-bangalore.html`, `preview-tamil-…`, `preview-telugu-…`, `preview-kannada-…`.
+- Fixed in preview: the white "Check availability" outline buttons were invisible on the ivory Basic/Luxury cards, the breadcrumb was faint over bright photos, and the stats-only strip had extra space below.
+- Checked desktop and iPhone 13 on all 4 pages: no errors, no sideways scroll, all images load. Screenshots: `docs/premium-refinement/*-wedding-*.jpg`.
+- On approval: copy premium-v4-preview.css over premium.css (the homepage gets the same file with the extra rules), add the 2 lines to the 4 live pages, back them up as `.20261203q.bak`, then delete the previews and the preview CSS and clear the cache.
+
+- **LIVE (2026-12-03):** approved by the owner. `assets/css/premium.css` now contains the w2 rules (old copy: `premium.css.20261203q.bak`). The homepage still links `?v=3`, which serves the same file with no visual change. wedding-, tamil-wedding-, telugu-wedding- and kannada-wedding-photography-bangalore.html each got the same 2 lines (`premium.css?v=4`). Backups: `<page>.20261203q.bak` (403 publicly). Each live page matches its built file byte for byte.
+- Previews and premium-v4-preview.css deleted (404). Cache cleared.
+- Checked homepage and the 4 pages on desktop and iPhone 13: 200 status, robots index, canonicals unchanged, GA present, booking form present, ivory sections, Cormorant headings, package outline buttons dark (visible), no sideways scroll, no script errors.
+
+## Premium refinement — pre-wedding, candid, haldi (PREVIEW, not live)
+- The owner chose to keep the new design and continue the rollout.
+- premium.css gained styles for the About/Contact blocks (`w2-team`, `w2-story`, `w2-ways`, `w2-map`, `w2-head-dark`). These pages don't use them yet, but About and Contact will. Also added a phone fix: tighter padding on the 2-column venue/location cards.
+- Uploaded as `assets/css/premium-v5-preview.css`, so the live premium.css is untouched.
+- Hidden previews (noindex, no GA/Clarity): `preview-pre-engagement-photoshoot-in-bangalore.html`, `preview-candid-photography-bangalore.html`, `preview-haldi-photography-bangalore.html`.
+- Checked desktop and iPhone 13: no errors, no sideways scroll, all images load. Screenshots: `docs/premium-refinement/{prewedding,candid,haldi}-*.jpg`.
+- On approval: back up the live premium.css and the 3 pages as `.20261203r.bak`, copy v5 over premium.css, add the 2 lines (`premium.css?v=5`) to the 3 pages, then delete the previews and the preview CSS and clear the cache.
+- **LIVE (2026-12-03):** approved by the owner. The pre-wedding, candid and haldi pages each got the 2 lines (`premium.css?v=5`). premium.css was updated to v5 (old copy: `premium.css.20261203r.bak`). Page backups: `<page>.20261203r.bak` (403 publicly). Each live page matches its built file byte for byte. Previews and premium-v5-preview.css deleted (404). Cache cleared.
+- Checked all 8 premium pages (home, 4 wedding, pre-wedding, candid, haldi) on desktop and iPhone 13: 200 status, ivory sections, Cormorant headings, no sideways scroll, robots index, GA present, form present, no script errors.
+
+## Google titles and descriptions for near-page-1 pages (live)
+
+Changed `<title>`, meta description, og:title/description and twitter:title/description only (6 lines per page). Backups: `<page>.20261203s.bak` (403 publicly). Served pages verified byte-identical to the uploaded files; cache cleared.
+
+| Page | New title | New description |
+|---|---|---|
+| couple-photoshoot-in-bangalore.html | Couple Photoshoot in Bangalore from ₹9,999 \| 35 Frames | Couple photoshoots in Bangalore from ₹9,999 for anniversaries, pre- and post-wedding sessions. Relaxed, candid portraits. See packages and book. |
+| housewarming-photography-bangalore.html | Housewarming & Griha Pravesh Photographer, Bangalore | Housewarming, Griha Pravesh and Gruhapravesham photography in Bangalore from ₹8,999: homam, rituals, family and your new home. See packages. |
+| naming-ceremony-photography-bangalore.html | Naming Ceremony Photography Bangalore \| from ₹10,000 | Naming ceremony (Namakaranam) photography in Bangalore from ₹10,000: the rituals, the cradle and the whole family, candid and traditional. |
+| baby-shower-photography-bangalore.html | Baby Shower & Godh Bharai Photography Bangalore | Baby shower, Seemantham, Godh Bharai and Valaikaappu photography in Bangalore from ₹10,000: rituals, family and candid moments. |
+| haldi-photography-bangalore.html | Haldi Ceremony Photographers Bangalore \| from ₹9,999 | Haldi and Nalangu photography in Bangalore from ₹9,999: colour, laughter and family, photographed candidly. See packages and book. |
+| bangalore/wedding-photographer-hsr-layout.html | Photo Studio & Wedding Photographer in HSR Layout | Our photo studio is in HSR Layout 5th Sector, Bangalore. Weddings, couple, baby and family shoots, candid and traditional. Call or WhatsApp. |
+| bangalore/wedding-photographer-koramangala.html | Wedding Photographer & Photo Studio near Koramangala | Wedding and event photographer for Koramangala, Bangalore, close to our HSR Layout studio. Candid and traditional South Indian weddings. |
+
+Blog post `/blog/best-photography-spots-in-bangalore/` is rendered by blog-post.php from the database (`seo_title`, `seo_description`), so it is changed in Admin → Posts → editor (SEO Title / SEO Description), not by file upload. Proposed: "9 Best Photography Spots in Bangalore (2026 Guide)".
+
+Before/after baseline for review in ~4 weeks: Search Console Dec 2025–Nov 2026 in `docs/search-console-2026-11/`.
+
+## Site rollback and rebuild (2026-12-03, 06:00–06:45 UTC)
+
+- Between 02:00 and 06:11 UTC the whole of public_html on 35framesphotography.com was found replaced by a 13 Oct 2026 copy (premium.css, gallery category pages, Tamil/Kannada pages, server backups all gone). No Git deploy was involved. Another session (branch `ccr-de2ffa43-sf98jw`) had already found the rollback at 02:55 and rebuilt fixes on the server by 05:11.
+- At this session's request the owner then ran two hPanel file-backup restores. Both restored the same 13 Oct copy, which also wiped that session's rebuild. Lesson: only one session should change the live server at a time, and restores need checking first.
+- Before rebuilding, all 65 text files on the server were downloaded (scratchpad only).
+- Rebuild uploaded (48 files, all verified byte-identical as served, cache cleared):
+  - Base: the other session's `docs/site-snapshot-2026-12-03/` (About page with Somu, contact map fix, broken-photo fixes, titles, llms.txt, robots, .htaccess redirects, styles.css menu-logo fix, api/enquiries.php with email alerts).
+  - On top: this session's copies of the pages live at 02:00 UTC with premium.css v5: homepage; wedding, Tamil, Telugu, Kannada; pre-wedding, candid, haldi; plus the 7 Google-title pages (couple, housewarming, naming, baby shower, haldi, HSR, Koramangala).
+  - Links to the lost /gallery/<category>/ pages now point to /gallery.html; .htaccess 301s those addresses to /gallery.html.
+  - The founder photo (assets/images/team/somu-founder-lead-photographer.jpg) was lost; the homepage About block shows wedding-13.JPG until a portrait is sent.
+  - sitemap.xml: added Tamil and Kannada pages (48 URLs, all 200).
+- Not recoverable from any copy: the 4 gallery category pages, the founder photo, and the other session's 03:30 rebuilt homepage/wedding page/phone-menu fix (it never saved them; the premium versions from 02:00 are live instead).
+- Full copy of what is now live: `docs/site-snapshot-2026-12-03-rebuild/` (.htaccess saved as htaccess.txt).
+
+## Old dark design back live (2026-12-03, ~07:00 UTC)
+
+Owner asked for the original dark design (as on 30 November) and approved the preview.
+- 14 files changed: homepage = original 13 Oct homepage ("Timeless Elegance. Unforgettable Stories.") with the newer title/description and corrected map coordinates; wedding, Telugu, pre-wedding, candid, haldi, couple, housewarming, naming, baby shower, HSR, Koramangala pages = old design from the other session's snapshot (with its fixes) plus the 7 approved Google titles; sitemap (46 URLs, Tamil/Kannada removed); .htaccess (Tamil/Kannada pages 301 → wedding page).
+- Kept: About page with Somu, contact map fix, enquiry email alerts, redirects, llms.txt, styles.css menu-logo fix.
+- premium.css stays on the server but no page loads it. The premium version is saved in `docs/site-snapshot-2026-12-03-rebuild/`.
+- Verified: every page served byte-identical to the upload, 46 sitemap URLs return 200, redirects work, cache cleared.
+- Left as in the original: homepage shows info@35framesphotography.com in the contact block, and the footer credit "Design & Develop By Digital Marketing Company in Jaipur".
+- Copy of what is live: `docs/site-snapshot-2026-12-03-old-design/`.
+- Email shown on the homepage and 10 page footers changed from the info@ address to the studio Gmail address (owner request).
+
+## Photo resizing preview (not live)
+
+- WebP copies of 289 homepage and gallery photos were uploaded to `assets/webp/<original path>.webp` (long edge up to 1600 px, quality 80). No live page uses them yet.
+- Preview pages (noindex): `/preview-photos-home.html` and `/preview-photos-gallery.html`.
+- Incident: the first batch was placed next to the originals. `api/gallery.php` lists every file in each category folder, so the live gallery briefly showed 12 duplicate photos. They were deleted within about 30 minutes and the cache was cleared. Copies now live only under `assets/webp/`, which the gallery doesn't scan.
+- Full-scroll photo download (desktop): home 11.0 MB → 3.5 MB; gallery 16.3 MB → 6.0 MB.
+- Mobile Lighthouse, 2 runs each: home 93/97 → 96/99 (LCP 2.9/2.3 s → 2.5/1.8 s); gallery about the same (89/90 → 90/88, LCP 3.5 s).
+- Quality comparison: `docs/photo-quality-compare.jpg`.
+
+## Experience wording (made by another session, merged from PR #2) made consistent ("since 2004" / "over 20 years")
 - The sites mixed "over two decades", "over 22 years" and "22+ years". All now say "over 20 years"
   in sentences and "20+" in the number tiles, which stays true each year and matches "since 2004".
 - 35framesphotography.com, 26 pages: homepage ("With over 20 years of experience", tile 20+), About
@@ -15,3 +97,16 @@
 - /tamil-wedding-photography-bangalore.html and /kannada-wedding-photography-bangalore.html return 404:
   the files are not on the server, are not in the sitemap, and the main wedding page no longer links them,
   although the 2 Dec log records them as live.
+
+## 5 Dec: enquiry email restored + form protection (LIVE, approved by the owner)
+- Found that the other chat's 4 Dec rebuild (about 20:28 UTC) had put back an old `api/enquiries.php` with no email part. Form enquiries from then until the fix were saved in Admin but not emailed.
+- New `api/enquiries.php` (copy in `docs/live-code-2026-12-05/api/`) does five things:
+  - Restores the email to the studio Gmail.
+  - Supports a hidden honeypot field `website`. No form has the field yet.
+  - Requires a name plus a phone number or an email for form enquiries.
+  - Allows at most 5 form enquiries and 30 call/WhatsApp clicks per visitor per hour.
+  - Sends the email before the database insert, so a database error can't lose an enquiry.
+- CORS in `api/enquiries.php` and `api/auth.php` is limited to 35framesphotography.com and www (it was `*`).
+- `api/auth.php`: the session cookie is now Secure, HttpOnly and SameSite=Lax. Not copied to the repo because it holds the admin login.
+- Backups on the server: `api/enquiries.php.20261205.bak` and `api/auth.php.20261205.bak` (both return 403 publicly).
+- Live checks: an enquiry without a name is rejected (422); the enquiry list without login is refused; other websites get no CORS access; the cookie flags are set. A test enquiry "TEST - Claude check" was sent.

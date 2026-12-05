@@ -125,3 +125,6 @@ Wedding page Premium Coverage changed from ₹1,65,000 to ₹1,36,000 (price car
 
 ## Wedding package prices (supersedes the Premium entry above)
 Per the owner: Essential ₹85,000, Premium ₹1,65,000, Ultimate ₹2,75,000. Applied to the Wedding page (Premium reverted from ₹1,36,000; Ultimate was ₹3,02,500) and the 7 `bangalore/wedding-photographer-*` area pages (Ultimate was ₹3,02,500). The Tamil/Telugu/Kannada pages keep ₹85,000 / ₹1,36,000 / ₹3,02,500. Blog drafts updated. Server backups: `.20261205q.bak`.
+
+## Language wedding pages aligned (supersedes the 85/136 entry above)
+Per the owner ("85000 - 165000, Premium 275000"): Tamil, Telugu and Kannada pages now show Single Day ₹85,000, Multi-Day ₹1,65,000 and Grand/Premium ₹2,75,000, matching the Wedding and area pages. Server backups: `<page>-wedding-photography-bangalore.html.20261205r.bak` (the ₹85,000 / ₹1,36,000 / ₹3,02,500 version).

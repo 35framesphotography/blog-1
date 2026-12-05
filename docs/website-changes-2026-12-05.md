@@ -113,3 +113,6 @@ FAQPage JSON-LD (built from the existing visible FAQs, no new claims) added to M
 
 ## Old URL redirects
 `/pricing/` now 301s to `/wedding-photography-bangalore.html#pricing` and `/our-team/` to `/about.html` (they were 404 but still appeared in Search Console). Done with a small `.htaccess` inside each new folder (`pricing/.htaccess`, `our-team/.htaccess`); the root `.htaccess` was not touched. To undo, delete those two folders.
+
+## Language wedding pages price
+Tamil, Telugu and Kannada pages: "starts from ₹78,700" changed to "₹45,000" (3 places each: visible FAQ and search markup), per the owner's instruction. Wedding page still says ₹85,000 for its Essential package. Server backups: `<page>-wedding-photography-bangalore.html.20261205n.bak`.

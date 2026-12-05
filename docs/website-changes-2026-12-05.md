@@ -110,3 +110,6 @@ Maternity, Couple, Kids, Family, Corporate, Pre-Wedding and Wedding now use a fu
 
 ## FAQ markup on the remaining service pages
 FAQPage JSON-LD (built from the existing visible FAQs, no new claims) added to Maternity, Kids, Family, Corporate and Pre-Wedding. Server backups: `<page>.html.20261205m.bak`.
+
+## Old URL redirects
+`/pricing/` now 301s to `/wedding-photography-bangalore.html#pricing` and `/our-team/` to `/about.html` (they were 404 but still appeared in Search Console). Done with a small `.htaccess` inside each new folder (`pricing/.htaccess`, `our-team/.htaccess`); the root `.htaccess` was not touched. To undo, delete those two folders.

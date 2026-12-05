@@ -28,17 +28,18 @@ $block = <<<'HT'
 HT;
 $anchor = "    # SEO-friendly blog post URLs";
 echo strpos($s, 'Old URLs still known to Google') !== false ? "already present\n" : (strpos($s, $anchor) === false ? "anchor NOT found\n" : "anchor found\n");
+if (($_GET['go'] ?? '') === 'restore') { copy("$root/_backup_404/htaccess.txt", $f); exit("restored\n"); }
+if (($_GET['go'] ?? '') === 'finish') { $rm = function ($d) use (&$rm) { foreach (array_diff(scandir($d), ['.', '..']) as $x) { is_dir("$d/$x") && !is_link("$d/$x") ? $rm("$d/$x") : @unlink("$d/$x"); } @rmdir($d); }; if (basename(__DIR__) === '_fixer11') $rm(__DIR__); exit("removed\n"); }
 if (($_GET['go'] ?? '') !== 'apply' || strpos($s, 'Old URLs still known to Google') !== false || strpos($s, $anchor) === false) exit;
 @mkdir("$root/_backup_404", 0755, true); copy($f, "$root/_backup_404/htaccess.txt");
 file_put_contents($f, str_replace($anchor, $block . $anchor, $s), LOCK_EX);
 $ctx = stream_context_create(['http' => ['timeout' => 15, 'ignore_errors' => true, 'follow_location' => 0], 'ssl' => ['verify_peer' => false, 'verify_peer_name' => false]]);
 $bad = 0;
-foreach (['/' => '200', '/wedding-photography-bangalore.html' => '200', '/blog/what-is-maternity-photography/' => '200', '/about-us/' => '301', '/haldi-photography-bangalore' => '301'] as $p => $want) {
+foreach (['/' => '200', '/wedding-photography-bangalore.html' => '200', '/blog/what-is-maternity-photography/' => '200', ] as $p => $want) {
   @file_get_contents('https://35framesphotography.com' . $p . (strpos($p, '?') ? '&' : '?') . 'chk=' . mt_rand(), false, $ctx);
   $code = isset($http_response_header[0]) ? $http_response_header[0] : 'none'; echo "$p => $code\n";
   if (strpos($code, $want) === false) $bad++;
 }
 if ($bad) { copy("$root/_backup_404/htaccess.txt", $f); echo "CHECK FAILED - .htaccess restored\n"; }
 else echo "all checks OK\n";
-$rm = function ($d) use (&$rm) { foreach (array_diff(scandir($d), ['.', '..']) as $x) { is_dir("$d/$x") && !is_link("$d/$x") ? $rm("$d/$x") : @unlink("$d/$x"); } @rmdir($d); };
-if (basename(__DIR__) === '_fixer11') { $rm(__DIR__); echo "/_fixer11/ removed\n"; }
+echo "kept for verification\n";

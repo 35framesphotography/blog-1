@@ -116,3 +116,6 @@ FAQPage JSON-LD (built from the existing visible FAQs, no new claims) added to M
 
 ## Language wedding pages price
 Tamil, Telugu and Kannada pages: "starts from ₹78,700" changed to "₹45,000" (3 places each: visible FAQ and search markup), per the owner's instruction. Wedding page still says ₹85,000 for its Essential package. Server backups: `<page>-wedding-photography-bangalore.html.20261205n.bak`.
+
+## Language wedding pages: final prices (supersedes the ₹45,000 entry above)
+Per the owner ("Keep it 85 to 136"): Tamil, Telugu and Kannada pages now show Single Day ₹85,000 and Multi-Day ₹1,36,000 (price card, booking dropdown, FAQ; Grand package ₹3,02,500 unchanged). Earlier values were ₹78,700 / ₹1,51,300. Server backups: `.20261205n.bak` (₹78,700 version) and `.20261205o.bak` (the interim ₹45,000 version).

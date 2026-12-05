@@ -137,3 +137,6 @@ Per the owner ("1 day wedding shoot 65000 - 85000"): the FAQ on the Tamil, Telug
 
 ## Single-day price is a starting price
 Per the owner ("it means starting"): the FAQ on the Tamil, Telugu and Kannada pages now reads "starts from ₹65,000 for single-day coverage" (not a range). Price cards/dropdown still show the ₹85,000 Single Day package. Server backups: `.20261205u.bak`.
+
+## ₹65,000 single-day starting price applied
+Per the owner ("Pls updated"): Tamil/Telugu/Kannada pages show Single Day Coverage at ₹65,000 (price card, booking dropdown, FAQ "starts from"). Wedding page FAQ (text and search markup) now says packages start at ₹65,000; the HSR Layout and Whitefield FAQs say "starts from ₹65,000". The Essential package cards/dropdowns on the Wedding and area pages still show ₹85,000. Server backups: `.20261205v.bak`.

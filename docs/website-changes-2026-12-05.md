@@ -43,8 +43,7 @@
 - Descriptions/titles from 2 Dec were already live; the mobile Call/WhatsApp buttons already exist in the newer mobile menu.
 
 ## Still to do
-- New homepage design (needs real Google review text and Somu's own words — not to be invented), gold colour theme,
-  Phase 1/3 page redesigns, area-page photo sets, `blog-post.html` duplicate redirect.
+- Phase 1/3 service-page redesigns (separate layouts) — not rebuilt.
 
 ## Gold theme + new homepage sections (5 Dec, later)
 - **Gold colour theme:** orange → gold in `styles.css`, `base.css`, `blog.css`, `location.css`, `bangalore-location.css` and inline
@@ -56,3 +55,11 @@
   "Check your date" WhatsApp/call band. The existing Portfolio, Gallery, About, FAQ and contact form remain.
 - Browser check: desktop and phone, no script errors; 37 pages return 200 and none keep inline orange.
 - Note: the Google profile also has a few 1-star reviews (4.6 average from 63); only the average is shown with 3 positive quotes.
+
+## Area pages + blog-post.html (5 Dec, later)
+- 7 area pages: each has its own 8-photo wedding portfolio (rotating window of wedding-1…30, neutral alt text, mislabelled
+  captions such as "Nalangu"/"Reception" removed) and its own 3 real Google reviews (verbatim, first name + initial) from a pool of 10.
+  Heading changed from "What <Area> Couples Say" to "What Our Clients Say on Google" (the reviews are not area-specific).
+- Tamil/Telugu/Kannada pages: reviewer names shortened to first name + initial.
+- `blog-post.html` (blank-canonical template that was publicly reachable): `noindex, follow` added. Posts at `/blog/<slug>/` unaffected.
+- Backups `<page>.20261205e.bak`.

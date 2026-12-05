@@ -83,3 +83,9 @@ Applies to 16 pages: haldi, baby-shower, naming, housewarming, birthday, candid,
 - CSS appended to `assets/css/bangalore-location.css`; pages cache-busted `?v=20261205i` where a version param existed.
 - Backups on server: `<page>.20261205g.bak`, `assets/css/bangalore-location.css.20261205g.bak`.
 - Not changed: maternity, couple, kids, family, corporate, pre-wedding, wedding pages (different "location-hero" layout).
+
+## Remaining service pages: hero buttons and stats
+Maternity, Couple, Kids, Family, Corporate, Pre-Wedding and Wedding (the "location-hero" layout):
+- Primary button now **Check your date** (WhatsApp link); secondary **See packages** (`#pricing`).
+- The "20+ Years Experience" stat became **4.6★ / 63 Google reviews**; other stats unchanged.
+- These pages keep the dark gradient hero (no full-bleed photo added). Server backups: `<page>.20261205h.bak`.

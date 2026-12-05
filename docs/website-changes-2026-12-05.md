@@ -143,3 +143,6 @@ Per the owner ("Pls updated"): Tamil/Telugu/Kannada pages show Single Day Covera
 
 ## Starting price set back to ₹85,000
 Per the owner ("Change it as 85000"): the ₹65,000 starting-price wording was reverted. Tamil/Telugu/Kannada pages show Single Day Coverage ₹85,000 (card, dropdown, FAQ "starts from ₹85,000 for single-day coverage"); the Wedding page FAQ says packages start at ₹85,000; HSR Layout and Whitefield FAQs say "starts from ₹85,000". Multi-day ₹1,65,000 and Premium/Grand ₹2,75,000 unchanged. Blog draft reverted. Server backups: `.20261205w.bak` (the ₹65,000 version).
+
+## Wedding page FAQ price range
+Per the owner: the cost FAQ on the Wedding page (visible text and search markup) now says prices "typically range from ₹85,000 to ₹1,65,000" (was ₹60,600 to ₹3,63,100). The Ultimate package (₹2,75,000) is above this range. Server backup: `wedding-photography-bangalore.html.20261205x.bak`.

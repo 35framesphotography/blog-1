@@ -119,3 +119,6 @@ Tamil, Telugu and Kannada pages: "starts from ₹78,700" changed to "₹45,000" 
 
 ## Language wedding pages: final prices (supersedes the ₹45,000 entry above)
 Per the owner ("Keep it 85 to 136"): Tamil, Telugu and Kannada pages now show Single Day ₹85,000 and Multi-Day ₹1,36,000 (price card, booking dropdown, FAQ; Grand package ₹3,02,500 unchanged). Earlier values were ₹78,700 / ₹1,51,300. Server backups: `.20261205n.bak` (₹78,700 version) and `.20261205o.bak` (the interim ₹45,000 version).
+
+## Wedding page Premium price
+Wedding page Premium Coverage changed from ₹1,65,000 to ₹1,36,000 (price card and booking dropdown), to match the Tamil/Telugu/Kannada multi-day price. Server backup: `wedding-photography-bangalore.html.20261205p.bak`. Not changed (still ₹1,65,000): the 7 `bangalore/wedding-photographer-*` area pages. Blog drafts in `docs/blog-drafts/` updated to ₹1,36,000.

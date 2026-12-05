@@ -29,3 +29,19 @@
 - New homepage design, Phase 1/3 page redesigns, gold colour theme, new menu ("Weddings ▾", "Check your date"),
   "Choose your wedding" section, area-page photo sets, mobile bottom bar, image recompression (109 MB → 26 MB),
   new descriptions on 26 pages. None of the `_backup_*` folders contain them. Screenshots of the designs are in `docs/`.
+
+## Rebuilt later on 5 Dec
+- **Images:** 86 photos over 300 KB recompressed (132 MB → 26.7 MB, max 2000 px, same filenames). Originals in
+  `_originals-20261205/` (blocked). The Hostinger CDN was still serving the old copies after a cache purge; re-check later.
+- **Backup folders hidden:** all `_backup_*` folders and `_originals-20261205/` have a deny-all `.htaccess` (403). Nothing deleted.
+  `_backup_final_dec5/.htaccess` (an old copy of the root file) was replaced by the deny rule.
+- **Menu (37 pages incl. the 5 gallery pages):** Weddings ▾ (Wedding, Tamil, Telugu, Kannada, Candid, Pre-Wedding, Haldi,
+  Wedding Gallery), Ceremonies ▾ (Baby Shower & Seemantham, Naming, Housewarming, Birthday), More ▾ (Maternity, Couple, Kids,
+  Family, Corporate, All Services, About), Gallery, Blog, Contact, and the button "Check your date" (pre-filled WhatsApp).
+  Backups `<page>.20261205c.bak`. The existing mobile menu (mnav) builds from this list and works with it.
+- **Wedding page:** new "Choose your wedding" section (Tamil, Telugu, Kannada, Candid, Pre-Wedding, Haldi + gallery link).
+- Descriptions/titles from 2 Dec were already live; the mobile Call/WhatsApp buttons already exist in the newer mobile menu.
+
+## Still to do
+- New homepage design (needs real Google review text and Somu's own words — not to be invented), gold colour theme,
+  Phase 1/3 page redesigns, area-page photo sets, `blog-post.html` duplicate redirect.

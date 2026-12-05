@@ -63,3 +63,14 @@
 - Tamil/Telugu/Kannada pages: reviewer names shortened to first name + initial.
 - `blog-post.html` (blank-canonical template that was publicly reachable): `noindex, follow` added. Posts at `/blog/<slug>/` unaffected.
 - Backups `<page>.20261205e.bak`.
+
+## Service pages (5 Dec, later)
+- Haldi, Baby Shower and Candid pages had a "Client Love" heading with no reviews; Naming, Housewarming and Birthday had one.
+  Each now shows 3 real Google reviews (verbatim, first name + initial), picked to fit the page where a matching review exists
+  (housewarming → Mohana N., Raksha S., Mamatha; naming → Nagarjun S., Devtha K.; birthday → Chetana K.; candid → Aparna R.).
+  Heading is now "What Our Clients Say on Google" (not claiming they are haldi/baby-shower clients).
+- Phone (≤768 px) bottom bar with Call + WhatsApp on every page, replacing the floating round/pill buttons on phones; the
+  back-to-top button moves above it. Desktop unchanged. CSS only, in `styles.css` (now `?v=20261205h`).
+  Backups: `<page>.20261205f.bak`, `assets/css/styles.css.20261205f.bak` (this one holds the original orange stylesheet).
+- Not done: a separate rebuild of each service page's layout (full-photo hero, ritual lists, "Recent sessions"). The existing
+  pages keep their content and now match the site's gold theme and menu.

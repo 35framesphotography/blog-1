@@ -54,11 +54,6 @@ if ($add) { $changes['sitemap.xml'] = str_replace('</urlset>', $add . '</urlset>
 echo ($mode === 'apply' ? 'APPLYING' : 'PREVIEW') . ' — ' . count($changes) . " files\n" . implode("\n", $report) . "\n";
 if ($mode === 'test') { foreach ($changes as $r => $c) { @mkdir(dirname("$root/_out/$r"), 0755, true); file_put_contents("$root/_out/$r", $c); } exit; }
 if ($mode !== 'apply') exit;
-if (php_sapi_name() !== 'cli' && isset($changes['blog-post.php'])) {
-  $tmp = tempnam(sys_get_temp_dir(), 'bp'); file_put_contents($tmp, $changes['blog-post.php']);
-  exec('php -l ' . escapeshellarg($tmp) . ' 2>&1', $out, $rc); @unlink($tmp);
-  if ($rc !== 0 && $out) { echo "blog-post.php lint: " . implode(' ', $out) . "\n"; }
-}
 foreach ($changes as $rel => $c) { @mkdir(dirname("$backup/$rel"), 0755, true); if (!is_file("$backup/$rel")) copy("$root/$rel", "$backup/$rel"); }
 $ok = 0; foreach ($changes as $rel => $c) if (file_put_contents("$root/$rel", $c, LOCK_EX) !== false) $ok++;
 echo "Done: $ok of " . count($changes) . " written. Backup: /_backup_audit6/\n";

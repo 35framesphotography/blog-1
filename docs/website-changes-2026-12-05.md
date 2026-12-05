@@ -74,3 +74,12 @@
   Backups: `<page>.20261205f.bak`, `assets/css/styles.css.20261205f.bak` (this one holds the original orange stylesheet).
 - Not done: a separate rebuild of each service page's layout (full-photo hero, ritual lists, "Recent sessions"). The existing
   pages keep their content and now match the site's gold theme and menu.
+
+## Service-page hero rebuild (2 Dec design)
+Applies to 16 pages: haldi, baby-shower, naming, housewarming, birthday, candid, telugu, tamil, kannada, and the 7 `bangalore/wedding-photographer-*` area pages.
+- Hero is now one full-bleed photo (single column, mosaic hidden), with a stronger text overlay.
+- Primary button: **Check your date** (WhatsApp link). Secondary: **See packages** (`#pricing`).
+- Stats strip: 2004 Established · 1,500+ Weddings · 4.6★ (63 Google reviews).
+- CSS appended to `assets/css/bangalore-location.css`; pages cache-busted `?v=20261205i` where a version param existed.
+- Backups on server: `<page>.20261205g.bak`, `assets/css/bangalore-location.css.20261205g.bak`.
+- Not changed: maternity, couple, kids, family, corporate, pre-wedding, wedding pages (different "location-hero" layout).

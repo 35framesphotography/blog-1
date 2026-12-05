@@ -128,3 +128,6 @@ Per the owner: Essential ₹85,000, Premium ₹1,65,000, Ultimate ₹2,75,000. A
 
 ## Language wedding pages aligned (supersedes the 85/136 entry above)
 Per the owner ("85000 - 165000, Premium 275000"): Tamil, Telugu and Kannada pages now show Single Day ₹85,000, Multi-Day ₹1,65,000 and Grand/Premium ₹2,75,000, matching the Wedding and area pages. Server backups: `<page>-wedding-photography-bangalore.html.20261205r.bak` (the ₹85,000 / ₹1,36,000 / ₹3,02,500 version).
+
+## Single-day wording on language wedding pages
+Per the owner ("1 day weddings starting 75 to 85"): the FAQ on the Tamil, Telugu and Kannada pages now reads "starts from ₹75,000 to ₹85,000 for single-day coverage". The Single Day price card and booking dropdown still show ₹85,000. Server backups: `.20261205s.bak`.

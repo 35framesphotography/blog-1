@@ -131,3 +131,6 @@ Per the owner ("85000 - 165000, Premium 275000"): Tamil, Telugu and Kannada page
 
 ## Single-day wording on language wedding pages
 Per the owner ("1 day weddings starting 75 to 85"): the FAQ on the Tamil, Telugu and Kannada pages now reads "starts from ₹75,000 to ₹85,000 for single-day coverage". The Single Day price card and booking dropdown still show ₹85,000. Server backups: `.20261205s.bak`.
+
+## Single-day range updated to ₹65,000–₹85,000
+Per the owner ("1 day wedding shoot 65000 - 85000"): the FAQ on the Tamil, Telugu and Kannada pages now reads "starts from ₹65,000 to ₹85,000 for single-day coverage" (was ₹75,000 to ₹85,000). Price cards remain ₹85,000. Wedding and area pages unchanged. Server backups: `.20261205t.bak`.

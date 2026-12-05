@@ -101,3 +101,6 @@ Maternity, Couple, Kids, Family, Corporate, Pre-Wedding and Wedding (the "locati
 - New "Wedding Photographers Across Bangalore" link block pointing to the 7 area pages (internal linking).
 - No reviews added to these pages: the verified Google reviews on file are not about weddings.
 - Server backups: `<page>.20261205j.bak`.
+
+## Candid page price
+- Candid FAQ (visible text and FAQPage markup): wedding candid packages now "start from ₹45,000" (was ₹78,700), as confirmed by the owner. Tamil, Telugu and Kannada pages still say ₹78,700 and the Wedding page ₹85,000 — left unchanged. Server backup: `candid-photography-bangalore.html.20261205k.bak`.

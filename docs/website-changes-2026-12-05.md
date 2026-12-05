@@ -45,3 +45,14 @@
 ## Still to do
 - New homepage design (needs real Google review text and Somu's own words — not to be invented), gold colour theme,
   Phase 1/3 page redesigns, area-page photo sets, `blog-post.html` duplicate redirect.
+
+## Gold theme + new homepage sections (5 Dec, later)
+- **Gold colour theme:** orange → gold in `styles.css`, `base.css`, `blog.css`, `location.css`, `bangalore-location.css` and inline
+  colours/theme-color on 36 pages (primary #C9A45C). Dark text on solid-gold buttons. Stylesheet links now `?v=20261205g`.
+  Backups: `assets/css/<file>.css.20261205c.bak`, pages `<page>.20261205d.bak`.
+- **Homepage:** new sections between the hero and Portfolio: trust strip (4.6★ from 63 Google reviews, 20+ years, 1,500+ weddings,
+  from ₹85,000), "Every ritual, in its moment" (6 wedding photos with plain descriptions, links to Tamil/Telugu/Kannada/gallery),
+  3 real Google reviews (first name + initial, text unchanged, pulled from Google Business Profile), Somu section (text from About page),
+  "Check your date" WhatsApp/call band. The existing Portfolio, Gallery, About, FAQ and contact form remain.
+- Browser check: desktop and phone, no script errors; 37 pages return 200 and none keep inline orange.
+- Note: the Google profile also has a few 1-star reviews (4.6 average from 63); only the average is shown with 3 positive quotes.

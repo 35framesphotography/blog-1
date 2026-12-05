@@ -146,3 +146,9 @@ Per the owner ("Change it as 85000"): the ₹65,000 starting-price wording was r
 
 ## Wedding page FAQ price range
 Per the owner: the cost FAQ on the Wedding page (visible text and search markup) now says prices "typically range from ₹85,000 to ₹1,65,000" (was ₹60,600 to ₹3,63,100). The Ultimate package (₹2,75,000) is above this range. Server backup: `wedding-photography-bangalore.html.20261205x.bak`.
+
+## Final gap check
+- Services page: Wedding and Telugu Wedding cards now "Starting ₹85,000" (were ₹71,500).
+- About, Contact and Gallery: added social-share tags (og:title/description/url/image, Twitter card) and AboutPage / ContactPage / CollectionPage JSON-LD. No new claims.
+- Server backups: `.20261205y.bak`.
+- Still open: Candid page wedding package (₹1,51,300) and FAQ start price (₹45,000) not aligned with the main wedding prices; `/favicon.ico` at site root is 404 (icons load from `assets/images/`); two blog drafts awaiting publishing; Search Console re-export in mid-January.

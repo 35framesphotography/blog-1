@@ -107,3 +107,6 @@ Maternity, Couple, Kids, Family, Corporate, Pre-Wedding and Wedding (the "locati
 
 ## Photo heroes on the remaining service pages
 Maternity, Couple, Kids, Family, Corporate, Pre-Wedding and Wedding now use a full-bleed site photo behind the hero (dark overlay for text legibility): Maternity-1, Couple-11, kid-11, family-2, corporate-1, Engagement-10, wedding-11. CSS appended to `assets/css/location.css` (`.location-hero.has-photo`), cache-busted `?v=20261205j`. Server backups: `<page>.html.20261205l.bak`, `assets/css/location.css.20261205l.bak`.
+
+## FAQ markup on the remaining service pages
+FAQPage JSON-LD (built from the existing visible FAQs, no new claims) added to Maternity, Kids, Family, Corporate and Pre-Wedding. Server backups: `<page>.html.20261205m.bak`.

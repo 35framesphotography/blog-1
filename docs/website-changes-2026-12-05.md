@@ -89,3 +89,8 @@ Maternity, Couple, Kids, Family, Corporate, Pre-Wedding and Wedding (the "locati
 - Primary button now **Check your date** (WhatsApp link); secondary **See packages** (`#pricing`).
 - The "20+ Years Experience" stat became **4.6★ / 63 Google reviews**; other stats unchanged.
 - These pages keep the dark gradient hero (no full-bleed photo added). Server backups: `<page>.20261205h.bak`.
+
+## Search Console follow-up (export of 2026-12-03)
+- Old `.php`, trailing-slash and portfolio URLs already 301 to current pages; no server change made. `/pricing/` and `/our-team/` still 404 (3 clicks combined) — left as is.
+- Couple, Baby Shower, Haldi, Housewarming pages: sharper `<title>` for the target searches, "Rated 4.6★ on Google" added to the meta description, and FAQPage JSON-LD built from the FAQ text already on each page (no new claims). Server backups: `<page>.20261205i.bak`.
+- Re-export Search Console in 4–6 weeks to measure the effect of the hero, review, menu and title changes.

@@ -32,7 +32,7 @@ We take a 30% advance to book, with the rest payable in instalments. Booking six
 | Package | Price | Photographers | Coverage | Edited photos |
 |---|---|---|---|---|
 | Essential | ₹85,000 | 1 | 8 hours | 300+ |
-| Premium | ₹1,36,000 | 2 | 12 hours | 600+ |
-| Ultimate | ₹3,02,500 | 3 + videographer | 2 days | 1000+ |
+| Premium | ₹1,65,000 | 2 | 12 hours | 600+ |
+| Ultimate | ₹2,75,000 | 3 + videographer | 2 days | 1000+ |
 
 See the full list on our [wedding photography page](/wedding-photography-bangalore.html#pricing), or [message us on WhatsApp](https://wa.me/919900491382?text=Hi%2C%20I%20would%20like%20to%20check%20if%20my%20date%20is%20available.) to check your date.

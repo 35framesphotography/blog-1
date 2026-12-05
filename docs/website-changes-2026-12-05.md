@@ -140,3 +140,6 @@ Per the owner ("it means starting"): the FAQ on the Tamil, Telugu and Kannada pa
 
 ## ₹65,000 single-day starting price applied
 Per the owner ("Pls updated"): Tamil/Telugu/Kannada pages show Single Day Coverage at ₹65,000 (price card, booking dropdown, FAQ "starts from"). Wedding page FAQ (text and search markup) now says packages start at ₹65,000; the HSR Layout and Whitefield FAQs say "starts from ₹65,000". The Essential package cards/dropdowns on the Wedding and area pages still show ₹85,000. Server backups: `.20261205v.bak`.
+
+## Starting price set back to ₹85,000
+Per the owner ("Change it as 85000"): the ₹65,000 starting-price wording was reverted. Tamil/Telugu/Kannada pages show Single Day Coverage ₹85,000 (card, dropdown, FAQ "starts from ₹85,000 for single-day coverage"); the Wedding page FAQ says packages start at ₹85,000; HSR Layout and Whitefield FAQs say "starts from ₹85,000". Multi-day ₹1,65,000 and Premium/Grand ₹2,75,000 unchanged. Blog draft reverted. Server backups: `.20261205w.bak` (the ₹65,000 version).

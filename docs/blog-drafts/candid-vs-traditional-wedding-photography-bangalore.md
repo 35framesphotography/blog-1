@@ -25,7 +25,7 @@ Candid photography is documentary. The photographer stays at a distance and capt
 Most couples want both. Rituals need a clear record, and the moments between them are often the ones people treasure most. Our Premium Coverage package is designed around this: two photographers shoot traditional and candid styles together, so one covers the rituals while the other watches for the unplanned moments.
 
 ## What does it cost in Bangalore?
-Wedding photography with us starts from ₹65,000 for a single day, and our Essential Coverage package is ₹85,000. The Premium Coverage package is ₹1,65,000 for a complete wedding with two photographers, 12 hours of coverage and 600+ edited photos. Prices for wedding photography across Bangalore vary with the hours, the number of photographers and whether a film is included, so always compare what each package contains, not just the price.
+Our wedding packages start at ₹85,000 for essential coverage. The Premium Coverage package is ₹1,65,000 for a complete wedding with two photographers, 12 hours of coverage and 600+ edited photos. Prices for wedding photography across Bangalore vary with the hours, the number of photographers and whether a film is included, so always compare what each package contains, not just the price.
 
 ## Questions to ask any photographer
 1. Can I see a full wedding they delivered, not only a highlights reel?

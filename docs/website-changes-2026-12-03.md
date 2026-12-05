@@ -97,3 +97,16 @@ Owner asked for the original dark design (as on 30 November) and approved the pr
 - /tamil-wedding-photography-bangalore.html and /kannada-wedding-photography-bangalore.html return 404:
   the files are not on the server, are not in the sitemap, and the main wedding page no longer links them,
   although the 2 Dec log records them as live.
+
+## 5 Dec: enquiry email restored + form protection (LIVE, approved by the owner)
+- Found that the other chat's 4 Dec rebuild (about 20:28 UTC) had put back an old `api/enquiries.php` with no email part. Form enquiries from then until the fix were saved in Admin but not emailed.
+- New `api/enquiries.php` (copy in `docs/live-code-2026-12-05/api/`) does five things:
+  - Restores the email to the studio Gmail.
+  - Supports a hidden honeypot field `website`. No form has the field yet.
+  - Requires a name plus a phone number or an email for form enquiries.
+  - Allows at most 5 form enquiries and 30 call/WhatsApp clicks per visitor per hour.
+  - Sends the email before the database insert, so a database error can't lose an enquiry.
+- CORS in `api/enquiries.php` and `api/auth.php` is limited to 35framesphotography.com and www (it was `*`).
+- `api/auth.php`: the session cookie is now Secure, HttpOnly and SameSite=Lax. Not copied to the repo because it holds the admin login.
+- Backups on the server: `api/enquiries.php.20261205.bak` and `api/auth.php.20261205.bak` (both return 403 publicly).
+- Live checks: an enquiry without a name is rejected (422); the enquiry list without login is refused; other websites get no CORS access; the cookie flags are set. A test enquiry "TEST - Claude check" was sent.

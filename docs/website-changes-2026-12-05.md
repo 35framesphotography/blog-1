@@ -16,3 +16,16 @@
   A restore likely rolled those back; needs a decision before re-applying.
 - `/_backup_*` folders on the server are publicly reachable (duplicate pages, not blocked).
 - Sitemap `lastmod` dates are all 2026-07-03; `gallery.html`, `about.html`, `contact.html` lack og:image and schema.
+
+## Re-applied after the restore (text-level changes from the 2–3 Dec logs)
+- 32 pages: public email info@35framesphotography.com → 35framesphotography@gmail.com (visible text, mailto links and schema).
+- Experience wording: "22+" / "over 22 years" / "over two decades" → "20+" / "over 20 years" (homepage, About, wedding, service, area pages).
+- `gallery.html`: © 2024 → © 2026; invented photo captions removed (photos now show the category only, alt text
+  "<service> in Bangalore by 35 Frames Photography — photo N").
+- Backups on the server: `<page>.20261205b.bak` (403 publicly). Checked after upload: all 63 sitemap URLs return 200,
+  no page still contains info@, "22+" or © 2024.
+
+## NOT recovered (no copy on the server)
+- New homepage design, Phase 1/3 page redesigns, gold colour theme, new menu ("Weddings ▾", "Check your date"),
+  "Choose your wedding" section, area-page photo sets, mobile bottom bar, image recompression (109 MB → 26 MB),
+  new descriptions on 26 pages. None of the `_backup_*` folders contain them. Screenshots of the designs are in `docs/`.

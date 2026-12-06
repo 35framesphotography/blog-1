@@ -36,3 +36,10 @@ Portfolio preview on the Wedding page grew from 4 to 8 photos (wedding-5, 2, 7, 
 ## Enquiry form validation fix: attempted, NOT applied
 Tried a small guard (`api/_guard.php` loaded through `api/.user.ini` `auto_prepend_file`) so enquiries without a `type` field are validated. This host ignored the setting (relative and absolute path, waited 10+ minutes), so no behaviour changed. Cleanup: `api/.user.ini` now holds only a comment; `api/_guard.php` is unused and `api/.htaccess` blocks it (and `.user.ini`) from the web; they can be deleted in the Hostinger file manager. All other API endpoints were checked and still respond normally.
 The fix still needs the one-line edit in `api/enquiries.php` described above.
+
+## Enquiry form validation fix: APPLIED (supersedes "attempted, NOT applied" above)
+Per the owner ("You can fix it"), `api/enquiries.php` now reads `$rawType = $body['type'] ?? 'form'` and validates against `$rawType`, so requests without a `type` field are validated like form posts.
+- Done by re-uploading the full file with only that line changed. The pre-change file is on the server as `api/enquiries.php.20261206.bak` (reconstructed byte-for-byte: 23,660 bytes, 593 lines, the same as the live file had; blocked from the web).
+- Checked live (none of these stored a record): empty body returns 422; form with bad name/phone returns 422; honeypot returns success; admin list without login returns 401; other API endpoints return 200.
+- Not tested live: a real enquiry or call/WhatsApp click (would create a record and notifications). Those paths are unchanged apart from that one line.
+- To roll back: copy `api/enquiries.php.20261206.bak` over `api/enquiries.php` in the file manager.

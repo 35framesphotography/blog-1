@@ -110,3 +110,11 @@ Owner asked for the original dark design (as on 30 November) and approved the pr
 - `api/auth.php`: the session cookie is now Secure, HttpOnly and SameSite=Lax. Not copied to the repo because it holds the admin login.
 - Backups on the server: `api/enquiries.php.20261205.bak` and `api/auth.php.20261205.bak` (both return 403 publicly).
 - Live checks: an enquiry without a name is rejected (422); the enquiry list without login is refused; other websites get no CORS access; the cookie flags are set. A test enquiry "TEST - Claude check" was sent.
+
+## 6 Dec: admin login protection re-applied (LIVE, approved by the owner)
+- The chat "35 Frames Photography SEO ranking" replaced `api/auth.php` and `api/enquiries.php` on 5–6 Dec. Its enquiry code keeps the email and spam protection, so it was left as it is.
+- `api/auth.php`, applied to the current live file:
+  - The session cookie is Secure, HttpOnly and SameSite=Lax.
+  - The session id is renewed at each successful login.
+  - CORS is limited to 35framesphotography.com and www (it was `*`).
+- Backup: `api/auth.php.20261206z.bak` (403 publicly). Checked live: cookie flags present; a wrong login is refused; other websites get no CORS access; /admin/ loads.

@@ -16,3 +16,16 @@
 1. `api/enquiries.php`: `$type = in_array(($body['type'] ?? 'form'), [...]) ? $body['type'] : 'form';` returns null when a request has no `type` field, which skips all validation. A bot can post blank rows (no email is sent for them). Fix: read `$rawType = $body['type'] ?? 'form'` first and use `$rawType`. The test request used to find this stored one blank row (`enq_6b14aa79ecb786.93363491`); delete it in /admin/.
 2. WhatsApp enquiry alerts are enabled but have no key: each recipient must complete the CallMeBot setup or switch provider.
 3. No HSTS header (optional hardening, set in .htaccess).
+
+## Reviews and Google profile link (2026-12-06, after the owner shared the Google profile)
+- Genuine Google reviews (same verbatim text as the other pages, generic ones only) added to the 7 pages that had none: Wedding, Maternity, Couple, Kids, Family, Corporate, Pre-Wedding. Section "What Our Clients Say on Google" sits above each FAQ, with "Read all reviews on Google" linking to the Maps profile.
+- Homepage: same "Read all reviews on Google" link under the 4.6 / 63 reviews note, and `sameAs` (Google Maps profile) added to the LocalBusiness markup.
+- The other service and area pages already linked to the Maps profile.
+- Server backups: `<page>.20261206c.bak`.
+
+### Not done (needs a PHP edit on the server; left for the owner's go-ahead)
+In `api/enquiries.php` replace
+`$type = in_array(($body['type'] ?? 'form'), ['form','call','whatsapp'], true) ? $body['type'] : 'form';`
+with
+`$rawType = $body['type'] ?? 'form'; $type = in_array($rawType, ['form','call','whatsapp'], true) ? $rawType : 'form';`
+so requests without a `type` field are validated like form posts. I did not edit the live file because the only way to change it from here is to re-upload all 593 lines. Admin cookie `HttpOnly`/`SameSite` flags are also still open.

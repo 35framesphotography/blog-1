@@ -32,3 +32,7 @@ so requests without a `type` field are validated like form posts. I did not edit
 
 ## Wedding page portfolio
 Portfolio preview on the Wedding page grew from 4 to 8 photos (wedding-5, 2, 7, 11, 1, 6, 8, 13) in two rows (two columns on phones). The guessed venue labels ("Nandi Hills", "Reception", "Muhurtham") were removed, alt text is descriptive, each photo and the button now link to the full wedding gallery (`/gallery/weddings/`). Server backup: `wedding-photography-bangalore.html.20261206d.bak`.
+
+## Enquiry form validation fix: attempted, NOT applied
+Tried a small guard (`api/_guard.php` loaded through `api/.user.ini` `auto_prepend_file`) so enquiries without a `type` field are validated. This host ignored the setting (relative and absolute path, waited 10+ minutes), so no behaviour changed. Cleanup: `api/.user.ini` now holds only a comment; `api/_guard.php` is unused and `api/.htaccess` blocks it (and `.user.ini`) from the web; they can be deleted in the Hostinger file manager. All other API endpoints were checked and still respond normally.
+The fix still needs the one-line edit in `api/enquiries.php` described above.

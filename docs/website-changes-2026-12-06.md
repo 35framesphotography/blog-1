@@ -19,7 +19,7 @@
 
 ## Reviews and Google profile link (2026-12-06, after the owner shared the Google profile)
 - Genuine Google reviews (same verbatim text as the other pages, generic ones only) added to the 7 pages that had none: Wedding, Maternity, Couple, Kids, Family, Corporate, Pre-Wedding. Section "What Our Clients Say on Google" sits above each FAQ, with "Read all reviews on Google" linking to the Maps profile.
-- Homepage: same "Read all reviews on Google" link under the 4.6 / 63 reviews note, and `sameAs` (Google Maps profile) added to the LocalBusiness markup.
+- Homepage: same "Read all reviews on Google" link under the 4.6 / 63 reviews note, and the Google Maps profile added to the existing `sameAs` list (next to Instagram) in the LocalBusiness markup.
 - The other service and area pages already linked to the Maps profile.
 - Server backups: `<page>.20261206c.bak`.
 

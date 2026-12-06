@@ -29,3 +29,6 @@ In `api/enquiries.php` replace
 with
 `$rawType = $body['type'] ?? 'form'; $type = in_array($rawType, ['form','call','whatsapp'], true) ? $rawType : 'form';`
 so requests without a `type` field are validated like form posts. I did not edit the live file because the only way to change it from here is to re-upload all 593 lines. Admin cookie `HttpOnly`/`SameSite` flags are also still open.
+
+## Wedding page portfolio
+Portfolio preview on the Wedding page grew from 4 to 8 photos (wedding-5, 2, 7, 11, 1, 6, 8, 13) in two rows (two columns on phones). The guessed venue labels ("Nandi Hills", "Reception", "Muhurtham") were removed, alt text is descriptive, each photo and the button now link to the full wedding gallery (`/gallery/weddings/`). Server backup: `wedding-photography-bangalore.html.20261206d.bak`.

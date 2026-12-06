@@ -43,3 +43,6 @@ Per the owner ("You can fix it"), `api/enquiries.php` now reads `$rawType = $bod
 - Checked live (none of these stored a record): empty body returns 422; form with bad name/phone returns 422; honeypot returns success; admin list without login returns 401; other API endpoints return 200.
 - Not tested live: a real enquiry or call/WhatsApp click (would create a record and notifications). Those paths are unchanged apart from that one line.
 - To roll back: copy `api/enquiries.php.20261206.bak` over `api/enquiries.php` in the file manager.
+
+## Enquiry email delivery check
+Sent one labelled test enquiry through the live form after the validation fix (`enq_6b14b5079e3424.20942154`, "TEST Claude mail check (ignore)"). The notification email arrived in the studio Gmail within about 2 minutes (from `no-reply@35framesphotography.com`, subject "New website enquiry — ..."). DNS for mail is in place (Hostinger MX, SPF, DKIM, DMARC `p=none`). Earlier test emails were also found in the mailbox. Delete the test row in `/admin/` (plus the blank one `enq_6b14aa79ecb786.93363491`). WhatsApp alerts remain off (no CallMeBot key).

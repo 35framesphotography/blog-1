@@ -152,3 +152,6 @@ Per the owner: the cost FAQ on the Wedding page (visible text and search markup)
 - About, Contact and Gallery: added social-share tags (og:title/description/url/image, Twitter card) and AboutPage / ContactPage / CollectionPage JSON-LD. No new claims.
 - Server backups: `.20261205y.bak`.
 - Still open: Candid page wedding package (₹1,51,300) and FAQ start price (₹45,000) not aligned with the main wedding prices; `/favicon.ico` at site root is 404 (icons load from `assets/images/`); two blog drafts awaiting publishing; Search Console re-export in mid-January.
+
+## Homepage H1 (2026-12-06)
+H1 changed from "Timeless Elegance. Unforgettable Stories." to "South Indian Wedding Photographers in Bangalore" (still the only H1). The old line is kept as the small gold line above it. Title, description and layout unchanged. Server backup: `index.html.20261206a.bak`.

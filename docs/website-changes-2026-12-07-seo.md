@@ -23,3 +23,18 @@ Based on the Search Console 28-day export (`docs/search-console-2026-12-07/`). O
 - **gallery.html:** the stat "500+ Projects" now reads "1,500+ Weddings Covered".
 - **Years wording:** "over 22 years" became "more than 20 years" on index, about, haldi (including its FAQ schema) and wedding. This matches the "20+ Years" badges.
 - **Backups:** `<page>.20261207c.bak` for all 15 pages, each returning 403. I checked every upload byte-for-byte, cleared the cache and confirmed live that no old claims remain.
+
+## 2026-12-07 — Correction: the studio does NOT provide gowns
+
+The owner first confirmed gowns were provided, then corrected this: clients bring their own outfits.
+- Post `maternity-photoshoot-outfits-clothing-change-plan`: restored to its earlier text,
+  meta description and excerpt (the "gowns provided" version was live briefly). `blog.html`
+  card restored.
+- `maternity-photoshoot-in-bangalore.html`: all gown/dress claims removed ("Gowns & Makeup
+  Provided" stat, "Designer Maternity Dresses" card → "Outfit Planning", "50+ Designer
+  Maternity Outfits" → "Help With Outfits", "Designer Gowns Provided" badge → "Props Included",
+  "4 Outfits Provided"/"6 Designer Outfits" → "4/6 Outfit Changes", form hint, FAQ answer and
+  FAQ schema now "No, please bring your own outfits…"). Backup
+  `maternity-photoshoot-in-bangalore.html.20261207c.bak` (403).
+- Still to decide: `pre-engagement-photoshoot-in-bangalore.html` says "Access to premium
+  pre-wedding outfits including gowns…".

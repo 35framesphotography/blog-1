@@ -165,3 +165,14 @@ Owner asked for the original dark design (as on 30 November) and approved the pr
 - Limit: posts published later in Admin appear for visitors but are not in the static
   list or sitemap until both are regenerated (`build_blog.py` approach: rebuild from
   `/api/posts.php?action=list&status=published`).
+
+## 2026-12-07 — Wedding-cost post links to the studio's own packages (review item 7)
+
+- Post `how-much-does-wedding-photography-cost` (database, `blog_posts.content`): the one-line
+  link before the FAQs was replaced by a section "Our Wedding Photography Packages in
+  Bangalore" giving Essential ₹85,000 / Premium ₹1,65,000 / Ultimate ₹2,75,000 with their main
+  inclusions, linking to `wedding-photography-bangalore.html#pricing` and `contact.html`.
+- Applied with a one-time token-protected script in `api/` that checked the text was unchanged
+  since the preview, updated only this post's content, and deleted itself (now 404).
+- Before/after text saved in `docs/blog-post-backups/`.
+- If package prices change on the wedding page, update this post too.

@@ -29,7 +29,7 @@ Read-only. Search Console figures are from the export for 7 Nov – 4 Dec 2026
 6. **Titles over 60 characters: 4** (61 each, minor). One description has a lowercase word
    after "?" (what-is-corporate-photography).
 7. **Topic balance:** 6 maternity posts, but the maternity service searches sit at
-   positions 30–42; 1 corporate post; no newborn, naming or birthday posts although
+   positions 30–42; 1 corporate post; 1 kids/birthday post; no newborn or naming posts although
    those services exist.
 
 ## Fine

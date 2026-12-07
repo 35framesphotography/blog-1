@@ -43,3 +43,11 @@ The owner first confirmed gowns were provided, then corrected this: clients brin
   "Outfits + Styling Assistance" → "Outfit & Styling Guidance"; FAQ "What should we wear?" adds
   "Please bring your own outfits"; cost FAQ "outfits" → "outfit changes" (visible and schema).
   Backup `pre-engagement-photoshoot-in-bangalore.html.20261207.bak` (403).
+
+## 2026-12-07 — Area pages: local "Planning a Wedding in …" sections (review item 4)
+
+- 7 pages in `bangalore/` got a new section after "Why Couples … Choose 35 Frames" with
+  3 area-specific paragraphs (travel from the HSR Layout studio, typical venues, lighting,
+  portrait spots). Text: `docs/area-pages-local-text-2026-12-07.md`.
+- Shared-text overlap between the area pages: average 62% → 57% (rest is packages, reviews, FAQs).
+- Backups `bangalore/<page>.20261207d.bak` (403).

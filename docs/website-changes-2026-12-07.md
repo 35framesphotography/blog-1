@@ -45,3 +45,10 @@ Prices were NOT changed. The ₹3,02,500 quoted in an audit appears nowhere on e
 - Tamil/Telugu/Kannada dropdown labels still say "Multi-Day …" for the ₹1,65,000 package (12 hours on the card): confirm whether Premium covers 2 days.
 - Area pages' "free/complimentary pre-wedding shoot" has no travel-charges caveat.
 - Blog post "How much does wedding photography cost" (stored in the database, edit in Admin) still says Ultimate is "two days with three photographers".
+
+## Pre-wedding prices updated (owner: ₹25,000–₹65,000)
+`/pre-engagement-photoshoot-in-bangalore.html` (the live page still had the older ₹30,300 / ₹54,500 / ₹90,800 prices; the 2 Dec ₹26,700 / ₹65,000 version was lost in the restore):
+- Basic Outdoor ₹30,300 → ₹25,000; Cinematic ₹54,500 → ₹65,000; Luxury Experience ₹90,800 → "On request" (cards and enquiry dropdown).
+- FAQ and schema: range "₹26,700 to ₹96,900" → "₹25,000 to ₹65,000"; "packages start at ₹25,000 … luxury full-day shoots are quoted on request".
+- Backup `pre-engagement-photoshoot-in-bangalore.html.20261207pp.bak`.
+- Assumption: ₹25,000 = basic outdoor, ₹65,000 = cinematic, luxury on request (matches the 2 Dec decision). Confirm.

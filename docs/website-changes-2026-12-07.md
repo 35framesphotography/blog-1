@@ -27,3 +27,21 @@ Owner chose the domain address (it forwards to the Gmail inbox). This reverses t
 - `blog-post.php` footer (serves all blog posts): same change. Backup `blog-post.php.20261207em.bak`.
 - Not changed: `api/` and `admin/` files (they handle enquiry delivery, not public text).
 - Checked: all 85 sitemap pages now show only info@35framesphotography.com (206 occurrences); no Gmail address left in public pages.
+
+## Wedding package wording aligned to the cards on the main wedding page
+Source of truth: the package cards on `/wedding-photography-bangalore.html` (Essential ₹85,000: 1 photographer, 8 h, 300+ photos, 50-page album, 30 days;
+Premium ₹1,65,000: 2 photographers, 12 h, 600+ photos, 5-min film, 60-page album, 15 days; Ultimate ₹2,75,000: 3 photographers + videographer, 2 days, 1000+ photos, 10-min film, drone, same-day editing).
+Prices were NOT changed. The ₹3,02,500 quoted in an audit appears nowhere on either site.
+- Price range in the FAQ and its schema: "₹85,000 to ₹1,65,000" → "₹85,000 to ₹2,75,000" (main wedding page).
+- Same-day editing/highlights: was "premium packages", now "the Ultimate package" (main wedding page FAQ + schema + Quick Delivery text; Tamil, Telugu, Kannada, HSR Layout, Whitefield, Koramangala pages).
+- Pre-wedding shoot FAQ: "free in our premium packages" → "free in our Premium package (photography only; travel and location charges extra)" (main wedding page + schema).
+- Tamil/Telugu/Kannada: "2-day coverage, 2 photographers, film + album" → "2 photographers, 12 hours of coverage, wedding film + album".
+- Indiranagar: "cinematic videography" → "a wedding film".
+- Backups `<file>.20261207pk.bak` (403 publicly). 8 files changed.
+
+## Still open (needs owner)
+- Real top-package price (₹2,75,000 on the site vs ₹3,02,500 in the audit; 2 Dec decision was "on request").
+- Ultimate card has no album page count or delivery time; Essential "Videography Included" has no length/type.
+- Tamil/Telugu/Kannada dropdown labels still say "Multi-Day …" for the ₹1,65,000 package (12 hours on the card): confirm whether Premium covers 2 days.
+- Area pages' "free/complimentary pre-wedding shoot" has no travel-charges caveat.
+- Blog post "How much does wedding photography cost" (stored in the database, edit in Admin) still says Ultimate is "two days with three photographers".

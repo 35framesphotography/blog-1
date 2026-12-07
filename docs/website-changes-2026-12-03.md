@@ -147,3 +147,21 @@ Owner asked for the original dark design (as on 30 November) and approved the pr
   - Tested afterwards: home, service, area, gallery, blog, CSS, admin and the old redirects all respond as before.
 - The GBP `?utm_source=...` homepage URL was left alone. It already carries a canonical to `/`.
 - Backups: `wedding-photography-bangalore.html.20261207.bak` and `htaccess.20261207.bak`, both returning 403. To roll back `.htaccess`, re-upload `htaccess.20261207.bak` as `.htaccess`.
+
+## 2026-12-07 — Blog list visible to Google; 6 posts added to sitemap
+
+- `blog.html`: the "Loading posts..." placeholder inside `#blogGrid` is replaced by a static
+  list of all 32 published posts (newest first), each with a real `<a href="/blog/<slug>/">`
+  link. The existing script still replaces it with the live list (9 per page, filters,
+  Load More), so visitors see no change. If the live list fails to load, the static list
+  now stays instead of the "not loading" message.
+- `sitemap.xml`: added 6 published posts that were missing (63 → 69 addresses):
+  temple-wedding-photography-bangalore, wedding-day-couple-portraits-guide,
+  wedding-morning-muhurtham-timeline, wedding-album-photo-selection-guide,
+  wedding-reception-stage-photos-guide, engagement-ceremony-photography-guide.
+- Backups on the server (return 403): `blog.html.20261207.bak`, `sitemap.xml.20261207.bak`.
+- Checked live: 32 crawlable post links in the HTML; in a browser 9 cards, 11 filter
+  buttons and Load More, as before.
+- Limit: posts published later in Admin appear for visitors but are not in the static
+  list or sitemap until both are regenerated (`build_blog.py` approach: rebuild from
+  `/api/posts.php?action=list&status=published`).

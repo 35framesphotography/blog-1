@@ -199,3 +199,15 @@ Owner asked for the original dark design (as on 30 November) and approved the pr
 - All applied with one-time, token-protected, self-deleting scripts that checked each old
   value first (25/25 and 5/5 updated, none skipped).
 - `blog.html` static list rebuilt for the new summaries. Backup `blog.html.20261207c.bak` (403).
+
+## 2026-12-07 — Maternity page (blog audit item D)
+
+- `maternity-photoshoot-in-bangalore.html`: title "Maternity Photoshoot in Bangalore | HSR Layout |
+  35 Frames"; new meta/og description (HSR Layout, since 2004, from ₹10,900, 4.6★/63 reviews);
+  og:title without "Best"; services intro rewritten; "Best Maternity Photographers in Bangalore"
+  → "Why Families Choose 35 Frames for Maternity Photos"; "Trusted by Moms-to-Be" box →
+  "Photographing Bangalore Families Since 2004"; FAQ `**bold**` markdown fixed (HTML `<strong>`,
+  stars removed from FAQ schema); new "Maternity Photoshoot Guides" section linking the 6
+  maternity posts. Backup `maternity-photoshoot-in-bangalore.html.20261207.bak` (403).
+- Left for the owner to confirm: "couple & family included in all packages" vs the Indoor
+  Studio package; "50+ gowns provided" vs the outfits blog post; named hotels/resorts.

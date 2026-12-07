@@ -51,3 +51,15 @@ The owner first confirmed gowns were provided, then corrected this: clients brin
   portrait spots). Text: `docs/area-pages-local-text-2026-12-07.md`.
 - Shared-text overlap between the area pages: average 62% → 57% (rest is packages, reviews, FAQs).
 - Backups `bangalore/<page>.20261207d.bak` (403).
+
+## 2026-12-07 — Thin pages expanded (review item 5)
+
+- 5 gallery pages (`gallery/*/index.html`): new "About These … Photographs" block below the
+  photos with 1–2 paragraphs and links to related blog guides (+60 to +92 words each).
+- `bangalore/index.html`: new section "How We Cover Weddings Across Bangalore" (studio in HSR
+  Layout 5th Sector, travel, ceremony types, links to wedding/Tamil/Telugu/Kannada pages);
+  "Trusted wedding photographer for Jayanagar families" → "Wedding photography for …".
+  296 → 445 words.
+- `contact.html`: title "Contact 35 Frames Photography | HSR Layout, Bangalore", new meta/og
+  description (154 chars), new section "What to Include in Your Enquiry". 338 → 461 words.
+- Backups `<page>.20261207e.bak` (403).

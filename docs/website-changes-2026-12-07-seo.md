@@ -38,3 +38,8 @@ The owner first confirmed gowns were provided, then corrected this: clients brin
   `maternity-photoshoot-in-bangalore.html.20261207c.bak` (403).
 - Still to decide: `pre-engagement-photoshoot-in-bangalore.html` says "Access to premium
   pre-wedding outfits including gowns…".
+- `pre-engagement-photoshoot-in-bangalore.html` (owner: no dresses provided): card "Designer
+  Outfits & Styling" → "Outfit Planning & Styling" ("You bring your own outfits…"); top package
+  "Outfits + Styling Assistance" → "Outfit & Styling Guidance"; FAQ "What should we wear?" adds
+  "Please bring your own outfits"; cost FAQ "outfits" → "outfit changes" (visible and schema).
+  Backup `pre-engagement-photoshoot-in-bangalore.html.20261207.bak` (403).

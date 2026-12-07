@@ -176,3 +176,16 @@ Owner asked for the original dark design (as on 30 November) and approved the pr
   since the preview, updated only this post's content, and deleted itself (now 404).
 - Before/after text saved in `docs/blog-post-backups/`.
 - If package prices change on the wedding page, update this post too.
+
+## 2026-12-07 — Wedding-cost post SEO; ISO dates in blog schema
+
+- Post `how-much-does-wedding-photography-cost` (database): new SEO title "How Much Does Wedding
+  Photography Cost in Bangalore?", H1 with "in Bangalore", new meta description (158 chars),
+  new excerpt (old one was an FAQ answer), first FAQ question corrected to "How much does
+  wedding photography cost in Bangalore?" with prices from the post and the wedding page.
+  Applied with a one-time self-deleting script (checked text unchanged first). Before/after
+  in `docs/blog-post-backups/`.
+- `blog-post.php`: Article schema `datePublished`/`dateModified` now ISO 8601 with `+00:00`
+  (DB stores UTC) for all posts. Backup `blog-post.php.20261207.bak` (403).
+- `blog.html`: static list rebuilt so this post's card shows the new excerpt.
+  Backup `blog.html.20261207b.bak` (403).

@@ -134,3 +134,16 @@ Owner asked for the original dark design (as on 30 November) and approved the pr
   - New description: "Meet 35 Frames, a studio in HSR Layout, Bengaluru, photographing Tamil, Telugu and Kannada weddings and family ceremonies since 2004. 1,500+ weddings covered."
   - Visible page content is unchanged.
 - Backup: `about.html.20261207b.bak` (403). Checked the upload byte-for-byte, cleared the cache and confirmed the change live.
+
+## 7 Dec 2026: wedding page SEO text and double-slash redirect (this chat, user approved)
+
+- `wedding-photography-bangalore.html`: changed the title, meta description, og:title, og:description and the hero intro paragraph.
+  - Title: "Wedding Photography Bangalore | Candid & Traditional | 35 Frames".
+  - Description: "Candid and traditional wedding photography in Bangalore since 2004. Tamil, Telugu & Kannada weddings, 1,500+ covered. Rated 4.6★ on Google."
+  - Intro now names the HSR Layout studio, the three communities and the venue types.
+  - Headline, photos and prices are unchanged.
+- `.htaccess`: added a 301 rule after the HTTPS block that collapses `//` in the requested path. The query string is kept.
+  - Example: `/blog/why-hire-a-professional-photographer//` now 301s to the single-slash URL.
+  - Tested afterwards: home, service, area, gallery, blog, CSS, admin and the old redirects all respond as before.
+- The GBP `?utm_source=...` homepage URL was left alone. It already carries a canonical to `/`.
+- Backups: `wedding-photography-bangalore.html.20261207.bak` and `htaccess.20261207.bak`, both returning 403. To roll back `.htaccess`, re-upload `htaccess.20261207.bak` as `.htaccess`.

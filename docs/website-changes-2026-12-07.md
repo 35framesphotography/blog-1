@@ -52,3 +52,10 @@ Prices were NOT changed. The ₹3,02,500 quoted in an audit appears nowhere on e
 - FAQ and schema: range "₹26,700 to ₹96,900" → "₹25,000 to ₹65,000"; "packages start at ₹25,000 … luxury full-day shoots are quoted on request".
 - Backup `pre-engagement-photoshoot-in-bangalore.html.20261207pp.bak`.
 - Assumption: ₹25,000 = basic outdoor, ₹65,000 = cinematic, luxury on request (matches the 2 Dec decision). Confirm.
+
+## Top wedding package set to "price on request" (decision delegated to Claude)
+Reason: ₹2,75,000 (site) and ₹3,02,500 (audit) disagree, and the owner's 2 Dec decision was "Luxury on request"; this removes an unconfirmed price rather than guessing.
+- Ultimate / Luxury card price and enquiry-dropdown label → "On request" / "Price on request" on 11 pages: main wedding page, Tamil, Telugu, Kannada, and the 7 area pages.
+- Main wedding page FAQ + schema: range back to "₹85,000 to ₹1,65,000", plus "the Ultimate package is quoted on request".
+- Backups `<file>.20261207tp.bak`. To restore a price later, edit those cards.
+- Not changed: blog post "How much does wedding photography cost" (database; still quotes ₹2,75,000, edit in Admin).

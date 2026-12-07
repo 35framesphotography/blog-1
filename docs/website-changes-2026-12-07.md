@@ -59,3 +59,9 @@ Reason: ₹2,75,000 (site) and ₹3,02,500 (audit) disagree, and the owner's 2 D
 - Main wedding page FAQ + schema: range back to "₹85,000 to ₹1,65,000", plus "the Ultimate package is quoted on request".
 - Backups `<file>.20261207tp.bak`. To restore a price later, edit those cards.
 - Not changed: blog post "How much does wedding photography cost" (database; still quotes ₹2,75,000, edit in Admin).
+
+## Top wedding package: ₹2,75,000 restored (owner decision)
+- Old-site check: server backup `wedding-photography-bangalore.html.20261205b.bak` showed Ultimate at ₹3,02,500 and a range of ₹60,600–₹3,63,100; the live page before today showed ₹2,75,000.
+- Owner chose ₹2,75,000. The 11 pages were restored to their state before the "price on request" change (backups `*.20261207tp.bak`), so the ₹2,75,000 cards,
+  dropdown labels and the FAQ range "₹85,000 to ₹2,75,000" are live again. The earlier wording alignment (same-day editing, pre-wedding caveat, 12-hour Premium) is kept.
+- The "price on request" entry above is therefore superseded.

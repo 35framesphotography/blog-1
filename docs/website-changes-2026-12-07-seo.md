@@ -13,3 +13,13 @@ Based on the Search Console 28-day export (`docs/search-console-2026-12-07/`). O
 - The intros now use only facts already stated on the site: HSR Layout studio, since 2004, 4.6★ from 63 reviews, Tamil/Telugu/Kannada, and the rituals each page already lists.
 - They replace the unverifiable lines "Bangalore's most trusted…" and "Bangalore's expert in candid photography".
 - Backups: `<page>.20261207.bak` next to each page, all returning 403. I checked each upload byte-for-byte, cleared the cache and confirmed all 5 pages live.
+
+## 7 Dec 2026: removed unverifiable claims, fixed the gallery stat and the years wording (user approved)
+
+- **Claims replaced with facts on 11 pages.** Removed "Bangalore's Best… Specialists", "Leading", "most trusted", "premier", "most sought-after", "top-rated" and "…'s Favourite" from:
+  - the haldi, baby shower, birthday and candid pages;
+  - all 7 Bangalore area pages.
+  The replacements use only facts stated elsewhere on the site: since 2004, HSR Layout studio, 4.6★ from 63 Google reviews. The About page vision statement ("To be Bengaluru's most trusted…") was kept, as it is a goal, not a claim.
+- **gallery.html:** the stat "500+ Projects" now reads "1,500+ Weddings Covered".
+- **Years wording:** "over 22 years" became "more than 20 years" on index, about, haldi (including its FAQ schema) and wedding. This matches the "20+ Years" badges.
+- **Backups:** `<page>.20261207c.bak` for all 15 pages, each returning 403. I checked every upload byte-for-byte, cleared the cache and confirmed live that no old claims remain.

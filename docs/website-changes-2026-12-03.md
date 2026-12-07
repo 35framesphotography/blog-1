@@ -189,3 +189,13 @@ Owner asked for the original dark design (as on 30 November) and approved the pr
   (DB stores UTC) for all posts. Backup `blog-post.php.20261207.bak` (403).
 - `blog.html`: static list rebuilt so this post's card shows the new excerpt.
   Backup `blog.html.20261207b.bak` (403).
+
+## 2026-12-07 — Blog-wide fixes from the blog audit
+
+- 25 posts (database `seo_title`/`seo_description`/`excerpt`): see
+  `docs/blog-post-backups/2026-12-07-bulk/seo-fields-{before,after}.json`.
+- 5 posts expanded (outdoor timing, housewarming, Telugu rituals, family outfits, wedding shot
+  list): new sections plus one FAQ each; before/after text in the same folder.
+- All applied with one-time, token-protected, self-deleting scripts that checked each old
+  value first (25/25 and 5/5 updated, none skipped).
+- `blog.html` static list rebuilt for the new summaries. Backup `blog.html.20261207c.bak` (403).

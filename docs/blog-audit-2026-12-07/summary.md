@@ -23,7 +23,7 @@ Read-only. Search Console figures are from the export for 7 Nov – 4 Dec 2026
 3. **Thin posts under 700 words: 5.** Outdoor timing (629), Telugu rituals (649),
    housewarming (596), what to wear for family shoot (592), wedding shot list (616).
    Four of these already get impressions, so expanding them is the best-value fix.
-4. **No FAQ section: 14 posts** (mostly the November–December posts).
+4. ~~No FAQ section: 14 posts~~ — wrong: those posts have FAQs headed "Frequently asked questions" (lower case), which the first check missed. All 32 posts have an FAQ.
 5. **Focus keyword missing from title/H1: 3 posts** (muhurtham timeline, couple portraits,
    reception stage); keyword not in the first part of the text: 7.
 6. **Titles over 60 characters: 4** (61 each, minor). One description has a lowercase word
@@ -35,3 +35,11 @@ Read-only. Search Console figures are from the export for 7 Nov – 4 Dec 2026
 ## Fine
 - Every post has a canonical address that matches its URL, H2 headings, image alt text,
   at least one service-page link and 3+ related-post links. No duplicate focus keywords.
+
+## Fixed on 7 Dec 2026 (live)
+- 25 posts: new Google titles/descriptions (Bangalore added where natural, 4 long titles
+  shortened, keyword put in 3 titles, lowercase-after-"?" fixed) and 4 broken card summaries.
+- 5 short posts expanded to 741–892 words, each with one new FAQ; duplicate service-link
+  paragraphs merged into one.
+- Maternity posts already all link to `maternity-photoshoot-in-bangalore.html`; the maternity
+  service page itself (item D) is not changed yet.

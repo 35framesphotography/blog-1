@@ -118,3 +118,11 @@ Owner asked for the original dark design (as on 30 November) and approved the pr
   - The session id is renewed at each successful login.
   - CORS is limited to 35framesphotography.com and www (it was `*`).
 - Backup: `api/auth.php.20261206z.bak` (403 publicly). Checked live: cookie flags present; a wrong login is refused; other websites get no CORS access; /admin/ loads.
+
+## 7 Dec 2026: studio Gmail restored and missing photo fixed (this chat)
+
+- **Email.** The 6 Dec script `fix-consistency-dec6.php.`, left on the server by another chat, had replaced the studio Gmail with info@35framesphotography.com in 39 HTML files (92 occurrences). I switched all 101 info@ occurrences in those 39 live files back to the studio Gmail. That covers visible text, mailto links and JSON-LD `email`. `api/` was not touched (mail sender unchanged).
+- **Photo.** `assets/images/wedding/wedding-24.JPG` doesn't exist on the server, so I replaced it with `wedding-29.JPG` on `bangalore/wedding-photographer-electronic-city.html` and `bangalore/wedding-photographer-sarjapur-road.html`. There are now no broken images on either page.
+- **Honeypot.** No change needed: `assets/js/main.js` already adds `input[name=website].hp-field` to every form and `blog-data.js` sends it. I checked this live on 5 forms.
+- **Backups:** `<file>.20261207.bak` next to each of the 39 files, all returning 403. I confirmed live files were unchanged before upload, checked every upload byte-for-byte, and cleared the cache.
+- **Still open:** `fix-consistency-dec6.php.` is still on the server (key-protected). Re-running it would switch the email back to info@ again.

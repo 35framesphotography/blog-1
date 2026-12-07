@@ -65,3 +65,10 @@ Reason: ₹2,75,000 (site) and ₹3,02,500 (audit) disagree, and the owner's 2 D
 - Owner chose ₹2,75,000. The 11 pages were restored to their state before the "price on request" change (backups `*.20261207tp.bak`), so the ₹2,75,000 cards,
   dropdown labels and the FAQ range "₹85,000 to ₹2,75,000" are live again. The earlier wording alignment (same-day editing, pre-wedding caveat, 12-hour Premium) is kept.
 - The "price on request" entry above is therefore superseded.
+
+## Top wedding package: old-site price ₹3,02,500 restored (final owner decision)
+- Owner chose the old-site price. On the 11 wedding/area pages, "₹2,75,000" → "₹3,02,500" in cards, enquiry dropdowns and the main-page FAQ, which now reads "₹85,000 to ₹3,02,500".
+- The old 5 Dec backup had an odd range "₹60,600 to ₹3,63,100" (below the ₹85,000 start); I used ₹85,000–₹3,02,500 instead so the FAQ matches the cards.
+- The package details on the card are identical to the 5 Dec backup. Today's wording alignment (same-day editing, pre-wedding caveat, 12-hour Premium) stays.
+- Backups `<file>.20261207ot.bak`. The earlier ₹2,75,000 entries above are superseded.
+- Not changed: the blog post (database) still quotes ₹2,75,000; pre-wedding page keeps ₹25,000 / ₹65,000 / on request.

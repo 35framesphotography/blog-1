@@ -126,3 +126,11 @@ Owner asked for the original dark design (as on 30 November) and approved the pr
 - **Honeypot.** No change needed: `assets/js/main.js` already adds `input[name=website].hp-field` to every form and `blog-data.js` sends it. I checked this live on 5 forms.
 - **Backups:** `<file>.20261207.bak` next to each of the 39 files, all returning 403. I confirmed live files were unchanged before upload, checked every upload byte-for-byte, and cleared the cache.
 - **Script removed (user approved):** `fix-consistency-dec6.php.` was deleted from the server. It was unchanged from the copy I reviewed, and it now returns 404. Its `_fix_dec6_done.txt` log and `_backup_dec6/` folder were left in place.
+
+## 7 Dec 2026: About page title and description (this chat, user approved)
+
+- `about.html`: replaced the title, meta description, og:title/og:description and AboutPage JSON-LD name/description.
+  - New title: "About 35 Frames | South Indian Wedding Photographers Since 2004".
+  - New description: "Meet 35 Frames, a studio in HSR Layout, Bengaluru, photographing Tamil, Telugu and Kannada weddings and family ceremonies since 2004. 1,500+ weddings covered."
+  - Visible page content is unchanged.
+- Backup: `about.html.20261207b.bak` (403). Checked the upload byte-for-byte, cleared the cache and confirmed the change live.

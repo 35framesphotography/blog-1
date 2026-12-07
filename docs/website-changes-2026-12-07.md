@@ -72,3 +72,8 @@ Reason: ₹2,75,000 (site) and ₹3,02,500 (audit) disagree, and the owner's 2 D
 - The package details on the card are identical to the 5 Dec backup. Today's wording alignment (same-day editing, pre-wedding caveat, 12-hour Premium) stays.
 - Backups `<file>.20261207ot.bak`. The earlier ₹2,75,000 entries above are superseded.
 - Not changed: the blog post (database) still quotes ₹2,75,000; pre-wedding page keeps ₹25,000 / ₹65,000 / on request.
+
+## FINAL: top wedding package stays ₹2,75,000 (owner decision)
+- Owner confirmed ₹2,75,000. The 11 pages were switched back from ₹3,02,500 (cards, dropdowns, FAQ range "₹85,000 to ₹2,75,000"). Backups `<file>.20261207fp.bak`.
+- This supersedes the "price on request" and "₹3,02,500" entries above. Today's wording alignment is unchanged.
+- The blog post (database) already quotes ₹2,75,000, so it now matches.

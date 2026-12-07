@@ -17,12 +17,18 @@ No Google Ads (`AW-`) tag is needed to start: import the GA4 event instead.
 
 Limitation: the form event fires on submit, before the server confirms the enquiry was sent.
 
-## Pending (7 Dec 2026): add the Google Ads tag
+## Done (7 Dec 2026): Google Ads tag added
 
-Owner supplied Google Ads tag ID **AW-16847090225** (account 505-235-8125) and approved adding it.
-Not applied yet: the Hostinger connector was signed out.
+Google Ads tag **AW-16847090225** (account 505-235-8125) is live on every page.
+`gtag("config","AW-16847090225");` now follows `gtag("config","G-Q0H5S1P984");`.
 
-Change: on every page, after `gtag("config","G-Q0H5S1P984");` add `gtag("config","AW-16847090225");`.
-All 69 sitemap pages contain that GA4 line exactly once (checked 7 Dec). Also check non-sitemap
-templates on the server (e.g. `blog-post.php`, `blog-post.html`, `services/`) for the same line.
-Usual routine: back up each file (`.bak`, must return 403), upload, verify, clear cache.
+- 40 server files changed: 39 static pages plus the `blog-post.php` template, which serves all 32 blog posts.
+  `blog-post.html` was changed too. Copies in the `_backup_*` folders were left alone.
+- Backups: `<file>.20261207f.bak` next to each file; all return 403.
+- Each upload was re-downloaded and compared byte for byte. The cache was cleared.
+- Live check: all 69 sitemap URLs contain `AW-16847090225`.
+
+Rollback: restore the `.20261207f.bak` copy of a file over it, or delete the AW line.
+
+Still to do in Google Ads: create or import conversions. The easiest way is to import the GA4
+`generate_lead` key event; it needs no conversion labels on the site.

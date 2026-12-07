@@ -211,3 +211,15 @@ Owner asked for the original dark design (as on 30 November) and approved the pr
   maternity posts. Backup `maternity-photoshoot-in-bangalore.html.20261207.bak` (403).
 - Left for the owner to confirm: "couple & family included in all packages" vs the Indoor
   Studio package; "50+ gowns provided" vs the outfits blog post; named hotels/resorts.
+
+## 2026-12-07 — Maternity details confirmed by the owner
+
+- Owner confirmed: partner/family photos are included in all packages; studio gowns are
+  provided; the named resorts/hotels are real shoot venues (kept).
+- Maternity page: "✓ Partner & Family Shots" added to the ₹10,900 Indoor Studio package.
+  Backup `maternity-photoshoot-in-bangalore.html.20261207b.bak` (403).
+- Post `maternity-photoshoot-outfits-clothing-change-plan`: wording that told clients not to
+  assume clothing is provided now says the studio provides designer maternity gowns, props and
+  accessories (makeup depends on the package); FAQ, meta description and excerpt updated.
+  Before/after in `docs/blog-post-backups/2026-12-07-bulk/`.
+- `blog.html` static list rebuilt. Backup `blog.html.20261207d.bak` (403).

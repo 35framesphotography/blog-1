@@ -71,3 +71,9 @@ Drafted in `docs/blog-faq-drafts-2026-12-09.md` (4 Q&As each, copy-paste HTML). 
 - 35frames.in: `assets/images/family/family-photography-bangalore-{20,12,07}-lg.jpg` were 2560 px wide, 0.8-1.1 MB each. Resized in place to max 2000 px long side, JPEG q82 progressive (about 245-305 KB each). Originals kept as `<file>.20261209img.bak`.
 - 35framesphotography.com root `.htaccess`: HTML `Cache-Control` changed from `no-cache, no-store, must-revalidate` (plus `Pragma: no-cache`, `Expires: 0`) to `no-cache, must-revalidate`. Browsers now revalidate with ETag/Last-Modified (cheap 304s) and back/forward navigation can reuse the page, but content stays fresh. Only the `.html` FilesMatch block changed; backup `htaccess.20261209cache.bak`. Verified: contact.html and homepage return the new header; blog post URLs still 200.
 - Rollback: copy the `.bak` files back over the originals.
+
+## FAQ sections added directly to the three remaining posts
+
+- The admin saves of the FAQ drafts did not change the post bodies (only `updated_at` moved), so with the owner's go-ahead the FAQ HTML from `blog-faq-drafts-2026-12-09.md` was appended to the `content` column of `namakaranam-naming-ceremony-photography-guide`, `seemantham-valaikaappu-photography-guide` and `upanayanam-thread-ceremony-photography-guide` using a one-off, token-protected script in `api/`. The script skipped any post that already had a "Frequently Asked Questions" heading. It and its data file were deleted straight after (the URL now returns 404). Original bodies were saved locally before the change.
+- Bug found and fixed in the `blog-post.php` FAQPage wrapper: when the FAQ was the last section of a post, the sidebar heading "Book a Session" was read as a question. The reader now stops at `</article>`. Rollback for the wrapper: `blog-post-core.php` is the untouched original.
+- Verified: all 38 posts now emit FAQPage JSON-LD, none with stray sidebar entries.

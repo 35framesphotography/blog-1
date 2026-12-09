@@ -114,3 +114,13 @@ Findings on the rest of the homepage:
 - The live homepage uses only about 16 of the 66 slots in `includes/site_images.php` (hero main and slides 2-3, the six service series tiles, booking photo, intro photo 1, story 1, kids-3 and family-1 packages, film strip frame 8). The other slots (for example hero accent, cinema strip, portfolio prints, story 3, closer) hold uploaded images in the database but do not appear anywhere in the homepage markup, so changing them in Site Images has no visible effect on this page. That points to the slot list being ahead of, or different from, the homepage design.
 - Seven images in the homepage markup (family-07, naming-24, family-12, naming-19, kids-cs01, the hero-01 social image and the intro grid) match no slot; they are fixed in the page itself.
 - Making those admin-editable would need new slots and design decisions, so it was not done.
+
+## Housewarming page: search terms and FAQ schema (35framesphotography.com)
+
+Search Console (28 days to 7 Dec 2026) showed about 33 impressions and 1 click, all for house warming / Griha Pravesh queries, so `housewarming-photography-bangalore.html` was updated:
+- `<title>` is now "House Warming & Griha Pravesh Photography in Bangalore | 35 Frames" (was "Housewarming Photography in Bangalore | 35 Frames"). The page never used the two-word spelling most queries use.
+- Meta description now says "House warming and Griha Pravesh photography" (was "Housewarming and Gruhapravesham"), and `og:title` was updated to match. Phone number unchanged.
+- Added FAQPage JSON-LD built word for word from the 5 visible FAQ items (no text invented). The page's visible content, headings and design are unchanged.
+- Backup: `housewarming-photography-bangalore.html.20261209k.bak` (fix: copy it back over the page). Checked live: page 200, both schema blocks parse, FAQPage has 5 questions.
+
+Other static pages with visible FAQs still have no FAQPage schema; not changed.

@@ -164,3 +164,12 @@ Backups: `about.html.20261209p.bak`, `journal-post-core.html.20261209p.bak`.
 - `about.html`: title shortened to "About 35 Frames Photography | Kids & Family, HSR Layout" (was 72 characters).
 - `journal-post-core.html`: if "<post title> | 35 Frames" is over 70 characters, the `<title>` uses the post title alone; a meta description over 160 characters is cut at a word boundary with an ellipsis. The article text, H1 and Article schema still use the full title and excerpt. This fixed the two long journal titles and the one long description with no change to post content.
 - Not changed: the empty `alt=""` on the homepage's lightbox image. It is a script-filled placeholder, not a content image.
+
+## Search Console follow-up: couple photoshoot and candid wedding pages
+
+Based on Search Console queries: "couple photoshoot in Bangalore" (310 impressions, 6 clicks, avg position 17) and "candid wedding photography Bangalore" (272 impressions, 0 clicks, avg position 41). Backups: `<file>.20261209q.bak` on the server. No new claims were added; all facts come from the pages themselves.
+
+- **`pre-wedding-photoshoot-in-bangalore.html`:** new FAQ "How much does a couple photoshoot cost in Bangalore?" (₹20,000 to ₹65,000, taken from the existing pricing FAQ), added to both the visible FAQ and the FAQPage JSON-LD (7 to 8 questions). The services intro now links to the couple photography guide blog post.
+- **`candid-photography-bangalore.html`:** title, meta description, og:title, H1 and the LocalBusiness/Service schema names now say "Candid Wedding Photography" (title 51 characters, description 159). Hero checked on desktop and mobile.
+- **`wedding-photography-bangalore.html`:** the in-text link to the candid page now reads "Candid wedding photography". Nav and footer links are unchanged.
+- Not done: a dedicated wedding videography page (needs owner-supplied details such as sample film links).

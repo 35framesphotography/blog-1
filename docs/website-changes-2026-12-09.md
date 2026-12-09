@@ -145,3 +145,14 @@ Backups: `<file>.20261209n.bak` on the server. Visible text and the FAQPage JSON
 - **Telugu:** sneak-peek timing aligned to 48–72 hours (it said 48 hours; Tamil and Kannada say 48–72). FAQ no longer says "Premium packages include same-day highlight edits"; the package list shows same-day editing only in the Luxury package, so it now says "Our Luxury package includes same-day editing". Kashi Yatra / Oonjal are now marked "(where followed)" since they apply only to some Telugu families.
 - **Kannada:** FAQ on community customs now notes that the Kashi Yatre is followed mainly in Brahmin families and not in every community.
 - Tamil page needed no accuracy changes. A fuller rewrite of the shared template sections needs real details from the owner and is pending.
+
+## Regional wedding pages: rewrite of shared sections (Tamil, Telugu, Kannada)
+
+Backups: `<file>.20261209o.bak` on the server. Only text that was identical or generic across the three pages was rewritten, using each community's own rituals. Prices, package contents, delivery times and the FAQ questions are unchanged. Visible text and the FAQPage JSON-LD were updated together.
+
+- **Pre-wedding blurb:** now tied to each community's first ceremony (Nichayathartham, Pellikuthuru, Nischaya Tamboola).
+- **"Customise Package" step:** now describes how that community's weddings typically run.
+- **Tamil and Kannada coverage paragraph:** rewritten around the rituals where timing matters (Kashi Yatra, Oonjal, thali; Dhare Herdu, Mangalya Dharane).
+- **Tamil and Kannada delivery wording (step 4 and FAQ):** reworded so the two pages no longer share sentences.
+- Result: shared whole sentences between pages dropped from 10 (Tamil/Kannada) to 6; Tamil/Telugu and Telugu/Kannada share 2 each.
+- Not done: new FAQs, community-specific facts about venues or past weddings, and portfolio labels (they may be tied to gallery categories). These need owner-supplied details.

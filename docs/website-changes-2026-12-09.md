@@ -1,0 +1,73 @@
+# Website changes — 9 December 2026
+
+## Opening hours updated to 8:30 AM – 10 PM (owner decision)
+- 35framesphotography.com (static HTML): 28 files updated (visible text and schema `opens`/`closes`). Backups `<file>.20261209a.bak` (403 publicly). Days unchanged (Daily).
+- New `llms.txt` published on 35framesphotography.com.
+- 35frames.in: 16 files uploaded plus `llms.txt`. Days unchanged (Mon–Sat).
+
+## PROBLEM: 35frames.in is a PHP site
+`.html` files there run as PHP (header/footer from `includes/`, hours from `SITE_HOURS` in `includes/config.php`, content from the database, journal posts rendered by `journal-post.html`). The 16 page files were replaced with their *rendered HTML*, so:
+- the PHP source of those 16 pages is overwritten; the `.20261209a.bak` copies are also rendered HTML, not source;
+- `/contact.html` used to handle its own form POST; as static HTML the contact form no longer saves enquiries;
+- admin/database-driven content on those pages (gallery, journal list, service images) is frozen;
+- the four `/journal/*.html` posts still show the old hours (they are rendered from the database/footer).
+
+Affected: index, about, contact, gallery, journal, services/{kids,baby,cake-smash,birthday,baby-shower,naming-ceremony,family}-photography, journal/{4 posts}.
+Fix: restore those files from a Hostinger backup taken before 2026-12-09, then change hours in `includes/config.php` (`SITE_HOURS`) and any hours in the schema helper in `includes/functions.php`.
+
+## Festival hours (owner decision)
+Festival days only: 10 AM – 7 PM; all other days 8:30 AM – 10 PM. No dates given yet.
+- Added as a plain-text line to https://35framesphotography.com/llms.txt (backup `llms.txt.20261209b.bak`).
+- Not added to schema: `specialOpeningHoursSpecification` needs exact dates (validFrom/validThrough).
+- Added to 35framesphotography.com/contact.html: contact card ("Festival days: 10 AM – 7 PM") and the FAQ answer (backup `contact.html.20261209b.bak`). 35frames.in not changed: waiting on the backup restore above.
+
+## Stopgap contact-form handler on 35frames.in (owner approved)
+`/contact.html` (currently my static copy, not the original PHP) now starts with a small PHP block: on POST it validates (name, 10–15 digit phone, occasion, optional email, honeypot `company`, 10-minute duplicate check per phone), then calls the site's own `save_enquiry()` (saves to admin list + emails ENQUIRY_EMAILS), and redirects to `/contact.html?sent=1` with a thank-you note. Invalid input re-shows the form with a message.
+- Backup of the previous file: `contact.html.20261209c.bak`.
+- Tested: GET 200, invalid POST shows message, honeypot 303, one real test enquiry ("TEST - please ignore", phone 9000000000) sent — delete it in /admin/.
+- Going away once the original PHP `contact.html` is restored from backup.
+
+## 35frames.in: PHP wrappers rebuilt (owner approved; no backup restore available)
+No copy of the original PHP exists in the repo, so each of the 12 frozen pages (index, about, contact, gallery, journal, services/{kids,baby,cake-smash,birthday,baby-shower,naming-ceremony,family}-photography) was rebuilt as a PHP wrapper that sets `$page_title`, `$page_description`, `$page_path`, `$page_image`, `$page_has_hero`, `$page_body_class`, `$page_head_extra`, `$page_schema`, then calls the real `includes/header.php` and `includes/footer.php` around the existing page body. Service pages take their share image from the database again (`site_image()`), as the original did.
+- Every wrapper was tested on a temporary root-level file first; its rendered output was byte-identical to the live page before deploy, and the live pages were byte-identical again after (all 12). Test files deleted.
+- Backups of the frozen versions: `<page>.20261209d.bak` (403 publicly). Earlier rendered-HTML backups: `.20261209a.bak`.
+- Shared header/footer/menu now come from `includes/` again. The page BODY is still frozen (gallery photos, journal list, FAQ text, service text): edits made in the admin will not show there until the original page files are restored.
+- Each wrapper starts with an output filter that keeps the new hours (Mon–Sat, 8:30 AM – 10 PM) while `SITE_HOURS` (includes/config.php) and the schema in includes/header.php hold the old values. Harmless once those are updated.
+- `/contact.html` has the stopgap form handler built into the wrapper (same behaviour as before, now inside the site header/footer).
+- Still pending: the four `/journal/*.html` posts show 10 AM – 7 PM until `SITE_HOURS` (includes/config.php) and `"opens"/"closes"` (includes/header.php) are edited.
+
+## Festival-days line on 35frames.in contact page
+Added "Festival days: 10 AM – 7 PM" under the hours on https://35frames.in/contact.html (same wording as the .com contact page). Only that one line changed (verified by diff); form handler still works. Backup `contact.html.20261209e.bak`. Not added to the shared footer (that comes from `SITE_HOURS` in includes/config.php) or to schema (needs exact dates).
+
+## 35frames.in journal posts: hours fixed without editing includes/
+The four `/journal/*.html` posts are rendered by `journal-post.html`. The original was copied on the server to `journal-post-core.html` (byte-exact, 2,647 bytes; also the backup), and `journal-post.html` is now a small wrapper that applies the same hours filter (Mon–Sat 8:30 AM – 10 PM, schema 08:30–22:00) and then includes the core file unchanged.
+- Tested on a temporary file first: output differed from before only in the three hours lines; unknown posts still return 404. Temp file deleted.
+- Owner's edits to includes/config.php and includes/header.php were not on the server when checked (header.php still `10:00`/`19:00`, config.php unchanged size). If they are applied later, the filter becomes a harmless no-op.
+- Rollback: copy `journal-post-core.html` over `journal-post.html`.
+
+## Blog: FAQPage schema added to posts (35framesphotography.com)
+Blog posts are served by `blog-post.php` from the database (`/blog/<slug>/`). Every post already had a visible FAQ (h2 "Frequently Asked Questions" or "FAQs", h3 question + answer), but only Article schema, no FAQPage.
+- `blog-post.php` was copied on the server to `blog-post-core.php` (byte-exact, 22,503 bytes; also the backup). `blog-post.php` is now a small wrapper that runs the original unchanged and adds one `<script type="application/ld+json">` FAQPage block before `</head>`, built only from the post's visible Q&A text (nothing invented; skipped if no FAQ section, already has FAQPage, or the response is not 200).
+- Tested locally on 17 saved posts (74 Q&As matched the page text exactly, page otherwise unchanged, idempotent), then on a temporary live file, then deployed. Temp file deleted.
+- Live check: 35 of 38 published posts now have FAQPage schema matching their visible FAQ. New posts get it automatically if they use the same FAQ heading.
+- Not covered (no FAQ on the page): `namakaranam-naming-ceremony-photography-guide`, `seemantham-valaikaappu-photography-guide`, `upanayanam-thread-ceremony-photography-guide`. They need a FAQ written in the admin first.
+- Observation, not changed: the Article schema's `dateModified` changes on page load (already the case before this change).
+- Rollback: copy `blog-post-core.php` over `blog-post.php`.
+
+## Draft FAQs for the 3 posts without one
+Drafted in `docs/blog-faq-drafts-2026-12-09.md` (4 Q&As each, copy-paste HTML). Nothing was published; answers use only facts already in each post. Owner to review and paste into the admin; the FAQPage schema then appears automatically.
+
+## Homepage image weight (35framesphotography.com)
+
+- Finding: Hostinger's CDN was re-encoding images and serving files several times larger than the stored originals (e.g. a 301 KB file served as 1.2 MB). The 21 homepage photos totalled 24.4 MB.
+- Fix 1: added `assets/.htaccess` setting `Cache-Control: public, max-age=31536000, immutable, no-transform` on jpg/png/webp/gif, then cleared the server and CDN caches. Homepage images fell to 13.4 MB.
+- Fix 2: one stored upload, `assets/uploads/img_6acf9f82565c98.18173332.jpg`, was 10.3 MB (3901x5851). Recompressed in place to 1600x2400, JPEG q82 progressive (454 KB). Original kept at `assets/uploads/img_6acf9f82565c98.18173332.jpg.20261209img.bak`. HTML unchanged (it already declares 1600x2400).
+- Test file `assets/images/family/family-10.JPG` was restored byte-exact (backup `.20261209img.bak` remains).
+- Not touched: `assets/uploads/img_6acf9fbc1a3bd6.14329700.jpg` (7.7 MB, not on the homepage; candidate for the same treatment if used elsewhere).
+- Rollback: copy the `.bak` files back over the originals; delete `assets/.htaccess` to restore CDN transforms.
+
+## Follow-ups: 35frames.in family images and .com HTML caching
+
+- 35frames.in: `assets/images/family/family-photography-bangalore-{20,12,07}-lg.jpg` were 2560 px wide, 0.8-1.1 MB each. Resized in place to max 2000 px long side, JPEG q82 progressive (about 245-305 KB each). Originals kept as `<file>.20261209img.bak`.
+- 35framesphotography.com root `.htaccess`: HTML `Cache-Control` changed from `no-cache, no-store, must-revalidate` (plus `Pragma: no-cache`, `Expires: 0`) to `no-cache, must-revalidate`. Browsers now revalidate with ETag/Last-Modified (cheap 304s) and back/forward navigation can reuse the page, but content stays fresh. Only the `.html` FilesMatch block changed; backup `htaccess.20261209cache.bak`. Verified: contact.html and homepage return the new header; blog post URLs still 200.
+- Rollback: copy the `.bak` files back over the originals.

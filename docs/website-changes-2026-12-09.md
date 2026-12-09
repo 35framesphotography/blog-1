@@ -35,3 +35,6 @@ No copy of the original PHP exists in the repo, so each of the 12 frozen pages (
 - Each wrapper starts with an output filter that keeps the new hours (Mon–Sat, 8:30 AM – 10 PM) while `SITE_HOURS` (includes/config.php) and the schema in includes/header.php hold the old values. Harmless once those are updated.
 - `/contact.html` has the stopgap form handler built into the wrapper (same behaviour as before, now inside the site header/footer).
 - Still pending: the four `/journal/*.html` posts show 10 AM – 7 PM until `SITE_HOURS` (includes/config.php) and `"opens"/"closes"` (includes/header.php) are edited.
+
+## Festival-days line on 35frames.in contact page
+Added "Festival days: 10 AM – 7 PM" under the hours on https://35frames.in/contact.html (same wording as the .com contact page). Only that one line changed (verified by diff); form handler still works. Backup `contact.html.20261209e.bak`. Not added to the shared footer (that comes from `SITE_HOURS` in includes/config.php) or to schema (needs exact dates).

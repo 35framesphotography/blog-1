@@ -124,3 +124,7 @@ Search Console (28 days to 7 Dec 2026) showed about 33 impressions and 1 click, 
 - Backup: `housewarming-photography-bangalore.html.20261209k.bak` (fix: copy it back over the page). Checked live: page 200, both schema blocks parse, FAQPage has 5 questions.
 
 Other static pages with visible FAQs still have no FAQPage schema; not changed.
+
+## Housewarming page: keywords added to the text
+
+One sentence was added to the second paragraph of "Bangalore's Trusted Housewarming Photographers" on `housewarming-photography-bangalore.html`: "If you are looking for a photographer for housewarming or a Griha Pravesh photoshoot, we plan the day around your muhurtham and the order of your puja." It covers the search terms "photographer for housewarming", "housewarming photoshoot" and "griha pravesh photoshoot" (from Search Console) and repeats only what the FAQ already says about muhurtham timings. Nothing else on the page changed; the title, meta and FAQPage schema from the earlier update are intact. Backup: `housewarming-photography-bangalore.html.20261209l.bak`.

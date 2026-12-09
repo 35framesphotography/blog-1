@@ -101,3 +101,7 @@ Rollback: copy the matching `.bak` file back over the page.
 ## 35frames.in: opening hours now come from the includes
 
 `SITE_HOURS` in `includes/config.php` is now `Mon – Sat, 8:30 AM – 10 PM`, and the schema in `includes/header.php` now says `"opens": "08:30"`, `"closes": "22:00"`. Only those lines changed (backups: `includes/config.php.20261209h.bak`, `includes/header.php.20261209h.bak`). Eight pages were fetched before and after; all were byte-identical, because the per-page output filter that had been supplying the new hours is now a harmless no-op. The filter can be removed from the 12 pages and `journal-post.html` later; it does nothing now.
+
+## 35frames.in: per-page hours filter removed
+
+With `SITE_HOURS` and the header schema now holding the new hours, the output filter at the top of the 12 pages and `journal-post.html` was removed. Backups: `<page>.20261209i.bak`. All 16 URLs checked (home, about, contact, gallery, journal, the four journal posts, the seven service pages) were byte-identical before and after; contact still shows Mon – Sat, 8:30 AM – 10 PM and the festival line.

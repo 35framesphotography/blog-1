@@ -97,3 +97,7 @@ Still frozen (unchanged text, so admin edits will not show until rebuilt):
 - The contact form handler stays as built earlier.
 
 Rollback: copy the matching `.bak` file back over the page.
+
+## 35frames.in: opening hours now come from the includes
+
+`SITE_HOURS` in `includes/config.php` is now `Mon – Sat, 8:30 AM – 10 PM`, and the schema in `includes/header.php` now says `"opens": "08:30"`, `"closes": "22:00"`. Only those lines changed (backups: `includes/config.php.20261209h.bak`, `includes/header.php.20261209h.bak`). Eight pages were fetched before and after; all were byte-identical, because the per-page output filter that had been supplying the new hours is now a harmless no-op. The filter can be removed from the 12 pages and `journal-post.html` later; it does nothing now.

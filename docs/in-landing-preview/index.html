@@ -33,7 +33,7 @@ section{padding:54px 0}
 .top{position:sticky;top:0;z-index:20;background:rgba(15,15,15,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .top .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
 .top img{height:40px;width:auto}
-.top a.call{color:var(--gold);font-weight:700;font-size:15px}
+.top .tr{display:flex;align-items:center;gap:18px}.top a.main{color:#ddd;font-size:14px}@media(max-width:560px){.top a.main{display:none}}.top a.call{color:var(--gold);font-weight:700;font-size:15px}
 /* hero */
 .hero{position:relative;padding:36px 0 48px;background:linear-gradient(180deg,rgba(15,15,15,.55),rgba(15,15,15,.92)),url(img/hero.jpg) center/cover}
 .hero .wrap{display:grid;gap:28px;grid-template-columns:1fr}
@@ -113,7 +113,7 @@ footer a{color:var(--mut);margin:0 8px}
 
 <div class="top"><div class="wrap">
   <a href="#top"><img src="logo.png" alt="35 Frames Photography"></a>
-  <a class="call" href="tel:+919900491382" data-evt="call_top">📞 +91 99004 91382</a>
+  <span class="tr"><a class="main" href="https://35framesphotography.com/" data-evt="main_site_top">Main website &rarr;</a><a class="call" href="tel:+919900491382" data-evt="call_top">📞 +91 99004 91382</a></span>
 </div></div>
 
 <header class="hero" id="top"><div class="wrap">

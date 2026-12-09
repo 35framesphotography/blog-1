@@ -19,4 +19,4 @@ Fix: restore those files from a Hostinger backup taken before 2026-12-09, then c
 Festival days only: 10 AM – 7 PM; all other days 8:30 AM – 10 PM. No dates given yet.
 - Added as a plain-text line to https://35framesphotography.com/llms.txt (backup `llms.txt.20261209b.bak`).
 - Not added to schema: `specialOpeningHoursSpecification` needs exact dates (validFrom/validThrough).
-- Not added to page text on either site. 35frames.in is waiting on the backup restore above.
+- Added to 35framesphotography.com/contact.html: contact card ("Festival days: 10 AM – 7 PM") and the FAQ answer (backup `contact.html.20261209b.bak`). 35frames.in not changed: waiting on the backup restore above.

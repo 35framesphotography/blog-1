@@ -44,3 +44,12 @@ The four `/journal/*.html` posts are rendered by `journal-post.html`. The origin
 - Tested on a temporary file first: output differed from before only in the three hours lines; unknown posts still return 404. Temp file deleted.
 - Owner's edits to includes/config.php and includes/header.php were not on the server when checked (header.php still `10:00`/`19:00`, config.php unchanged size). If they are applied later, the filter becomes a harmless no-op.
 - Rollback: copy `journal-post-core.html` over `journal-post.html`.
+
+## Blog: FAQPage schema added to posts (35framesphotography.com)
+Blog posts are served by `blog-post.php` from the database (`/blog/<slug>/`). Every post already had a visible FAQ (h2 "Frequently Asked Questions" or "FAQs", h3 question + answer), but only Article schema, no FAQPage.
+- `blog-post.php` was copied on the server to `blog-post-core.php` (byte-exact, 22,503 bytes; also the backup). `blog-post.php` is now a small wrapper that runs the original unchanged and adds one `<script type="application/ld+json">` FAQPage block before `</head>`, built only from the post's visible Q&A text (nothing invented; skipped if no FAQ section, already has FAQPage, or the response is not 200).
+- Tested locally on 17 saved posts (74 Q&As matched the page text exactly, page otherwise unchanged, idempotent), then on a temporary live file, then deployed. Temp file deleted.
+- Live check: 35 of 38 published posts now have FAQPage schema matching their visible FAQ. New posts get it automatically if they use the same FAQ heading.
+- Not covered (no FAQ on the page): `namakaranam-naming-ceremony-photography-guide`, `seemantham-valaikaappu-photography-guide`, `upanayanam-thread-ceremony-photography-guide`. They need a FAQ written in the admin first.
+- Observation, not changed: the Article schema's `dateModified` changes on page load (already the case before this change).
+- Rollback: copy `blog-post-core.php` over `blog-post.php`.

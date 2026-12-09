@@ -65,3 +65,9 @@ Drafted in `docs/blog-faq-drafts-2026-12-09.md` (4 Q&As each, copy-paste HTML). 
 - Test file `assets/images/family/family-10.JPG` was restored byte-exact (backup `.20261209img.bak` remains).
 - Not touched: `assets/uploads/img_6acf9fbc1a3bd6.14329700.jpg` (7.7 MB, not on the homepage; candidate for the same treatment if used elsewhere).
 - Rollback: copy the `.bak` files back over the originals; delete `assets/.htaccess` to restore CDN transforms.
+
+## Follow-ups: 35frames.in family images and .com HTML caching
+
+- 35frames.in: `assets/images/family/family-photography-bangalore-{20,12,07}-lg.jpg` were 2560 px wide, 0.8-1.1 MB each. Resized in place to max 2000 px long side, JPEG q82 progressive (about 245-305 KB each). Originals kept as `<file>.20261209img.bak`.
+- 35framesphotography.com root `.htaccess`: HTML `Cache-Control` changed from `no-cache, no-store, must-revalidate` (plus `Pragma: no-cache`, `Expires: 0`) to `no-cache, must-revalidate`. Browsers now revalidate with ETag/Last-Modified (cheap 304s) and back/forward navigation can reuse the page, but content stays fresh. Only the `.html` FilesMatch block changed; backup `htaccess.20261209cache.bak`. Verified: contact.html and homepage return the new header; blog post URLs still 200.
+- Rollback: copy the `.bak` files back over the originals.

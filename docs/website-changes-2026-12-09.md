@@ -1,0 +1,16 @@
+# Website changes — 9 December 2026
+
+## Opening hours updated to 8:30 AM – 10 PM (owner decision)
+- 35framesphotography.com (static HTML): 28 files updated (visible text and schema `opens`/`closes`). Backups `<file>.20261209a.bak` (403 publicly). Days unchanged (Daily).
+- New `llms.txt` published on 35framesphotography.com.
+- 35frames.in: 16 files uploaded plus `llms.txt`. Days unchanged (Mon–Sat).
+
+## PROBLEM: 35frames.in is a PHP site
+`.html` files there run as PHP (header/footer from `includes/`, hours from `SITE_HOURS` in `includes/config.php`, content from the database, journal posts rendered by `journal-post.html`). The 16 page files were replaced with their *rendered HTML*, so:
+- the PHP source of those 16 pages is overwritten; the `.20261209a.bak` copies are also rendered HTML, not source;
+- `/contact.html` used to handle its own form POST; as static HTML the contact form no longer saves enquiries;
+- admin/database-driven content on those pages (gallery, journal list, service images) is frozen;
+- the four `/journal/*.html` posts still show the old hours (they are rendered from the database/footer).
+
+Affected: index, about, contact, gallery, journal, services/{kids,baby,cake-smash,birthday,baby-shower,naming-ceremony,family}-photography, journal/{4 posts}.
+Fix: restore those files from a Hostinger backup taken before 2026-12-09, then change hours in `includes/config.php` (`SITE_HOURS`) and any hours in the schema helper in `includes/functions.php`.

@@ -56,3 +56,12 @@ Blog posts are served by `blog-post.php` from the database (`/blog/<slug>/`). Ev
 
 ## Draft FAQs for the 3 posts without one
 Drafted in `docs/blog-faq-drafts-2026-12-09.md` (4 Q&As each, copy-paste HTML). Nothing was published; answers use only facts already in each post. Owner to review and paste into the admin; the FAQPage schema then appears automatically.
+
+## Homepage image weight (35framesphotography.com)
+
+- Finding: Hostinger's CDN was re-encoding images and serving files several times larger than the stored originals (e.g. a 301 KB file served as 1.2 MB). The 21 homepage photos totalled 24.4 MB.
+- Fix 1: added `assets/.htaccess` setting `Cache-Control: public, max-age=31536000, immutable, no-transform` on jpg/png/webp/gif, then cleared the server and CDN caches. Homepage images fell to 13.4 MB.
+- Fix 2: one stored upload, `assets/uploads/img_6acf9f82565c98.18173332.jpg`, was 10.3 MB (3901x5851). Recompressed in place to 1600x2400, JPEG q82 progressive (454 KB). Original kept at `assets/uploads/img_6acf9f82565c98.18173332.jpg.20261209img.bak`. HTML unchanged (it already declares 1600x2400).
+- Test file `assets/images/family/family-10.JPG` was restored byte-exact (backup `.20261209img.bak` remains).
+- Not touched: `assets/uploads/img_6acf9fbc1a3bd6.14329700.jpg` (7.7 MB, not on the homepage; candidate for the same treatment if used elsewhere).
+- Rollback: copy the `.bak` files back over the originals; delete `assets/.htaccess` to restore CDN transforms.

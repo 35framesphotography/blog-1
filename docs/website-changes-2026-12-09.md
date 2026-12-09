@@ -38,3 +38,9 @@ No copy of the original PHP exists in the repo, so each of the 12 frozen pages (
 
 ## Festival-days line on 35frames.in contact page
 Added "Festival days: 10 AM – 7 PM" under the hours on https://35frames.in/contact.html (same wording as the .com contact page). Only that one line changed (verified by diff); form handler still works. Backup `contact.html.20261209e.bak`. Not added to the shared footer (that comes from `SITE_HOURS` in includes/config.php) or to schema (needs exact dates).
+
+## 35frames.in journal posts: hours fixed without editing includes/
+The four `/journal/*.html` posts are rendered by `journal-post.html`. The original was copied on the server to `journal-post-core.html` (byte-exact, 2,647 bytes; also the backup), and `journal-post.html` is now a small wrapper that applies the same hours filter (Mon–Sat 8:30 AM – 10 PM, schema 08:30–22:00) and then includes the core file unchanged.
+- Tested on a temporary file first: output differed from before only in the three hours lines; unknown posts still return 404. Temp file deleted.
+- Owner's edits to includes/config.php and includes/header.php were not on the server when checked (header.php still `10:00`/`19:00`, config.php unchanged size). If they are applied later, the filter becomes a harmless no-op.
+- Rollback: copy `journal-post-core.html` over `journal-post.html`.

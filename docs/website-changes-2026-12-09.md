@@ -53,3 +53,6 @@ Blog posts are served by `blog-post.php` from the database (`/blog/<slug>/`). Ev
 - Not covered (no FAQ on the page): `namakaranam-naming-ceremony-photography-guide`, `seemantham-valaikaappu-photography-guide`, `upanayanam-thread-ceremony-photography-guide`. They need a FAQ written in the admin first.
 - Observation, not changed: the Article schema's `dateModified` changes on page load (already the case before this change).
 - Rollback: copy `blog-post-core.php` over `blog-post.php`.
+
+## Draft FAQs for the 3 posts without one
+Drafted in `docs/blog-faq-drafts-2026-12-09.md` (4 Q&As each, copy-paste HTML). Nothing was published; answers use only facts already in each post. Owner to review and paste into the admin; the FAQPage schema then appears automatically.

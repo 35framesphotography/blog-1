@@ -105,3 +105,12 @@ Rollback: copy the matching `.bak` file back over the page.
 ## 35frames.in: per-page hours filter removed
 
 With `SITE_HOURS` and the header schema now holding the new hours, the output filter at the top of the 12 pages and `journal-post.html` was removed. Backups: `<page>.20261209i.bak`. All 16 URLs checked (home, about, contact, gallery, journal, the four journal posts, the seven service pages) were byte-identical before and after; contact still shows Mon – Sat, 8:30 AM – 10 PM and the festival line.
+
+## 35frames.in homepage: remaining image slots checked
+
+The Cake Smash tile in the homepage "series" row is now driven by the `home-series-cake-smash-photography` Site Images slot (output byte-identical; backup `index.html.20261209j.bak`). That was the last slot-driven image still frozen.
+
+Findings on the rest of the homepage:
+- The live homepage uses only about 16 of the 66 slots in `includes/site_images.php` (hero main and slides 2-3, the six service series tiles, booking photo, intro photo 1, story 1, kids-3 and family-1 packages, film strip frame 8). The other slots (for example hero accent, cinema strip, portfolio prints, story 3, closer) hold uploaded images in the database but do not appear anywhere in the homepage markup, so changing them in Site Images has no visible effect on this page. That points to the slot list being ahead of, or different from, the homepage design.
+- Seven images in the homepage markup (family-07, naming-24, family-12, naming-19, kids-cs01, the hero-01 social image and the intro grid) match no slot; they are fixed in the page itself.
+- Making those admin-editable would need new slots and design decisions, so it was not done.

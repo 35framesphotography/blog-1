@@ -26,3 +26,12 @@ Festival days only: 10 AM – 7 PM; all other days 8:30 AM – 10 PM. No dates g
 - Backup of the previous file: `contact.html.20261209c.bak`.
 - Tested: GET 200, invalid POST shows message, honeypot 303, one real test enquiry ("TEST - please ignore", phone 9000000000) sent — delete it in /admin/.
 - Going away once the original PHP `contact.html` is restored from backup.
+
+## 35frames.in: PHP wrappers rebuilt (owner approved; no backup restore available)
+No copy of the original PHP exists in the repo, so each of the 12 frozen pages (index, about, contact, gallery, journal, services/{kids,baby,cake-smash,birthday,baby-shower,naming-ceremony,family}-photography) was rebuilt as a PHP wrapper that sets `$page_title`, `$page_description`, `$page_path`, `$page_image`, `$page_has_hero`, `$page_body_class`, `$page_head_extra`, `$page_schema`, then calls the real `includes/header.php` and `includes/footer.php` around the existing page body. Service pages take their share image from the database again (`site_image()`), as the original did.
+- Every wrapper was tested on a temporary root-level file first; its rendered output was byte-identical to the live page before deploy, and the live pages were byte-identical again after (all 12). Test files deleted.
+- Backups of the frozen versions: `<page>.20261209d.bak` (403 publicly). Earlier rendered-HTML backups: `.20261209a.bak`.
+- Shared header/footer/menu now come from `includes/` again. The page BODY is still frozen (gallery photos, journal list, FAQ text, service text): edits made in the admin will not show there until the original page files are restored.
+- Each wrapper starts with an output filter that keeps the new hours (Mon–Sat, 8:30 AM – 10 PM) while `SITE_HOURS` (includes/config.php) and the schema in includes/header.php hold the old values. Harmless once those are updated.
+- `/contact.html` has the stopgap form handler built into the wrapper (same behaviour as before, now inside the site header/footer).
+- Still pending: the four `/journal/*.html` posts show 10 AM – 7 PM until `SITE_HOURS` (includes/config.php) and `"opens"/"closes"` (includes/header.php) are edited.

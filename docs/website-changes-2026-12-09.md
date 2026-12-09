@@ -137,3 +137,11 @@ All edits are inside `<head>` only; page body bytes are unchanged (verified live
 - **Service JSON-LD** added to 20 main service pages (wedding, maternity, pre-wedding, engagement, corporate, kids, haldi, baby-shower, naming-ceremony, housewarming, birthday, candid, telugu, tamil, kannada, seemantham, upanayanam, family). Uses each page's own title, description and canonical URL, `areaServed` Bangalore and the existing business as provider; no new claims. Location pages were left with LocalBusiness + FAQPage.
 - **Open Graph tags** (title, description, type, url, image) added to `about.html`, `gallery.html`, `contact.html`, which had none. Image is the same default logo used on the other pages.
 - Not done: review / aggregateRating schema (needs real rating data from the owner).
+
+## Regional wedding pages: accuracy fixes (Telugu, Kannada)
+
+Backups: `<file>.20261209n.bak` on the server. Visible text and the FAQPage JSON-LD were changed together so they still match.
+
+- **Telugu:** sneak-peek timing aligned to 48–72 hours (it said 48 hours; Tamil and Kannada say 48–72). FAQ no longer says "Premium packages include same-day highlight edits"; the package list shows same-day editing only in the Luxury package, so it now says "Our Luxury package includes same-day editing". Kashi Yatra / Oonjal are now marked "(where followed)" since they apply only to some Telugu families.
+- **Kannada:** FAQ on community customs now notes that the Kashi Yatre is followed mainly in Brahmin families and not in every community.
+- Tamil page needed no accuracy changes. A fuller rewrite of the shared template sections needs real details from the owner and is pending.

@@ -20,3 +20,9 @@ Festival days only: 10 AM – 7 PM; all other days 8:30 AM – 10 PM. No dates g
 - Added as a plain-text line to https://35framesphotography.com/llms.txt (backup `llms.txt.20261209b.bak`).
 - Not added to schema: `specialOpeningHoursSpecification` needs exact dates (validFrom/validThrough).
 - Added to 35framesphotography.com/contact.html: contact card ("Festival days: 10 AM – 7 PM") and the FAQ answer (backup `contact.html.20261209b.bak`). 35frames.in not changed: waiting on the backup restore above.
+
+## Stopgap contact-form handler on 35frames.in (owner approved)
+`/contact.html` (currently my static copy, not the original PHP) now starts with a small PHP block: on POST it validates (name, 10–15 digit phone, occasion, optional email, honeypot `company`, 10-minute duplicate check per phone), then calls the site's own `save_enquiry()` (saves to admin list + emails ENQUIRY_EMAILS), and redirects to `/contact.html?sent=1` with a thank-you note. Invalid input re-shows the form with a message.
+- Backup of the previous file: `contact.html.20261209c.bak`.
+- Tested: GET 200, invalid POST shows message, honeypot 303, one real test enquiry ("TEST - please ignore", phone 9000000000) sent — delete it in /admin/.
+- Going away once the original PHP `contact.html` is restored from backup.

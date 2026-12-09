@@ -156,3 +156,11 @@ Backups: `<file>.20261209o.bak` on the server. Only text that was identical or g
 - **Tamil and Kannada delivery wording (step 4 and FAQ):** reworded so the two pages no longer share sentences.
 - Result: shared whole sentences between pages dropped from 10 (Tamil/Kannada) to 6; Tamil/Telugu and Telugu/Kannada share 2 each.
 - Not done: new FAQs, community-specific facts about venues or past weddings, and portfolio labels (they may be tied to gallery categories). These need owner-supplied details.
+
+## 35frames.in: title and description length fixes
+
+Backups: `about.html.20261209p.bak`, `journal-post-core.html.20261209p.bak`.
+
+- `about.html`: title shortened to "About 35 Frames Photography | Kids & Family, HSR Layout" (was 72 characters).
+- `journal-post-core.html`: if "<post title> | 35 Frames" is over 70 characters, the `<title>` uses the post title alone; a meta description over 160 characters is cut at a word boundary with an ellipsis. The article text, H1 and Article schema still use the full title and excerpt. This fixed the two long journal titles and the one long description with no change to post content.
+- Not changed: the empty `alt=""` on the homepage's lightbox image. It is a script-filled placeholder, not a content image.

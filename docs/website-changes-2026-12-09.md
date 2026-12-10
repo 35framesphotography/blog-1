@@ -173,3 +173,12 @@ Based on Search Console queries: "couple photoshoot in Bangalore" (310 impressio
 - **`candid-photography-bangalore.html`:** title, meta description, og:title, H1 and the LocalBusiness/Service schema names now say "Candid Wedding Photography" (title 51 characters, description 159). Hero checked on desktop and mobile.
 - **`wedding-photography-bangalore.html`:** the in-text link to the candid page now reads "Candid wedding photography". Nav and footer links are unchanged.
 - Not done: a dedicated wedding videography page (needs owner-supplied details such as sample film links).
+
+## Phone Call / WhatsApp bottom bar
+
+The 2 Dec phone bar was no longer in the live `styles.css` (file dated 15 Oct), so phones only had two small floating circles (46px, labels shown on hover only). Replaced on phones with a full-width bottom bar.
+
+- **`assets/css/styles.css`:** block appended at the end, `@media (max-width: 768px)` only. `.floating-btns` becomes a fixed bar at the bottom: orange "Call Us" (left) and green "WhatsApp" (right), each at least 54px high with the label always visible, iPhone safe-area padding, bottom padding added to `body`, and `#backToTop` moved above the bar. No HTML change: the existing `tel:` / `wa.me` links, `generate_lead` Analytics event and enquiry click tracking are untouched. Desktop keeps the floating circles. Backup: `assets/css/styles.css.20261209.bak`.
+- **Cache version bump:** `styles.css` is cached for 30 days, so the link now reads `styles.css?v=20261209` on all 50 sitemap pages. 32 static pages edited (the 27 that had no `?v=` got one; the 23 with `?v=20261117` were changed). Originals in `_backup_cssver_dec9/`.
+- **Blog posts (18):** one line added to the `__faq_schema_filter` function in `blog-post.php` that adds `?v=20261209` to the `styles.css` link. `blog-post-core.php` untouched; FAQPage markup still present. Backup: `_backup_cssver_dec9/blog-post.php.bak`.
+- **Checked:** homepage at 390px wide shows the bar; all 32 static pages and 18 blog posts return 200 with the new version. Not checked: `/services/` was patched but not in the live check; pages outside the sitemap not touched.

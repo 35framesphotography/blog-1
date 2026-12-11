@@ -2909,6 +2909,7 @@ India</li>
 
             // Re-run load more with fresh dynamically loaded items
             if (typeof window.updateVisibleItems === 'function') window.updateVisibleItems();
+            if (typeof window.applyCategoryFromUrl === 'function') window.applyCategoryFromUrl();
 
         } catch(e) {
             // API unreachable — the static grid stays, so count that instead
@@ -3049,6 +3050,47 @@ India</li>
         var waBtn   = document.getElementById('floatWABtn');
         if (callBtn) callBtn.addEventListener('click', function() { trackClick('call'); });
         if (waBtn)   waBtn.addEventListener('click',   function() { trackClick('whatsapp'); });
+    })();
+    </script>
+    <script>
+    /* Service links (Dec 2026): gallery.html?category=<service> opens that service's photos,
+       and tapping a category keeps the address in step so it can be shared. */
+    (function () {
+        var ALIAS = { 'pre-wedding': 'couple', 'prewedding': 'couple', 'seemantham': 'maternity', 'baby-shower': 'maternity',
+                      'tamil-wedding': 'wedding', 'telugu-wedding': 'wedding', 'kannada-wedding': 'wedding', 'candid': 'wedding' };
+        function wanted() {
+            var p = '';
+            try { p = new URLSearchParams(location.search).get('category') || ''; } catch (e) {}
+            if (!p) p = (location.hash || '').replace('#', '');
+            p = p.toLowerCase().trim();
+            return ALIAS[p] || p;
+        }
+        var scrolled = false;
+        window.applyCategoryFromUrl = function () {
+            var c = wanted();
+            if (!c || c === 'all') return;
+            var btn = document.querySelector('.category-btn[data-category="' + c + '"]');
+            if (!btn) return;
+            btn.click();
+            if (!scrolled) {
+                scrolled = true;
+                var grid = document.getElementById('galleryGrid');
+                if (grid) setTimeout(function () {
+                    window.scrollTo({ top: grid.getBoundingClientRect().top + window.pageYOffset - 110, behavior: 'smooth' });
+                }, 350);
+            }
+        };
+        document.addEventListener('DOMContentLoaded', function () {
+            setTimeout(function () {
+                window.applyCategoryFromUrl();
+                document.querySelectorAll('.category-btn').forEach(function (b) {
+                    b.addEventListener('click', function () {
+                        var c = b.getAttribute('data-category');
+                        try { history.replaceState(null, '', c === 'all' ? location.pathname : location.pathname + '?category=' + c); } catch (e) {}
+                    });
+                });
+            }, 0);
+        });
     })();
     </script>
 </body>

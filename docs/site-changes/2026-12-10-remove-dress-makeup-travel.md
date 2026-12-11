@@ -15,3 +15,9 @@ Edited directly on Hostinger (not stored in this repo). Owner instruction: the s
 
 ## Not done
 Blog posts (database-driven; edit in Admin), e.g. outfit guides and maternity outfit posts.
+
+## Later the same day: SEO updates (live site)
+- Checked 30 old/stray indexed URLs (.php, WordPress-style, http/www, index.html): all already 301 to the right pages. Only /portfolio-tag/wedding/ returns 404 (6 impressions). No change made.
+- tamil / telugu / kannada wedding pages and bangalore/wedding-photographer-hsr-layout.html: 3 new FAQs each (visible and FAQ JSON-LD). Facts taken only from existing page text.
+- "Styled Shoots" service tag changed to "Guided Poses" on the Tamil, Telugu and Kannada pages and all 7 bangalore/wedding-photographer-*.html area pages.
+- Left as is: birthday page "styled adult birthday portrait sessions"; bride attire descriptions (client's own clothing).

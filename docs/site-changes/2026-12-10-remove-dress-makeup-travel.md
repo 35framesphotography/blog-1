@@ -21,3 +21,10 @@ Blog posts (database-driven; edit in Admin), e.g. outfit guides and maternity ou
 - tamil / telugu / kannada wedding pages and bangalore/wedding-photographer-hsr-layout.html: 3 new FAQs each (visible and FAQ JSON-LD). Facts taken only from existing page text.
 - "Styled Shoots" service tag changed to "Guided Poses" on the Tamil, Telugu and Kannada pages and all 7 bangalore/wedding-photographer-*.html area pages.
 - Left as is: birthday page "styled adult birthday portrait sessions"; bride attire descriptions (client's own clothing).
+
+## 2026-12-12: last makeup / hair-styling wording (live site)
+- faq.html: removed the "Do you provide gowns and makeup for maternity shoots?" FAQ (visible and JSON-LD); shortened meta description.
+- 7 bangalore/wedding-photographer-*.html pages: portfolio labels "Bridal Makeup" -> "Bride Getting Ready", "Bridal Hair Styling" -> "Getting Ready Moments"; related photo alt text reworded.
+- gallery.html: wedding-14 caption reworded. kannada-wedding-photography-bangalore.html: two alt texts reworded.
+- Kannada page photos renamed by uploading copies (kannada-bride-black-and-white-portrait / -getting-ready / -ring-light-portrait -bangalore.jpg) and pointing the page at them. The three old *makeup* files are still on the server, unreferenced; delete when convenient.
+- Blog posts untouched.

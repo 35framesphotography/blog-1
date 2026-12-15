@@ -1,0 +1,26 @@
+{
+ "index.html": [
+  [
+   "<span class=\"achievement-label\">Studio — Visits By Appointment</span>",
+   "<span class=\"achievement-label\">Studio — Open 9 AM – 9 PM</span>",
+   1
+  ]
+ ],
+ "contact.html": [
+  [
+   "You can call daily from 9 AM to 9 PM. On festival days, phone hours are 10 AM to 7 PM. Studio visits are by appointment only.",
+   "You can call or visit the studio daily from 9 AM to 9 PM. On festival days, hours are 10 AM to 7 PM.",
+   2
+  ],
+  [
+   "or visit our HSR Layout studio by appointment, to talk through",
+   "or visit our HSR Layout studio (open daily, 9 AM to 9 PM), to talk through",
+   2
+  ],
+  [
+   "<p class=\"contact-card-subtext\">By appointment only</p>",
+   "<p class=\"contact-card-subtext\">Open daily, 9 AM – 9 PM</p>",
+   1
+  ]
+ ]
+}

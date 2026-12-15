@@ -63,9 +63,9 @@
     <!-- Header -->
     <header class="site-header" id="siteHeader">
         <div class="header-inner">
-            <a class="wordmark" href="/" aria-label="35 Frames Photography, home">
-                <span class="wordmark-main">35 Frames</span>
-                <span class="wordmark-sub">Photography</span>
+            <a class="logo" href="/" aria-label="35 Frames Photography, home">
+                <img class="logo-light" src="/preview-luxury/logo-horizontal-light.png" alt="35 Frames Photography" width="185" height="44">
+                <img class="logo-dark" src="/preview-luxury/logo-horizontal-dark.png" alt="" width="185" height="44" aria-hidden="true">
             </a>
 
             <nav class="main-nav" aria-label="Main">
@@ -112,9 +112,8 @@
     <!-- Mobile menu -->
     <div class="mobile-menu" id="mobileMenu" role="dialog" aria-modal="true" aria-label="Menu" hidden>
         <div class="mobile-menu-top">
-            <a class="wordmark" href="/" aria-label="35 Frames Photography, home">
-                <span class="wordmark-main">35 Frames</span>
-                <span class="wordmark-sub">Photography</span>
+            <a class="logo" href="/" aria-label="35 Frames Photography, home">
+                <img src="/preview-luxury/logo-horizontal-dark.png" alt="35 Frames Photography" width="169" height="40">
             </a>
             <button class="menu-close" type="button" id="menuClose" aria-label="Close menu"></button>
         </div>
@@ -315,14 +314,17 @@
                     <h2 id="filmsTitle">See how a wedding day looks in our hands</h2>
                 </div>
                 <div class="films-grid">
-                    <div class="film-tile reveal">
-                        <img src="/assets/images/wedding/telugu-couple-reception-portrait-bangalore.jpg" alt="Telugu couple portrait at the wedding reception" width="1600" height="1067" loading="lazy" decoding="async">
-                        <span class="play-mark" aria-hidden="true"></span>
-                        <div class="film-body">
-                            <span class="eyebrow">Wedding films</span>
-                            <h3>Highlight films and full-length videos</h3>
-                            <p>Ask us for sample wedding films on WhatsApp.</p>
-                            <a class="btn btn-solid-light" href="https://wa.me/919900491382?text=Hi%2035%20Frames%2C%20could%20you%20share%20some%20sample%20wedding%20films%3F%20My%20wedding%20date%3A%20___" target="_blank" rel="noopener">Ask for sample films</a>
+                    <div class="film reveal">
+                        <div class="film-player" id="filmPlayer" data-video="j03NjJ0oDzQ">
+                            <img class="film-poster" src="https://i.ytimg.com/vi/j03NjJ0oDzQ/maxresdefault.jpg" alt="Still from a 35 Frames wedding film" width="1280" height="720" loading="lazy" decoding="async">
+                            <button class="film-play" type="button" aria-label="Play the wedding film">
+                                <span class="play-mark" aria-hidden="true"></span>
+                            </button>
+                        </div>
+                        <div class="film-caption">
+                            <span class="eyebrow">Featured film</span>
+                            <h3 id="filmTitle">A South Indian wedding film</h3>
+                            <p>Highlight films and full-length wedding videos are part of our Premium and Luxury packages.</p>
                         </div>
                     </div>
                     <div class="gallery-grid reveal">
@@ -335,6 +337,7 @@
                     </div>
                 </div>
                 <div class="btn-row">
+                    <a class="btn btn-secondary" href="https://www.youtube.com/watch?v=j03NjJ0oDzQ" target="_blank" rel="noopener" data-cta="films-youtube">Watch on YouTube</a>
                     <a class="btn btn-secondary" href="/gallery.html?category=wedding">View full gallery</a>
                 </div>
             </div>
@@ -561,9 +564,8 @@
         <div class="container">
             <div class="footer-grid">
                 <div>
-                    <a class="wordmark" href="/" aria-label="35 Frames Photography, home">
-                        <span class="wordmark-main">35 Frames</span>
-                        <span class="wordmark-sub">Photography</span>
+                    <a class="footer-logo" href="/" aria-label="35 Frames Photography, home">
+                        <img src="/preview-luxury/logo-stacked-light.png" alt="35 Frames Photography" width="160" height="149" loading="lazy" decoding="async">
                     </a>
                     <p>South Indian wedding photography in Bengaluru since 2004.</p>
                     <a href="https://www.instagram.com/storiesby35frames/" target="_blank" rel="noopener">Instagram @storiesby35frames</a>

@@ -243,6 +243,27 @@
     }
   }
 
+  /* ---------- Featured film: YouTube loads only after a click ---------- */
+  var player = document.getElementById('filmPlayer');
+  if (player) {
+    var vid = player.getAttribute('data-video');
+    var poster = player.querySelector('.film-poster');
+    if (poster) poster.addEventListener('error', function () {
+      if (poster.src.indexOf('maxresdefault') !== -1) poster.src = 'https://i.ytimg.com/vi/' + vid + '/hqdefault.jpg';
+    });
+    var playBtn = player.querySelector('.film-play');
+    if (playBtn) playBtn.addEventListener('click', function () {
+      var f = document.createElement('iframe');
+      f.src = 'https://www.youtube-nocookie.com/embed/' + vid + '?autoplay=1&rel=0&modestbranding=1';
+      f.title = (document.getElementById('filmTitle') || {}).textContent || 'Wedding film';
+      f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+      f.allowFullscreen = true;
+      player.innerHTML = '';
+      player.appendChild(f);
+      track('film_play', { video: vid });
+    });
+  }
+
   /* ---------- Gentle reveal, once ---------- */
   var items = document.querySelectorAll('.reveal');
   if (reduceMotion || !('IntersectionObserver' in window)) {

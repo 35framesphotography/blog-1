@@ -58,6 +58,7 @@ foreach ($it as $f) {
     $h2 = preg_replace('#\s*<button class="share-btn" onclick="sharePost\(\'facebook\'\)"[^>]*>.*?</button>#s', '', $h, -1, $a);
     $h2 = preg_replace('#\s*<button class=\\\\"share-btn\\\\" onclick=\\\\"sharePost\(\\\\\'facebook\\\\\'\)\\\\"[^>]*>.*?</button>#s', '', $h2, -1, $a2);
     $h2 = preg_replace('#\n[ \t]*facebook:\s*\'https://www\.facebook\.com/sharer/sharer\.php\?u=\'\s*\+\s*url,#', '', $h2, -1, $b);
+    $h2 = preg_replace('#\n[ \t]*facebook:\s*`https://www\.facebook\.com/sharer/sharer\.php\?u=\$\{url\}`,#', '', $h2, -1, $b2); $b += $b2;
     if ($h2 !== $h) { $changed[$rel] = $h2; $log[] = "D $rel: buttons " . ($a + $a2) . ", js $b"; }
     if (strpos($h2, 'facebook.com/sharer') !== false || strpos($h2, "sharePost('facebook')") !== false) $left[] = $rel;
 }

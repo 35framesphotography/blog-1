@@ -1,0 +1,28 @@
+[
+ {
+  "files": [
+   "seemantham-photography-bangalore.html"
+  ],
+  "find": "<title>Seemantham &amp; Baby Shower Photography in Bangalore | 35 Frames</title>",
+  "replace": "<title>Seemantham &amp; Baby Shower Photography Bangalore | 35 Frames</title>",
+  "count": 1
+ },
+ {
+  "files": [
+   "index.html",
+   "index.php"
+  ],
+  "find": "<meta name=\"description\" content=\"Explore Tamil, Telugu and Kannada wedding photography in Bangalore by 35 Frames.",
+  "replace": "<meta name=\"description\" content=\"Tamil, Telugu and Kannada wedding photography in Bangalore by 35 Frames.",
+  "count": 1
+ },
+ {
+  "files": [
+   "services/index.html",
+   "services/index.php"
+  ],
+  "find": "Cinematic pre-wedding and couple shoots at stunning Bangalore locations — Nandi Hills, Lalbagh, palace grounds and more.</div>",
+  "replace": "Cinematic pre-wedding and couple shoots at stunning Bangalore locations — Nandi Hills, Lalbagh, palace grounds and more. Lalbagh needs a paid pass for professional shoots.</div>",
+  "count": 1
+ }
+]

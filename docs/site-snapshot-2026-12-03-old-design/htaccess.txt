@@ -1,0 +1,121 @@
+# Block database dumps, archives, backups and scripts from public download
+<FilesMatch "\.(sql|zip|tar|gz|rar|7z|bak|old|log|sh|env)$">
+    Require all denied
+</FilesMatch>
+<Files "router.php">
+    Require all denied
+</Files>
+
+# Enable compression
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css text/javascript application/javascript application/json application/xml image/svg+xml
+</IfModule>
+
+# Browser caching
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresByType image/jpeg "access plus 1 year"
+    ExpiresByType image/jpg  "access plus 1 year"
+    ExpiresByType image/png  "access plus 1 year"
+    ExpiresByType image/gif  "access plus 1 year"
+    ExpiresByType image/svg+xml "access plus 1 year"
+    ExpiresByType image/webp "access plus 1 year"
+    ExpiresByType text/css   "access plus 1 month"
+    ExpiresByType application/javascript "access plus 1 month"
+    ExpiresByType text/html  "access plus 0 seconds"
+</IfModule>
+
+# Cache-Control headers
+<IfModule mod_headers.c>
+    <FilesMatch "\.(jpg|jpeg|png|gif|svg|webp|ico)$">
+        Header set Cache-Control "public, max-age=31536000, immutable"
+    </FilesMatch>
+    <FilesMatch "\.(css|js)$">
+        Header set Cache-Control "public, max-age=2592000"
+    </FilesMatch>
+    <FilesMatch "\.html$">
+        Header set Cache-Control "no-cache, no-store, must-revalidate"
+        Header set Pragma "no-cache"
+        Header set Expires "0"
+    </FilesMatch>
+</IfModule>
+
+# Rewrite & Redirects
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # HTTPS redirect
+    RewriteCond %{HTTPS} off
+    RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+    # PHP to HTML redirects
+    RewriteRule ^wedding-photography-bangalore\.php$ /wedding-photography-bangalore.html [L,R=301]
+    RewriteRule ^maternity-photoshoot-in-bangalore\.php$ /maternity-photoshoot-in-bangalore.html [L,R=301]
+    RewriteRule ^couple-photoshoot-in-bangalore\.php$ /couple-photoshoot-in-bangalore.html [L,R=301]
+    RewriteRule ^kids-photoshoot-bangalore\.php$ /kids-photoshoot-bangalore.html [L,R=301]
+    RewriteRule ^pre-engagement-photoshoot-in-bangalore\.php$ /pre-engagement-photoshoot-in-bangalore.html [L,R=301]
+    RewriteRule ^corporate-photography-in-bangalore\.php$ /corporate-photography-in-bangalore.html [L,R=301]
+
+    # Canonicalize homepage — /index.html should redirect to /
+    RewriteRule ^index\.html$ / [L,R=301]
+
+
+
+    # Legacy WordPress URLs (old site) — redirect to current equivalents
+    RewriteRule ^index\.php$ / [L,R=301]
+    RewriteRule ^home/?$ / [L,R=301]
+    RewriteRule ^newsletter-popups/?$ / [L,R=301]
+    RewriteRule ^blog/?$ /blog.html [L,R=301]
+    RewriteRule ^contact\.php$ /contact.html [L,R=301]
+    RewriteRule ^privacy-policy/?$ /privacy-policy.html [L,R=301]
+    RewriteRule ^terms-conditions/?$ /terms-of-service.html [L,R=301]
+
+    RewriteRule ^pre-engagement-photoshoot-in-bangalore/?$ /pre-engagement-photoshoot-in-bangalore.html [L,R=301]
+    RewriteRule ^maternity-photoshoot-in-bangalore/?$ /maternity-photoshoot-in-bangalore.html [L,R=301]
+    RewriteRule ^couple-photoshoot-in-bangalore/?$ /couple-photoshoot-in-bangalore.html [L,R=301]
+    RewriteRule ^wedding-photography-in-bangalore/?$ /wedding-photography-bangalore.html [L,R=301]
+    RewriteRule ^wedding-photography-bangalore/?$ /wedding-photography-bangalore.html [L,R=301]
+    RewriteRule ^wedding-photography-packages-in-bangalore/?$ /wedding-photography-bangalore.html [L,R=301]
+    RewriteRule ^corporate-photography-bangalore/?$ /corporate-photography-in-bangalore.html [L,R=301]
+
+    RewriteRule ^category/engagements/?$ /pre-engagement-photoshoot-in-bangalore.html [L,R=301]
+    RewriteRule ^category/weddings/?$ /wedding-photography-bangalore.html [L,R=301]
+
+    RewriteRule ^blogs/wedding-photography\.php$ /blog.html [L,R=301]
+    RewriteRule ^blog-post-[a-z]/?$ /blog.html [L,R=301]
+    RewriteRule ^the-best-software-to-edit-your-images-with/?$ /blog.html [L,R=301]
+    RewriteRule ^individual-approach-to-portrait-shoots/?$ /blog.html [L,R=301]
+    RewriteRule ^roger-xenia-wedding-five/?$ /gallery.html [L,R=301]
+
+    RewriteRule ^portfolio/.*$ /gallery.html [L,R=301]
+    RewriteRule ^portfolio_group/.*$ /gallery.html [L,R=301]
+
+    # Old addresses still listed in Google Search Console (added 2026-12-03)
+    RewriteRule ^blogs/top-10-best-wedding-photographers-bangalore-2026\.php$ /blog/how-to-choose-best-photographer-in-bangalore/ [L,R=301]
+    RewriteRule ^blogs/choose-the-pregnancy-photoshoot-bangaloreguide\.php$ /maternity-photoshoot-in-bangalore.html [L,R=301]
+    RewriteRule ^blog/wedding-photography-cost-bangalore\.html$ /blog/how-much-does-wedding-photography-cost/ [L,R=301]
+    RewriteRule ^blog/product-photography-for-small-businesses/?$ /product-photography-in-bangalore.html [L,R=301]
+    RewriteRule ^contacts?/?$ /contact.html [L,R=301]
+    RewriteRule ^about-us/?$ /about.html [L,R=301]
+    RewriteRule ^services/wedding/?$ /wedding-photography-bangalore.html [L,R=301]
+    RewriteRule ^portfolio-tag/wedding/?$ /wedding-photography-bangalore.html [L,R=301]
+    RewriteRule ^portfolio-category/.*$ /gallery.html [L,R=301]
+    RewriteRule ^gallery/(weddings|engagement|kids-family|maternity|corporate)/?$ /gallery.html [L,R=301]
+    RewriteRule ^(tamil|kannada)-wedding-photography-bangalore\.html$ /wedding-photography-bangalore.html [L,R=301]
+    RewriteRule ^type/gallery/?$ /gallery.html [L,R=301]
+    RewriteRule ^layouts/footer-simple/?$ - [G,L]
+
+    # SEO-friendly blog post URLs: /blog/post-slug/ → blog-post.php?slug=post-slug
+    RewriteRule ^blog/([a-z0-9\-]+)/?$ /blog-post.php?slug=$1 [L,QSA]
+
+    # Redirect old HTML/query-param URLs to clean URLs (301 permanent)
+    RewriteCond %{QUERY_STRING} ^slug=([a-z0-9\-]+)$
+    RewriteRule ^blog-post\.(html|php)$ /blog/%1/? [L,R=301]
+</IfModule>
+
+# Security headers
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "SAMEORIGIN"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>

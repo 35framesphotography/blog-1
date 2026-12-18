@@ -122,3 +122,11 @@ Every replaced file has a backup on the server (blocked from public view).
 - On the server, .htaccess already had a block "GSC old addresses still in Google (added 2026-12-02)", saved at 17:18 UTC on 2026-12-02. It was not added from this conversation, and it covered 11 of the 13 broken addresses.
 - Added the 2 missing redirects: /blog/wedding-photography-cost-bangalore.html → /blog/how-much-does-wedding-photography-cost/, and /blog/product-photography-for-small-businesses/ → /corporate-photography-in-bangalore.html. Backup: .htaccess.20261203a.bak.
 - Checked all 92 addresses in the export: 91 now end on a working page. /layouts/footer-simple/ returns 410 Gone on purpose (an old theme file, not a page).
+
+## Premium design refinement — hybrid ivory (2026-12-03, NOT LIVE)
+- Direction chosen: hybrid. The hero, menu, footer and booking block stay charcoal. Reviews, rituals, stories, about and FAQ become warm ivory editorial sections. Accent is champagne gold (#C9A25C, with #7E602E for text on ivory). Headings use Cormorant Garamond and body text stays Inter.
+- Built as one extra stylesheet, `assets/css/premium.css`, loaded after styles.css. Removing its `<link>` reverts the design. Source is in `docs/premium-refinement/premium.css`.
+- Preview page: `preview-premium.html` is a homepage copy with noindex and no GA/Clarity. **Uploaded** with `assets/css/premium.css` (both are new files; no live page was changed). premium.css has to be linked just before `</head>`, after the homepage's inline `<style id="pv-style">`, otherwise the inline rules win.
+- Checked on desktop (1440px) and iPhone 13: no script errors, no sideways scrolling, and all images load. Screenshots: `docs/premium-refinement/preview-desktop.jpg` and `preview-phone.jpg`.
+- Screenshot note: performance.css sets `img { content-visibility: auto }`, so full-page headless screenshots show off-screen photos blank. Visitors are not affected. Screenshots must override it.
+- Next: owner approval, then add the link to index.html and adapt it for the other page templates.
